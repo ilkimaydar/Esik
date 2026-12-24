@@ -11,3 +11,4 @@ S4c,"BBOXX, opened last",28.2,AMD EPYC 7B12
 S9a,"replay in every single division, engines",7.1,AMD EPYC 7B12
 S9b,"replay in every single division, cells",7.5,AMD EPYC 7B12
 S10,separate halves with the monitor; threshold after Raszka et al.,9.0,AMD EPYC 7B12
+S11,unknown failure modes with uncut lives,4.4,AMD EPYC 7B12

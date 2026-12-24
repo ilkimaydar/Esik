@@ -1,0 +1,2910 @@
+{
+ "N-CMAPSS, unrecorded component": {
+  "5 flights": {
+   "states": {
+    "engines": 74,
+    "fail": [
+     35.135,
+     24.324,
+     45.946
+    ],
+    "unused": [
+     20.021,
+     17.149,
+     23.041
+    ],
+    "excess_cost": [
+     389.417,
+     291.762,
+     482.837
+    ]
+   },
+   "states small slack": {
+    "engines": 74,
+    "fail": [
+     35.135,
+     24.324,
+     45.946
+    ],
+    "unused": [
+     21.25,
+     18.44,
+     24.214
+    ],
+    "excess_cost": [
+     395.606,
+     297.436,
+     489.319
+    ]
+   },
+   "states slack": {
+    "engines": 74,
+    "fail": [
+     33.784,
+     22.973,
+     44.595
+    ],
+    "unused": [
+     22.163,
+     19.083,
+     25.4
+    ],
+    "excess_cost": [
+     388.558,
+     291.772,
+     480.871
+    ]
+   },
+   "age": {
+    "engines": 74,
+    "fail": [
+     10.811,
+     4.054,
+     18.919
+    ],
+    "unused": [
+     16.545,
+     14.149,
+     19.031
+    ],
+    "excess_cost": [
+     143.38,
+     73.156,
+     218.475
+    ]
+   },
+   "trees": {
+    "engines": 74,
+    "fail": [
+     36.486,
+     25.676,
+     47.297
+    ],
+    "unused": [
+     10.064,
+     8.511,
+     11.72
+    ],
+    "excess_cost": [
+     356.127,
+     258.895,
+     452.574
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     34.819,
+     30.288,
+     39.356
+    ],
+    "excess_cost": [
+     125.808,
+     77.943,
+     187.759
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     34.819,
+     30.288,
+     39.356
+    ],
+    "excess_cost": [
+     125.808,
+     77.943,
+     187.759
+    ]
+   },
+   "states + check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     17.829,
+     15.671,
+     20.164
+    ],
+    "excess_cost": [
+     90.825,
+     43.721,
+     150.194
+    ]
+   },
+   "states with check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     17.729,
+     15.594,
+     20.042
+    ],
+    "excess_cost": [
+     90.517,
+     43.449,
+     149.766
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     35.056,
+     30.625,
+     39.542
+    ],
+    "excess_cost": [
+     127.07,
+     79.096,
+     189.146
+    ]
+   },
+   "trees + scaled own start": {
+    "engines": 74,
+    "fail": [
+     1.351,
+     0.0,
+     4.054
+    ],
+    "unused": [
+     34.315,
+     29.811,
+     38.958
+    ],
+    "excess_cost": [
+     103.918,
+     69.708,
+     153.916
+    ]
+   },
+   "trees + check own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     13.042,
+     11.68,
+     14.417
+    ],
+    "excess_cost": [
+     49.286,
+     19.897,
+     92.134
+    ]
+   },
+   "trees with scaled own start": {
+    "engines": 74,
+    "fail": [
+     1.351,
+     0.0,
+     4.054
+    ],
+    "unused": [
+     34.137,
+     29.597,
+     38.798
+    ],
+    "excess_cost": [
+     103.054,
+     68.869,
+     152.927
+    ]
+   },
+   "trees with check own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     13.042,
+     11.68,
+     14.417
+    ],
+    "excess_cost": [
+     49.286,
+     19.897,
+     92.134
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     18.819,
+     16.472,
+     21.314
+    ],
+    "excess_cost": [
+     64.034,
+     31.375,
+     109.548
+    ]
+   },
+   "states + check own start, then age": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     17.314,
+     15.057,
+     19.704
+    ],
+    "excess_cost": [
+     89.251,
+     42.231,
+     148.449
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 74,
+    "fail": [
+     0.0,
+     0.0,
+     4.863
+    ],
+    "unused": [
+     20.797,
+     18.567,
+     23.135
+    ],
+    "excess_cost": [
+     38.312,
+     33.877,
+     43.222
+    ]
+   },
+   "who is missed": {
+    "by_threshold": 26,
+    "by_age_limit": 8,
+    "by_both": 0,
+    "shortest_life_missed_by_threshold": 65,
+    "age_limits": [
+     58,
+     60,
+     62,
+     63
+    ]
+   }
+  },
+  "10 flights": {
+   "states": {
+    "engines": 74,
+    "fail": [
+     33.784,
+     22.973,
+     44.595
+    ],
+    "unused": [
+     21.265,
+     18.106,
+     24.526
+    ],
+    "excess_cost": [
+     376.883,
+     285.008,
+     462.602
+    ]
+   },
+   "states small slack": {
+    "engines": 74,
+    "fail": [
+     32.432,
+     21.622,
+     43.243
+    ],
+    "unused": [
+     23.0,
+     19.829,
+     26.261
+    ],
+    "excess_cost": [
+     375.293,
+     282.492,
+     460.01
+    ]
+   },
+   "states slack": {
+    "engines": 74,
+    "fail": [
+     29.73,
+     20.27,
+     40.541
+    ],
+    "unused": [
+     23.442,
+     20.109,
+     26.84
+    ],
+    "excess_cost": [
+     355.268,
+     263.119,
+     442.152
+    ]
+   },
+   "age": {
+    "engines": 74,
+    "fail": [
+     10.811,
+     4.054,
+     18.919
+    ],
+    "unused": [
+     16.545,
+     14.149,
+     19.031
+    ],
+    "excess_cost": [
+     145.133,
+     75.821,
+     218.217
+    ]
+   },
+   "trees": {
+    "engines": 74,
+    "fail": [
+     40.541,
+     29.73,
+     51.351
+    ],
+    "unused": [
+     12.455,
+     10.558,
+     14.389
+    ],
+    "excess_cost": [
+     388.212,
+     297.313,
+     474.599
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     34.222,
+     29.943,
+     38.452
+    ],
+    "excess_cost": [
+     135.137,
+     85.966,
+     197.512
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     34.222,
+     29.943,
+     38.452
+    ],
+    "excess_cost": [
+     135.137,
+     85.966,
+     197.512
+    ]
+   },
+   "states + check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     18.943,
+     16.603,
+     21.452
+    ],
+    "excess_cost": [
+     97.665,
+     49.068,
+     158.158
+    ]
+   },
+   "states with check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     18.929,
+     16.594,
+     21.444
+    ],
+    "excess_cost": [
+     97.614,
+     49.018,
+     158.089
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 74,
+    "fail": [
+     1.351,
+     0.0,
+     4.054
+    ],
+    "unused": [
+     34.26,
+     30.054,
+     38.472
+    ],
+    "excess_cost": [
+     115.834,
+     79.542,
+     168.092
+    ]
+   },
+   "trees + scaled own start": {
+    "engines": 74,
+    "fail": [
+     1.351,
+     0.0,
+     4.054
+    ],
+    "unused": [
+     34.0,
+     29.736,
+     38.26
+    ],
+    "excess_cost": [
+     114.323,
+     78.934,
+     165.185
+    ]
+   },
+   "trees + check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     14.586,
+     12.887,
+     16.364
+    ],
+    "excess_cost": [
+     83.327,
+     38.497,
+     141.591
+    ]
+   },
+   "trees with scaled own start": {
+    "engines": 74,
+    "fail": [
+     1.351,
+     0.0,
+     4.054
+    ],
+    "unused": [
+     34.0,
+     29.736,
+     38.26
+    ],
+    "excess_cost": [
+     114.323,
+     78.934,
+     165.185
+    ]
+   },
+   "trees with check own start": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     14.586,
+     12.887,
+     16.364
+    ],
+    "excess_cost": [
+     83.327,
+     38.497,
+     141.591
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 74,
+    "fail": [
+     2.703,
+     0.0,
+     6.757
+    ],
+    "unused": [
+     20.167,
+     17.666,
+     22.848
+    ],
+    "excess_cost": [
+     71.749,
+     37.788,
+     118.006
+    ]
+   },
+   "states + check own start, then age": {
+    "engines": 74,
+    "fail": [
+     5.405,
+     1.351,
+     10.811
+    ],
+    "unused": [
+     18.486,
+     16.114,
+     21.044
+    ],
+    "excess_cost": [
+     96.056,
+     47.716,
+     156.559
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 74,
+    "fail": [
+     0.0,
+     0.0,
+     4.863
+    ],
+    "unused": [
+     21.838,
+     19.568,
+     24.271
+    ],
+    "excess_cost": [
+     45.266,
+     39.906,
+     51.349
+    ]
+   },
+   "who is missed": {
+    "by_threshold": 25,
+    "by_age_limit": 8,
+    "by_both": 0,
+    "shortest_life_missed_by_threshold": 65,
+    "age_limits": [
+     53,
+     55,
+     57,
+     58
+    ]
+   }
+  }
+ },
+ "N-CMAPSS, recorded components": {
+  "5 flights": {
+   "states": {
+    "engines": 99,
+    "fail": [
+     10.006,
+     5.983,
+     14.633
+    ],
+    "unused": [
+     6.496,
+     5.801,
+     7.24
+    ],
+    "excess_cost": [
+     105.655,
+     68.183,
+     148.101
+    ]
+   },
+   "states small slack": {
+    "engines": 99,
+    "fail": [
+     8.227,
+     4.665,
+     12.377
+    ],
+    "unused": [
+     7.373,
+     6.638,
+     8.148
+    ],
+    "excess_cost": [
+     91.289,
+     57.57,
+     130.341
+    ]
+   },
+   "states slack": {
+    "engines": 99,
+    "fail": [
+     6.157,
+     3.19,
+     9.733
+    ],
+    "unused": [
+     8.184,
+     7.42,
+     9.0
+    ],
+    "excess_cost": [
+     73.566,
+     44.847,
+     107.545
+    ]
+   },
+   "age": {
+    "engines": 99,
+    "fail": [
+     9.252,
+     4.156,
+     14.777
+    ],
+    "unused": [
+     21.137,
+     18.678,
+     23.599
+    ],
+    "excess_cost": [
+     149.542,
+     90.856,
+     210.441
+    ]
+   },
+   "trees": {
+    "engines": 99,
+    "fail": [
+     9.9,
+     5.87,
+     14.438
+    ],
+    "unused": [
+     7.239,
+     6.705,
+     7.816
+    ],
+    "excess_cost": [
+     106.785,
+     68.582,
+     149.092
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 99,
+    "fail": [
+     8.747,
+     4.901,
+     13.181
+    ],
+    "unused": [
+     6.668,
+     5.967,
+     7.44
+    ],
+    "excess_cost": [
+     94.286,
+     57.906,
+     134.561
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 99,
+    "fail": [
+     8.899,
+     5.041,
+     13.352
+    ],
+    "unused": [
+     6.541,
+     5.849,
+     7.303
+    ],
+    "excess_cost": [
+     95.374,
+     58.929,
+     136.565
+    ]
+   },
+   "states + check own start": {
+    "engines": 99,
+    "fail": [
+     9.585,
+     5.649,
+     14.11
+    ],
+    "unused": [
+     6.482,
+     5.79,
+     7.223
+    ],
+    "excess_cost": [
+     101.658,
+     64.722,
+     143.135
+    ]
+   },
+   "states with check own start": {
+    "engines": 99,
+    "fail": [
+     9.664,
+     5.726,
+     14.194
+    ],
+    "unused": [
+     6.444,
+     5.755,
+     7.177
+    ],
+    "excess_cost": [
+     102.295,
+     65.408,
+     144.017
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 99,
+    "fail": [
+     5.477,
+     2.563,
+     9.018
+    ],
+    "unused": [
+     8.334,
+     7.558,
+     9.17
+    ],
+    "excess_cost": [
+     67.348,
+     39.012,
+     101.157
+    ]
+   },
+   "trees + scaled own start": {
+    "engines": 99,
+    "fail": [
+     8.2,
+     4.219,
+     12.742
+    ],
+    "unused": [
+     7.353,
+     6.79,
+     7.96
+    ],
+    "excess_cost": [
+     90.977,
+     52.756,
+     133.654
+    ]
+   },
+   "trees + check own start": {
+    "engines": 99,
+    "fail": [
+     8.991,
+     4.937,
+     13.512
+    ],
+    "unused": [
+     7.186,
+     6.66,
+     7.75
+    ],
+    "excess_cost": [
+     98.031,
+     59.4,
+     140.391
+    ]
+   },
+   "trees with scaled own start": {
+    "engines": 99,
+    "fail": [
+     8.2,
+     4.219,
+     12.742
+    ],
+    "unused": [
+     7.247,
+     6.691,
+     7.848
+    ],
+    "excess_cost": [
+     90.687,
+     52.599,
+     133.294
+    ]
+   },
+   "trees with check own start": {
+    "engines": 99,
+    "fail": [
+     8.991,
+     4.937,
+     13.512
+    ],
+    "unused": [
+     7.161,
+     6.634,
+     7.73
+    ],
+    "excess_cost": [
+     97.96,
+     59.377,
+     140.286
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 99,
+    "fail": [
+     8.791,
+     4.931,
+     13.201
+    ],
+    "unused": [
+     6.633,
+     5.948,
+     7.389
+    ],
+    "excess_cost": [
+     94.606,
+     58.331,
+     135.211
+    ]
+   },
+   "states + check own start, then age": {
+    "engines": 99,
+    "fail": [
+     9.629,
+     5.692,
+     14.142
+    ],
+    "unused": [
+     6.483,
+     5.791,
+     7.223
+    ],
+    "excess_cost": [
+     102.075,
+     65.163,
+     143.539
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 99,
+    "fail_between": [
+     1.917,
+     2.298
+    ],
+    "fail": [
+     2.298,
+     0.563,
+     4.624
+    ],
+    "unused_between": [
+     20.099,
+     23.69
+    ],
+    "excess_cost_between": [
+     62.473,
+     79.256
+    ]
+   }
+  },
+  "10 flights": {
+   "states": {
+    "engines": 99,
+    "fail": [
+     9.745,
+     6.164,
+     13.745
+    ],
+    "unused": [
+     7.011,
+     6.183,
+     7.899
+    ],
+    "excess_cost": [
+     104.412,
+     71.423,
+     140.202
+    ]
+   },
+   "states small slack": {
+    "engines": 99,
+    "fail": [
+     7.234,
+     4.153,
+     10.837
+    ],
+    "unused": [
+     7.768,
+     6.89,
+     8.686
+    ],
+    "excess_cost": [
+     83.243,
+     54.311,
+     116.486
+    ]
+   },
+   "states slack": {
+    "engines": 99,
+    "fail": [
+     5.481,
+     2.991,
+     8.502
+    ],
+    "unused": [
+     8.585,
+     7.678,
+     9.521
+    ],
+    "excess_cost": [
+     68.836,
+     45.178,
+     97.127
+    ]
+   },
+   "age": {
+    "engines": 99,
+    "fail": [
+     9.252,
+     4.156,
+     14.777
+    ],
+    "unused": [
+     21.137,
+     18.678,
+     23.599
+    ],
+    "excess_cost": [
+     154.114,
+     95.608,
+     213.965
+    ]
+   },
+   "trees": {
+    "engines": 99,
+    "fail": [
+     5.914,
+     2.778,
+     9.534
+    ],
+    "unused": [
+     7.824,
+     7.146,
+     8.555
+    ],
+    "excess_cost": [
+     70.893,
+     41.133,
+     104.356
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 99,
+    "fail": [
+     8.733,
+     5.249,
+     12.753
+    ],
+    "unused": [
+     7.428,
+     6.459,
+     8.512
+    ],
+    "excess_cost": [
+     96.304,
+     64.016,
+     132.472
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 99,
+    "fail": [
+     9.048,
+     5.493,
+     13.166
+    ],
+    "unused": [
+     7.37,
+     6.404,
+     8.452
+    ],
+    "excess_cost": [
+     99.059,
+     66.052,
+     136.122
+    ]
+   },
+   "states + check own start": {
+    "engines": 99,
+    "fail": [
+     9.329,
+     5.785,
+     13.348
+    ],
+    "unused": [
+     6.991,
+     6.161,
+     7.875
+    ],
+    "excess_cost": [
+     100.516,
+     67.939,
+     136.72
+    ]
+   },
+   "states with check own start": {
+    "engines": 99,
+    "fail": [
+     9.57,
+     5.98,
+     13.642
+    ],
+    "unused": [
+     6.927,
+     6.102,
+     7.799
+    ],
+    "excess_cost": [
+     102.546,
+     69.42,
+     139.106
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 99,
+    "fail": [
+     4.858,
+     2.369,
+     7.944
+    ],
+    "unused": [
+     8.947,
+     7.921,
+     10.051
+    ],
+    "excess_cost": [
+     63.797,
+     39.764,
+     92.832
+    ]
+   },
+   "trees + scaled own start": {
+    "engines": 99,
+    "fail": [
+     5.409,
+     2.441,
+     8.911
+    ],
+    "unused": [
+     8.122,
+     7.27,
+     9.044
+    ],
+    "excess_cost": [
+     66.878,
+     38.455,
+     99.29
+    ]
+   },
+   "trees + check own start": {
+    "engines": 99,
+    "fail": [
+     5.746,
+     2.71,
+     9.286
+    ],
+    "unused": [
+     7.819,
+     7.136,
+     8.548
+    ],
+    "excess_cost": [
+     69.274,
+     40.438,
+     102.23
+    ]
+   },
+   "trees with scaled own start": {
+    "engines": 99,
+    "fail": [
+     6.26,
+     3.042,
+     10.029
+    ],
+    "unused": [
+     7.589,
+     6.772,
+     8.514
+    ],
+    "excess_cost": [
+     73.534,
+     43.017,
+     108.874
+    ]
+   },
+   "trees with check own start": {
+    "engines": 99,
+    "fail": [
+     6.597,
+     3.316,
+     10.416
+    ],
+    "unused": [
+     7.271,
+     6.622,
+     7.965
+    ],
+    "excess_cost": [
+     75.836,
+     45.019,
+     111.203
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 99,
+    "fail": [
+     8.733,
+     5.249,
+     12.753
+    ],
+    "unused": [
+     7.295,
+     6.397,
+     8.255
+    ],
+    "excess_cost": [
+     95.904,
+     63.625,
+     132.064
+    ]
+   },
+   "states + check own start, then age": {
+    "engines": 99,
+    "fail": [
+     9.373,
+     5.824,
+     13.373
+    ],
+    "unused": [
+     6.994,
+     6.164,
+     7.879
+    ],
+    "excess_cost": [
+     100.93,
+     68.367,
+     136.945
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 99,
+    "fail_between": [
+     2.179,
+     2.561
+    ],
+    "fail": [
+     2.561,
+     0.751,
+     4.927
+    ],
+    "unused_between": [
+     20.176,
+     23.913
+    ],
+    "excess_cost_between": [
+     70.405,
+     89.861
+    ]
+   }
+  }
+ },
+ "N-CMAPSS, excess cost of threshold or age limit minus that of the threshold with a monitor, lead time 5 flights": {
+  "states + scaled own start": {
+   "unrecorded": [
+    -87.496,
+    -148.959,
+    -40.638
+   ],
+   "recorded_lower_end": [
+    -31.813,
+    -70.726,
+    -0.091
+   ],
+   "recorded_upper_end": [
+    -15.031,
+    -55.062,
+    17.63
+   ]
+  },
+  "states + check own start": {
+   "unrecorded": [
+    -52.513,
+    -111.938,
+    -6.007
+   ],
+   "recorded_lower_end": [
+    -39.185,
+    -77.8,
+    -6.799
+   ],
+   "recorded_upper_end": [
+    -22.402,
+    -62.391,
+    10.966
+   ]
+  },
+  "states slack + scaled own start": {
+   "unrecorded": [
+    -88.757,
+    -150.439,
+    -41.761
+   ],
+   "recorded_lower_end": [
+    -4.875,
+    -39.161,
+    23.598
+   ],
+   "recorded_upper_end": [
+    11.907,
+    -23.454,
+    41.421
+   ]
+  },
+  "states slack": {
+   "unrecorded": [
+    -350.246,
+    -445.276,
+    -252.305
+   ],
+   "recorded_lower_end": [
+    -11.093,
+    -45.329,
+    17.925
+   ],
+   "recorded_upper_end": [
+    5.69,
+    -29.684,
+    35.869
+   ]
+  }
+ },
+ "C-MAPSS, one mode left out, 349 engines": {
+  "same set": {
+   "states": {
+    "engines": 277,
+    "fail": [
+     9.868,
+     6.588,
+     13.418
+    ],
+    "unused": [
+     7.894,
+     6.71,
+     9.531
+    ],
+    "excess_cost": [
+     92.554,
+     63.382,
+     123.733
+    ]
+   },
+   "states slack": {
+    "engines": 277,
+    "fail": [
+     1.835,
+     0.542,
+     3.369
+    ],
+    "unused": [
+     12.065,
+     10.891,
+     13.594
+    ],
+    "excess_cost": [
+     23.022,
+     11.202,
+     37.383
+    ]
+   },
+   "age": {
+    "engines": 277,
+    "fail": [
+     11.071,
+     7.581,
+     14.922
+    ],
+    "unused": [
+     80.946,
+     73.106,
+     88.482
+    ],
+    "excess_cost": [
+     194.241,
+     151.519,
+     238.011
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 277,
+    "fail": [
+     9.507,
+     6.258,
+     12.966
+    ],
+    "unused": [
+     10.524,
+     8.029,
+     13.736
+    ],
+    "excess_cost": [
+     91.544,
+     62.256,
+     122.065
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 277,
+    "fail": [
+     9.507,
+     6.258,
+     12.966
+    ],
+    "unused": [
+     10.51,
+     8.015,
+     13.723
+    ],
+    "excess_cost": [
+     91.532,
+     62.25,
+     122.046
+    ]
+   },
+   "states + check own start": {
+    "engines": 277,
+    "fail": [
+     9.868,
+     6.588,
+     13.418
+    ],
+    "unused": [
+     8.186,
+     6.915,
+     9.915
+    ],
+    "excess_cost": [
+     92.797,
+     63.554,
+     123.792
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 277,
+    "fail": [
+     9.507,
+     6.258,
+     12.966
+    ],
+    "unused": [
+     9.833,
+     7.806,
+     12.417
+    ],
+    "excess_cost": [
+     90.966,
+     62.004,
+     121.346
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 277,
+    "fail": [
+     1.474,
+     0.391,
+     2.798
+    ],
+    "unused": [
+     14.283,
+     12.003,
+     17.24
+    ],
+    "excess_cost": [
+     20.989,
+     10.795,
+     33.43
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 277,
+    "fail_between": [
+     3.189,
+     3.189
+    ],
+    "fail": [
+     3.189,
+     1.382,
+     5.415
+    ],
+    "unused_between": [
+     74.806,
+     75.035
+    ],
+    "excess_cost_between": [
+     93.425,
+     93.728
+    ]
+   }
+  },
+  "unrecorded mode": {
+   "states": {
+    "engines": 349,
+    "fail": [
+     96.633,
+     94.675,
+     98.4
+    ],
+    "unused": [
+     7.589,
+     4.282,
+     12.0
+    ],
+    "excess_cost": [
+     755.999,
+     742.351,
+     768.358
+    ]
+   },
+   "states slack": {
+    "engines": 349,
+    "fail": [
+     95.344,
+     93.004,
+     97.35
+    ],
+    "unused": [
+     9.477,
+     5.925,
+     13.513
+    ],
+    "excess_cost": [
+     747.736,
+     731.711,
+     761.625
+    ]
+   },
+   "age": {
+    "engines": 349,
+    "fail": [
+     31.519,
+     26.885,
+     36.391
+    ],
+    "unused": [
+     106.863,
+     96.903,
+     117.694
+    ],
+    "excess_cost": [
+     443.884,
+     397.921,
+     490.659
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     1.051
+    ],
+    "unused": [
+     103.252,
+     96.211,
+     110.323
+    ],
+    "excess_cost": [
+     91.31,
+     84.855,
+     97.982
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     1.051
+    ],
+    "unused": [
+     103.252,
+     96.211,
+     110.323
+    ],
+    "excess_cost": [
+     91.31,
+     84.855,
+     97.982
+    ]
+   },
+   "states + check own start": {
+    "engines": 349,
+    "fail": [
+     6.734,
+     4.298,
+     9.36
+    ],
+    "unused": [
+     81.401,
+     75.307,
+     87.585
+    ],
+    "excess_cost": [
+     143.93,
+     112.985,
+     176.277
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 349,
+    "fail": [
+     31.041,
+     26.457,
+     35.912
+    ],
+    "unused": [
+     97.197,
+     88.333,
+     106.605
+    ],
+    "excess_cost": [
+     417.407,
+     372.91,
+     463.106
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     1.051
+    ],
+    "unused": [
+     103.252,
+     96.211,
+     110.323
+    ],
+    "excess_cost": [
+     91.31,
+     84.855,
+     97.982
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 349,
+    "fail_between": [
+     31.041,
+     31.041
+    ],
+    "fail": [
+     31.041,
+     26.457,
+     35.912
+    ],
+    "unused_between": [
+     106.157,
+     106.245
+    ],
+    "excess_cost_between": [
+     438.377,
+     438.593
+    ],
+    "life_at_call_between": [
+     53.354,
+     53.388
+    ]
+   },
+   "threshold or age limit by case": {
+    "FD003mode1_to_mode2": {
+     "engines": 44,
+     "fail_between": [
+      0.0,
+      0.0
+     ],
+     "fail": [
+      0.0,
+      0.0,
+      8.042
+     ],
+     "unused_between": [
+      147.659,
+      147.659
+     ],
+     "excess_cost_between": [
+      116.267,
+      116.267
+     ],
+     "life_at_call_between": [
+      45.351,
+      45.351
+     ]
+    },
+    "FD003mode2_to_mode1": {
+     "engines": 56,
+     "fail_between": [
+      62.5,
+      62.5
+     ],
+     "fail": [
+      62.5,
+      50.0,
+      75.0
+     ],
+     "unused_between": [
+      44.0,
+      44.0
+     ],
+     "excess_cost_between": [
+      553.948,
+      553.948
+     ],
+     "life_at_call_between": [
+      71.168,
+      71.168
+     ]
+    },
+    "FD004mode1_to_mode2": {
+     "engines": 101,
+     "fail_between": [
+      0.0,
+      0.0
+     ],
+     "fail": [
+      0.0,
+      0.0,
+      3.586
+     ],
+     "unused_between": [
+      140.762,
+      140.762
+     ],
+     "excess_cost_between": [
+      114.441,
+      114.441
+     ],
+     "life_at_call_between": [
+      44.557,
+      44.557
+     ]
+    },
+    "FD004mode2_to_mode1": {
+     "engines": 148,
+     "fail_between": [
+      49.55,
+      49.55
+     ],
+     "fail": [
+      49.55,
+      41.779,
+      57.32
+     ],
+     "unused_between": [
+      52.371,
+      52.656
+     ],
+     "excess_cost_between": [
+      482.666,
+      483.156
+     ],
+     "life_at_call_between": [
+      68.924,
+      69.05
+     ]
+    }
+   },
+   "then age by case": {
+    "FD003mode1_to_mode2": 0.0,
+    "FD003mode2_to_mode1": 62.5,
+    "FD004mode1_to_mode2": 0.0,
+    "FD004mode2_to_mode1": 49.55
+   }
+  }
+ },
+ "C-MAPSS, another set (Table IV)": {
+  "same set": {
+   "states": {
+    "engines": 261,
+    "fail": [
+     9.1,
+     5.843,
+     12.644
+    ],
+    "unused": [
+     4.86,
+     4.456,
+     5.284
+    ],
+    "excess_cost": [
+     83.679,
+     55.13,
+     114.575
+    ]
+   },
+   "states slack": {
+    "engines": 261,
+    "fail": [
+     1.054,
+     0.096,
+     2.395
+    ],
+    "unused": [
+     9.27,
+     8.757,
+     9.797
+    ],
+    "excess_cost": [
+     15.36,
+     6.504,
+     27.714
+    ]
+   },
+   "age": {
+    "engines": 261,
+    "fail": [
+     7.918,
+     4.725,
+     11.239
+    ],
+    "unused": [
+     56.253,
+     51.254,
+     61.592
+    ],
+    "excess_cost": [
+     139.294,
+     103.045,
+     177.088
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 261,
+    "fail": [
+     8.333,
+     5.268,
+     11.75
+    ],
+    "unused": [
+     7.63,
+     6.179,
+     9.284
+    ],
+    "excess_cost": [
+     79.644,
+     52.098,
+     109.605
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 261,
+    "fail": [
+     8.333,
+     5.268,
+     11.75
+    ],
+    "unused": [
+     7.582,
+     6.135,
+     9.233
+    ],
+    "excess_cost": [
+     79.598,
+     52.065,
+     109.556
+    ]
+   },
+   "states + check own start": {
+    "engines": 261,
+    "fail": [
+     9.004,
+     5.811,
+     12.484
+    ],
+    "unused": [
+     5.4,
+     4.852,
+     5.999
+    ],
+    "excess_cost": [
+     83.368,
+     55.383,
+     113.634
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 261,
+    "fail": [
+     8.333,
+     5.268,
+     11.75
+    ],
+    "unused": [
+     7.373,
+     6.051,
+     8.88
+    ],
+    "excess_cost": [
+     79.394,
+     51.909,
+     109.361
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 261,
+    "fail": [
+     1.054,
+     0.096,
+     2.395
+    ],
+    "unused": [
+     11.54,
+     10.227,
+     13.042
+    ],
+    "excess_cost": [
+     16.952,
+     7.982,
+     29.591
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 261,
+    "fail_between": [
+     2.874,
+     2.874
+    ],
+    "fail": [
+     2.874,
+     1.149,
+     4.917
+    ],
+    "unused_between": [
+     53.517,
+     53.59
+    ],
+    "excess_cost_between": [
+     78.283,
+     78.387
+    ]
+   }
+  },
+  "other set, recorded mode": {
+   "states": {
+    "engines": 204,
+    "fail": [
+     9.804,
+     6.618,
+     13.235
+    ],
+    "unused": [
+     4.992,
+     4.524,
+     5.451
+    ],
+    "excess_cost": [
+     89.88,
+     62.122,
+     119.566
+    ]
+   },
+   "states slack": {
+    "engines": 204,
+    "fail": [
+     0.899,
+     0.0,
+     2.206
+    ],
+    "unused": [
+     9.455,
+     8.868,
+     10.061
+    ],
+    "excess_cost": [
+     13.835,
+     5.596,
+     25.972
+    ]
+   },
+   "age": {
+    "engines": 204,
+    "fail": [
+     8.17,
+     4.739,
+     12.173
+    ],
+    "unused": [
+     63.335,
+     56.822,
+     70.235
+    ],
+    "excess_cost": [
+     151.143,
+     110.359,
+     196.139
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 204,
+    "fail": [
+     8.824,
+     5.719,
+     12.092
+    ],
+    "unused": [
+     6.292,
+     5.331,
+     7.467
+    ],
+    "excess_cost": [
+     82.541,
+     55.415,
+     111.103
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 204,
+    "fail": [
+     9.395,
+     6.209,
+     12.745
+    ],
+    "unused": [
+     6.274,
+     5.313,
+     7.461
+    ],
+    "excess_cost": [
+     87.541,
+     59.82,
+     116.778
+    ]
+   },
+   "states + check own start": {
+    "engines": 204,
+    "fail": [
+     9.395,
+     6.209,
+     12.827
+    ],
+    "unused": [
+     5.36,
+     4.831,
+     5.903
+    ],
+    "excess_cost": [
+     86.669,
+     58.625,
+     115.922
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 204,
+    "fail": [
+     8.824,
+     5.719,
+     12.092
+    ],
+    "unused": [
+     6.258,
+     5.3,
+     7.422
+    ],
+    "excess_cost": [
+     82.509,
+     55.402,
+     111.021
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 204,
+    "fail": [
+     0.408,
+     0.0,
+     1.144
+    ],
+    "unused": [
+     10.505,
+     9.574,
+     11.57
+    ],
+    "excess_cost": [
+     9.985,
+     5.941,
+     16.82
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 204,
+    "fail_between": [
+     1.471,
+     1.716
+    ],
+    "fail": [
+     1.716,
+     0.49,
+     3.268
+    ],
+    "unused_between": [
+     59.26,
+     60.132
+    ],
+    "excess_cost_between": [
+     66.881,
+     71.024
+    ]
+   }
+  },
+  "unrecorded mode": {
+   "states": {
+    "engines": 145,
+    "fail": [
+     98.276,
+     96.552,
+     99.77
+    ],
+    "unused": [
+     93.067,
+     21.6,
+     138.889
+    ],
+    "excess_cost": [
+     791.43,
+     782.638,
+     798.821
+    ]
+   },
+   "states slack": {
+    "engines": 145,
+    "fail": [
+     98.161,
+     96.207,
+     99.77
+    ],
+    "unused": [
+     94.625,
+     22.25,
+     133.818
+    ],
+    "excess_cost": [
+     791.007,
+     782.137,
+     798.643
+    ]
+   },
+   "age": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     144.209,
+     131.374,
+     157.288
+    ],
+    "excess_cost": [
+     117.377,
+     106.878,
+     127.929
+    ]
+   },
+   "states + scaled own start": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     144.648,
+     132.904,
+     156.373
+    ],
+    "excess_cost": [
+     118.157,
+     107.185,
+     130.176
+    ]
+   },
+   "states with scaled own start": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     144.648,
+     132.904,
+     156.373
+    ],
+    "excess_cost": [
+     118.157,
+     107.185,
+     130.176
+    ]
+   },
+   "states + check own start": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     126.04,
+     115.361,
+     137.018
+    ],
+    "excess_cost": [
+     89.372,
+     81.642,
+     98.564
+    ]
+   },
+   "states + scaled own start, then age": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     129.298,
+     118.11,
+     140.233
+    ],
+    "excess_cost": [
+     93.85,
+     85.96,
+     102.156
+    ]
+   },
+   "states slack + scaled own start": {
+    "engines": 145,
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused": [
+     144.648,
+     132.904,
+     156.373
+    ],
+    "excess_cost": [
+     118.157,
+     107.185,
+     130.176
+    ]
+   },
+   "threshold or age limit": {
+    "engines": 145,
+    "fail_between": [
+     0.0,
+     0.0
+    ],
+    "fail": [
+     0.0,
+     0.0,
+     2.512
+    ],
+    "unused_between": [
+     144.209,
+     144.568
+    ],
+    "excess_cost_between": [
+     117.377,
+     118.013
+    ],
+    "life_at_call_between": [
+     44.207,
+     44.311
+    ]
+   },
+   "threshold or age limit by case": {
+    "FD001_to_FD003": {
+     "engines": 44,
+     "fail_between": [
+      0.0,
+      0.0
+     ],
+     "fail": [
+      0.0,
+      0.0,
+      8.042
+     ],
+     "unused_between": [
+      149.826,
+      149.826
+     ],
+     "excess_cost_between": [
+      120.021,
+      120.021
+     ],
+     "life_at_call_between": [
+      44.578,
+      44.578
+     ]
+    },
+    "FD002_to_FD004": {
+     "engines": 101,
+     "fail_between": [
+      0.0,
+      0.0
+     ],
+     "fail": [
+      0.0,
+      0.0,
+      3.586
+     ],
+     "unused_between": [
+      141.762,
+      142.277
+     ],
+     "excess_cost_between": [
+      116.199,
+      117.115
+     ],
+     "life_at_call_between": [
+      44.045,
+      44.195
+     ]
+    }
+   },
+   "then age by case": {
+    "FD001_to_FD003": 0.0,
+    "FD002_to_FD004": 0.0
+   }
+  }
+ },
+ "spread of the lives, standard deviation over mean": {
+  "N-CMAPSS": 0.181,
+  "FD001": 0.224,
+  "FD002": 0.226,
+  "FD003": 0.348,
+  "FD004": 0.297
+ },
+ "median lives of the cases with one mode left out": {
+  "FD003mode1_to_mode2": {
+   "recorded": 193.0,
+   "new": 286.5
+  },
+  "FD003mode2_to_mode1": {
+   "recorded": 286.5,
+   "new": 193.0
+  },
+  "FD004mode1_to_mode2": {
+   "recorded": 200.5,
+   "new": 288.0
+  },
+  "FD004mode2_to_mode1": {
+   "recorded": 288.0,
+   "new": 200.5
+  },
+  "FD001_to_FD003": {
+   "recorded": 199.0,
+   "new": 286.5
+  },
+  "FD002_to_FD004": {
+   "recorded": 199.0,
+   "new": 288.0
+  }
+ },
+ "C-MAPSS, four engine sets, excess cost at ratio 10 by engines": {
+  "states": 87.7,
+  "states slack": 32.02,
+  "states + scaled own start": 82.892,
+  "states with scaled own start": 86.829,
+  "states slack + scaled own start": 32.241,
+  "age": 177.065
+ },
+ "C-MAPSS, four engine sets, excess cost with the monitor (separate limits) minus without, ratio 10": {
+  "promised level": [
+   -4.808,
+   -10.612,
+   -0.087
+  ],
+  "slack of five cycles": [
+   0.221,
+   -2.251,
+   2.263
+  ]
+ },
+ "C-MAPSS, four engine sets, threshold or age limit": {
+  "fail_between": [
+   2.623,
+   3.187
+  ],
+  "unused_between": [
+   70.56,
+   73.195
+  ],
+  "excess_cost_between": [
+   87.487,
+   98.581
+  ]
+ },
+ "C-MAPSS, four engine sets, excess cost in percent": {
+  "threshold alone": {
+   "ratio 20": 183.09,
+   "ratio 10": 87.97,
+   "ratio 5": 40.41,
+   "ratio 2": 11.88
+  },
+  "level of 5 percent": {
+   "ratio 20": 84.72,
+   "ratio 10": 42.79,
+   "ratio 5": 21.83,
+   "ratio 2": 9.25
+  },
+  "slack of five cycles": {
+   "ratio 20": 59.31,
+   "ratio 10": 31.28,
+   "ratio 5": 17.26,
+   "ratio 2": 8.85
+  },
+  "monitor, separate limits": {
+   "ratio 20": 170.5,
+   "ratio 10": 83.27,
+   "ratio 5": 39.66,
+   "ratio 2": 13.48
+  },
+  "monitor, joint calibration": {
+   "ratio 20": 178.19,
+   "ratio 10": 86.82,
+   "ratio 5": 41.13,
+   "ratio 2": 13.72
+  },
+  "slack and monitor, separate limits": {
+   "ratio 20": 57.48,
+   "ratio 10": 31.59,
+   "ratio 5": 18.65,
+   "ratio 2": 10.88
+  },
+  "slack and monitor, joint calibration": {
+   "ratio 20": 58.57,
+   "ratio 10": 32.03,
+   "ratio 5": 18.77,
+   "ratio 2": 10.8
+  },
+  "age replacement": {
+   "ratio 20": 313.71,
+   "ratio 10": 174.99,
+   "ratio 5": 105.63,
+   "ratio 2": 64.02
+  }
+ },
+ "C-MAPSS, four engine sets, joint and separate limits": {
+  "threshold alone": {
+   "fail": 9.613,
+   "first_called_by_monitor": 0.0,
+   "unused": 8.261
+  },
+  "separate": {
+   "fail": 8.856,
+   "first_called_by_monitor": 5.37,
+   "unused": 12.642
+  },
+  "joint": {
+   "fail": 9.261,
+   "first_called_by_monitor": 5.387,
+   "unused": 12.477
+  }
+ },
+ "cells, monitor, lead time 5 percent of the median life": {
+  "MATR": {
+   "states": {
+    "fail": 7.401,
+    "first_called_by_monitor": 0.0,
+    "unused": 76.972
+   },
+   "states + scaled own start": {
+    "fail": 6.669,
+    "first_called_by_monitor": 3.617,
+    "unused": 84.23
+   },
+   "states with scaled own start": {
+    "fail": 6.89,
+    "first_called_by_monitor": 3.617,
+    "unused": 84.455
+   },
+   "states + check own start": {
+    "fail": 7.172,
+    "first_called_by_monitor": 2.122,
+    "unused": 82.986
+   }
+  },
+  "HUST": {
+   "states": {
+    "fail": 8.43,
+    "first_called_by_monitor": 0.0,
+    "unused": 45.717
+   },
+   "states + scaled own start": {
+    "fail": 7.94,
+    "first_called_by_monitor": 1.821,
+    "unused": 46.361
+   },
+   "states with scaled own start": {
+    "fail": 7.94,
+    "first_called_by_monitor": 1.821,
+    "unused": 46.361
+   },
+   "states + check own start": {
+    "fail": 8.15,
+    "first_called_by_monitor": 0.607,
+    "unused": 46.13
+   }
+  }
+ },
+ "BBOXX": {
+  "repaired": 462,
+  "28 days": {
+   "repaired_too_early": 68,
+   "records_too_short": 65,
+   "fail_percent_of_the_others": 8.87,
+   "fail_percent_with_them": 15.044,
+   "separate_halves_percent": {
+    "0.1": 12.5,
+    "0.2": 20.702
+   }
+  },
+  "56 days": {
+   "repaired_too_early": 146,
+   "records_too_short": 119,
+   "fail_percent_of_the_others": 7.4,
+   "fail_percent_with_them": 21.369,
+   "separate_halves_percent": {
+    "0.1": 10.198,
+    "0.2": 17.564
+   }
+  }
+ },
+ "replay": {
+  "engines": {
+   "settings": 648,
+   "near": 648,
+   "share": 100.0,
+   "closed_form_share": 89.969,
+   "single_cases": 5832,
+   "single_share": 90.329,
+   "single_median_deviation": 10.798
+  },
+  "cells": {
+   "settings": 216,
+   "near": 200,
+   "share": 92.593,
+   "closed_form_share": 50.0,
+   "single_cases": 2592,
+   "single_share": 61.806,
+   "single_median_deviation": 22.833
+  }
+ },
+ "age limit in a single set": {
+  "settings": 24,
+  "largest": [
+   16.365,
+   13.131,
+   12.349
+  ],
+  "scatter_points": {
+   "FD001": 2.4,
+   "FD002": 2.12,
+   "FD003": 2.4,
+   "FD004": 2.12
+  }
+ },
+ "uncut lives, one mode left out, 349 engines": {
+  "source": "S11/uncut",
+  "divisions": [
+   6,
+   6,
+   6,
+   6
+  ],
+  "unrecorded mode": {
+   "states": {
+    "engines": 349,
+    "fail": [
+     95.845,
+     93.982,
+     97.564
+    ],
+    "unused": [
+     24.322,
+     11.852,
+     42.875
+    ],
+    "excess_cost": [
+     753.19,
+     739.882,
+     765.501
+    ]
+   },
+   "plane": {
+    "engines": 349,
+    "fail": [
+     88.061,
+     85.53,
+     90.402
+    ],
+    "unused": [
+     58.528,
+     46.012,
+     73.331
+    ],
+    "excess_cost": [
+     718.988,
+     703.185,
+     733.673
+    ]
+   },
+   "mean": {
+    "engines": 349,
+    "fail": [
+     97.564,
+     95.893,
+     99.045
+    ],
+    "unused": [
+     6.667,
+     2.74,
+     10.725
+    ],
+    "excess_cost": [
+     762.087,
+     750.189,
+     772.628
+    ]
+   },
+   "trees": {
+    "engines": 349,
+    "fail": [
+     95.702,
+     93.505,
+     97.612
+    ],
+    "unused": [
+     33.022,
+     11.106,
+     61.026
+    ],
+    "excess_cost": [
+     753.628,
+     740.089,
+     765.932
+    ]
+   },
+   "vote": {
+    "engines": 349,
+    "fail": [
+     88.73,
+     85.482,
+     91.977
+    ],
+    "unused": [
+     14.669,
+     11.54,
+     18.083
+    ],
+    "excess_cost": [
+     705.597,
+     683.769,
+     727.316
+    ]
+   },
+   "vote learned": {
+    "engines": 349,
+    "fail": [
+     97.517,
+     95.893,
+     98.854
+    ],
+    "unused": [
+     5.885,
+     3.353,
+     8.68
+    ],
+    "excess_cost": [
+     761.702,
+     750.167,
+     771.662
+    ]
+   },
+   "units": {
+    "engines": 349,
+    "fail": [
+     85.578,
+     82.044,
+     89.016
+    ],
+    "unused": [
+     49.219,
+     36.22,
+     63.671
+    ],
+    "excess_cost": [
+     701.39,
+     681.097,
+     720.178
+    ]
+   },
+   "age": {
+    "engines": 349,
+    "fail": [
+     31.519,
+     26.885,
+     36.391
+    ],
+    "unused": [
+     106.863,
+     96.903,
+     117.694
+    ],
+    "excess_cost": [
+     443.884,
+     397.921,
+     490.659
+    ]
+   },
+   "states or age": {
+    "engines": 349,
+    "fail": [
+     30.946,
+     26.408,
+     35.77
+    ],
+    "unused": [
+     106.315,
+     96.413,
+     117.033
+    ],
+    "excess_cost": [
+     438.003,
+     392.466,
+     484.497
+    ]
+   }
+  },
+  "same set": {
+   "states": {
+    "engines": 261,
+    "fail": [
+     11.194,
+     7.631,
+     15.026
+    ],
+    "unused": [
+     10.689,
+     8.708,
+     13.345
+    ],
+    "excess_cost": [
+     106.643,
+     74.592,
+     141.255
+    ]
+   },
+   "plane": {
+    "engines": 261,
+    "fail": [
+     9.285,
+     6.13,
+     12.784
+    ],
+    "unused": [
+     10.268,
+     8.321,
+     12.883
+    ],
+    "excess_cost": [
+     89.312,
+     60.513,
+     120.69
+    ]
+   },
+   "mean": {
+    "engines": 261,
+    "fail": [
+     10.811,
+     7.394,
+     14.745
+    ],
+    "unused": [
+     8.861,
+     7.594,
+     10.509
+    ],
+    "excess_cost": [
+     101.67,
+     71.353,
+     136.206
+    ]
+   },
+   "trees": {
+    "engines": 173,
+    "fail": [
+     8.382,
+     4.624,
+     12.717
+    ],
+    "unused": [
+     10.766,
+     9.476,
+     12.164
+    ],
+    "excess_cost": [
+     81.59,
+     47.394,
+     120.278
+    ]
+   },
+   "vote": {
+    "engines": 173,
+    "fail": [
+     6.84,
+     3.276,
+     10.597
+    ],
+    "unused": [
+     19.359,
+     16.887,
+     21.972
+    ],
+    "excess_cost": [
+     74.422,
+     41.14,
+     109.162
+    ]
+   },
+   "vote learned": {
+    "engines": 173,
+    "fail": [
+     10.983,
+     6.647,
+     15.607
+    ],
+    "unused": [
+     9.169,
+     7.948,
+     10.52
+    ],
+    "excess_cost": [
+     103.411,
+     65.16,
+     144.009
+    ]
+   },
+   "units": {
+    "engines": 173,
+    "fail": [
+     8.671,
+     4.624,
+     13.006
+    ],
+    "unused": [
+     16.858,
+     14.845,
+     18.943
+    ],
+    "excess_cost": [
+     89.203,
+     51.97,
+     128.305
+    ]
+   },
+   "age": {
+    "engines": 261,
+    "fail": [
+     10.728,
+     7.28,
+     14.559
+    ],
+    "unused": [
+     80.966,
+     73.039,
+     88.876
+    ],
+    "excess_cost": [
+     189.573,
+     147.52,
+     234.495
+    ]
+   },
+   "states or age": {
+    "engines": 261,
+    "fail": [
+     4.151,
+     1.98,
+     6.577
+    ],
+    "unused": [
+     76.285,
+     68.496,
+     84.337
+    ],
+    "excess_cost": [
+     106.338,
+     78.247,
+     137.113
+    ]
+   }
+  }
+ }
+}

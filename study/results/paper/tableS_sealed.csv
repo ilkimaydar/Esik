@@ -10,4 +10,7 @@ age replacement,9.3,21.1,9.3,21.1,10.8,16.5,10.8,16.5
 "with monitor, distance without scaling",9.7,6.4,9.6,6.9,5.4,17.7,5.4,18.9
 "with monitor, Mahalanobis distance",9.7,6.5,9.5,7.1,5.4,32.7,5.4,32.1
 "with monitor, residual chart",9.4,7.4,9.3,7.9,1.4,32.8,2.7,30.2
+threshold or age limit,2.3,20.1,2.6,20.2,0.0,20.8,0.0,21.8
+"boosted trees with monitor, scaled distance",8.2,7.2,6.3,7.6,1.4,34.1,1.4,34.0
+"boosted trees with monitor, without scaling",9.0,7.2,6.6,7.3,2.7,13.0,5.4,14.6
 threshold equal to the lead time,83.8,1.8,74.8,2.2,67.6,17.6,37.8,10.4

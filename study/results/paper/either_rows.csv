@@ -1,0 +1,17 @@
+table,part,never,unused,fail,low,high,life,price
+sealed,b,0,20.797,0.0,0.0,4.863,,
+sealed,a,,20.099,2.298,0.563,4.624,,
+check,,,,31.041,26.457,35.912,53.354,62.29900000000001
+remedies,like,0,53.517,2.874,1.149,4.917,,
+remedies,known,0,59.26,1.716,0.49,3.268,,
+remedies,unknown,0,144.209,0.0,0.0,2.512,,
+monitors,FD003mode1_to_mode2,,147.659,0.0,,,45.351,
+monitors,FD003mode2_to_mode1,,44.0,62.5,,,71.168,
+monitors,FD004mode1_to_mode2,,140.762,0.0,,,44.557,
+monitors,FD004mode2_to_mode1,,52.371,49.55,,,68.924,
+monitors,FD001_to_FD003,,149.826,0.0,,,44.578,
+monitors,FD002_to_FD004,,141.762,0.0,,,44.045,
+ssealed,B5,,20.797,0.0,,,,
+ssealed,A5,,20.099,2.298,,,,
+ssealed,B10,,21.838,0.0,,,,
+ssealed,A10,,20.176,2.561,,,,

@@ -245,10 +245,39 @@ def by_name(key, B):
     fleet = [N[k] for k in ("FD001_to_FD003", "FD002_to_FD004") if k in N]
     if p[:2] == ["remedy", "known"] and p[2] in ("none", "slack") and fleet:
         return by_machine(fleet, {"none": "states", "slack": "states slack"}[p[2]], 1, 1)
+    left = {k: r for k, r in N.items() if "_to_mode" in k}               # one failure mode of a set is missing among the past machines
+    if key == "either.unknown" and left:                                 # after a call of the monitor, which came in time for all of them, only the age limit is left
+        return by_machine(list(left.values()), "states + scaled own start, then age", 2, 1)
+    if p[:2] == ["then_age", "second"] and f"{p[2].upper()}mode2_to_mode1" in left:
+        return by_machine([left[f"{p[2].upper()}mode2_to_mode1"]], "states + scaled own start, then age", 2, 1)
+    if p[0] == "uncut":                                                  # run S11: the same cases with and without the cut of the remaining lives
+        cut, free = ([Rows(f) for f in sorted(glob.glob(os.path.join(RUNS, "S11", d, "used_*.npz")))] for d in ("cut", "uncut"))
+        if not free:
+            return None
+        rule = {"states": "states", "trees": "trees", "either": "states or age"}.get(p[1])
+        if rule:
+            return by_machine(free, rule, 2, 1)
+        if p[1] == "least":
+            return min(by_machine(free, t, 2, 1) for t in ("states", "plane", "mean", "trees", "vote", "vote learned", "units"))
+        return {"unused": lambda: by_machine(free, "states", 0, 2), "control": lambda: by_machine(cut, "states", 0, 2), "divisions": lambda: free[0].get("states")[0].max()}[p[1]]()
     if key == "newmode.failed.network":
         v = [r for k, r in B["nets"].items() if "_to_mode" in k]
         return by_machine(v, "network", 2, 1) if v else None
     return None
+
+
+def either(rows, kind, lead=None):
+    """threshold or age limit, whichever comes first, from the stored rows of the two single rules. The rows hold sums over the divisions, so for one machine this is the largest
+    share of divisions in which both can fail and the smallest number of unused cycles; where every machine is judged once the values are exact. Means over the machines"""
+    fail = least = both = n = 0.0
+    for judged, a, b, kinds in rows:
+        m = (kinds == kind) & (judged > 0)
+        d = judged[m]
+        fail += (np.minimum(a[1][m], b[1][m]) / d).sum()
+        both += (np.maximum(0, a[1][m] + b[1][m] - d) / d).sum()
+        least += (np.maximum(a[2][m], b[2][m]) / d).sum()
+        n += m.sum()
+    return fail / n, least / (n - both)
 
 
 def tables(B):
@@ -271,6 +300,11 @@ def tables(B):
     if fleet:
         for r in T("table_remedies.csv"):
             for who, kind in (("like", 0), ("known", 1), ("unknown", 2)):
+                if r["rule"] == "threshold or age limit":
+                    v = either([(x.get("states")[0], x.get("states"), x.get("age"), x.kind) for x in fleet], kind)
+                    add("remedies", r, f"{who}_fail", v[0], 100)
+                    add("remedies", r, f"{who}_unused", v[1])
+                    continue
                 for f, row in (("fail", 1), ("never", 6), ("unused", 2)):
                     v = by_machine(fleet, NAMES[r["rule"]], kind, row, "0.05" if r["rule"] == "level of 5 percent" else LEVEL)
                     add("remedies", r, f"{who}_{f}", v, 1 if row == 2 else 100)
@@ -295,6 +329,12 @@ def tables(B):
             z = np.load(p)
             K, X = z["keys"].tolist(), z["unit"]
             for r in T("table_sealed.csv"):
+                if r["rule"] == "threshold or age limit":
+                    a, b = X[K.index("5|0.1|states")], X[K.index("5|0.1|age")]
+                    v = either([(a[0], a, b, np.zeros(a.shape[1]))], 0)
+                    add("closed", r, f"{part}_fail", v[0], 100)
+                    add("closed", r, f"{part}_unused", v[1])
+                    continue
                 u = X[K.index("5|0.1|" + {"threshold alone": "states", "monitor, scaled distance": "states with scaled own start", "monitor, without scaling": "states with check own start", "boosted trees": "trees", "age replacement": "age"}[r["rule"]])]
                 m = u[0] > 0
                 for name, row in (("fail", 1), ("never", 6)):

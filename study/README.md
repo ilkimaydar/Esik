@@ -15,7 +15,7 @@ The notebook `Esik_Benchmarks.ipynb` at the top of the repository repeats the ma
 | `src/networks/` | `s5.py`: the small networks on the same splits |
 | `src/public_predictions/` | `yy_late.py`: late and never in the public predictions of another group |
 | `src/case/` | the running example: one engine with a known and one with an unknown failure mode |
-| `src/tables/` | `final.py` and `deliver.py` turn the rows of the runs into tables and figure series with intervals, `judge.py` gives the verdict on every hypothesis of the plans, `recount.py` counts the main numbers again with code of its own |
+| `src/tables/` | `final.py` and `deliver.py` turn the rows of the runs into tables and figure series with intervals, `judge.py` gives the verdict on every hypothesis of the plans, `two_checks.py`, `further_numbers.py`, `further_numbers_2.py` and `uncut_lives.py` compute values that reviews of the draft asked for (`second_count.py` counts the newest of them once more), `paper_tables.py` runs the programs of `text/`, which wrote every table and every derived number in `results/paper/`, and compares, `recount.py` counts the main numbers again with code of its own |
 | `src/fetch_public.py` | fetches the C-MAPSS engines and compares the checksums |
 | `results/` | `runs/`: what every run wrote (rows per machine, summaries); `runs_short/`: the few rows of them that the notebook needs; `final/`: numbers with intervals and figure series; `case/`: the running example; `paper/`: the numbers behind every table, `printed_numbers.csv` lists every number of the text with its file; `figures/`; `published/`: errors that others published, with their source |
 | `plans/` | hypotheses, limits and programs that were fixed before the runs, with all additions |
@@ -76,9 +76,10 @@ Machine of all runs: Google Colab, high-memory runtime without a graphics proces
 | S9a | engines: the replay in every single division | `cd src/rule; RUL_SHORT=1 RUL_BARE=1 RUL_ONLY=used RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 18` | 7.1 | beside other jobs | `results/runs/S9a/` |
 | S9b | battery cells: the replay in every single division | `cd src/rule; RUL_SHORT=1 RUL_BARE=1 RUL_CUT=0.6 RUL_SLOW=1 RUL_ONLY=used RUL_SETS=MATR,HUST python3 run.py --jobs 8 --minutes 18` | 7.5 | beside other jobs | `results/runs/S9b/` |
 | S10 | two further checks: separate halves with the chosen monitor; records that ended early, counted as another group defines them | `cd src/rule; RUL_SHORT=1 RUL_HALVES=1 RUL_ONLY=used,newmode,running RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 15` | 9.0 | beside other jobs | `results/runs/S10/` |
+| S11 | engines with an unrecorded failure mode, with and without the usual cut of the remaining lives at 125 cycles | `cd src/rule; bash both.sh 8` | 4.4 | beside other jobs | `results/runs/S11/` |
 | S6 | late and never in the public predictions of another group | `cd src/public_predictions; python3 -B yy_late.py --minutes 24` | 2.2 | beside other jobs | `results/runs/S6/` |
 
-The finished runs took 158 minutes together. The running example takes about 11 processor seconds.
+The finished runs took 163 minutes together. The running example takes about 11 processor seconds.
 
 ## Data
 All data sets are public. Addresses, versions, licences and what may be passed on stand in `DATA_SOURCES.md`. No raw data lie in this archive; the programs fetch what they need and compare checksums.
@@ -92,6 +93,7 @@ python3 src/fetch_public.py                                                  # C
 mkdir -p src/case/results && python3 src/case/case.py                        # the running example, result in src/case/results
 cd src/rule && RUL_SHORT=1 RUL_ONLY=used,official RUL_SETS=FD001 python3 run.py --jobs 2 --minutes 10     # the rule on one set, result in src/rule/out
 cd ../.. && python3 src/tables/recount.py                                    # main numbers, PASS or FAIL
+python3 src/tables/paper_tables.py                                           # every table again from the stored results, half a minute
 python3 tests/check_statements.py                                            # the statements of our experiments on random cases, half a minute
 ```
 
@@ -102,6 +104,8 @@ python3 src/tables/judge.py - S1 S1,S3a S3a,S3b S2 --save verdicts.json      # f
 python3 src/tables/final.py - S1 S1,S3a S3a,S3b S2 final.json
 python3 src/tables/deliver.py final.json tables
 python3 src/tables/by_division.py S9a - final.json replay_by_division.json
+python3 src/tables/two_checks.py results/runs/S10 two_checks.json
+for f in further_numbers further_numbers_2 uncut_lives; do python3 src/tables/$f.py FOLDER; done; python3 src/tables/second_count.py
 ```
 
 ## Limits

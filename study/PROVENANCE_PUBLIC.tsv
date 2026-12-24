@@ -1,7 +1,7 @@
 file	sha256 of the file as it was used	difference
-CHANGELOG.md	eca0941344ef75611b967fa4308cef0560c96212db65bd8dd93875ed23742a72	words replaced in comments and texts, the program is the same
-DATA_SOURCES.md	adf0b2f4c2b1c436a3bc78c08d42c28c52f020acd738a6c2756280f70b426547	words replaced in comments and texts, the program is the same
-README.md	6a8e7081d01675b94a230e75a4422af0522385aacfe40ce47931229de4700eea	front page of the experiments, written for the public repository
+CHANGELOG.md	3b5f500d9ca4808c539618d8dd4bbd76c714ac9fde55b8b3d9d7aa33609d72d8	words replaced in comments and texts, the program is the same
+DATA_SOURCES.md	a2f6a2a90b173c7863f1c2942639ba6268699adf1e9a2b5bb6099bee316aaae3	words replaced in comments and texts, the program is the same
+README.md	6dddf7b8e931e97c1dc710500372e912f7cdaac7ffd989dc168d8dda94544154	front page of the experiments, written for the public repository
 plans/PLAN_JOBS.md	1e98d5d04a2a89cea4a69884b6ffa831f2996279406cf292f90e0632cd4ac6b5	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM1.md	1ab76f07673838bb9c41960931b26cf8068d6ed7fdc4f85c475825051ea71221	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM10.md	b57f0eca4609f5846ec146b9ac0abfb31cf64be0f134011be31db5ab971a6d44	words replaced in comments and texts, the program is the same
@@ -11,6 +11,7 @@ plans/PLAN_JOBS_ADDENDUM6.md	d8724bfa5f1aec62259c0bc74027e817248e01c674dc021934e
 plans/PLAN_JOBS_ADDENDUM7.md	9288d32c4e7737a6c13a7c8ad8bde2b058c10b96db694eb0341eb5ed9f9d34f7	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM8.md	4bd8f7f2e7d398b12af5d8692270b1fa3e1d467c938114c7dfb61ae468cb1df5	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM9.md	4050cf0cf13bc106fee3a29c27caf21043c8c892d8f8f90e922242de81987477	words replaced in comments and texts, the program is the same
+plans/PLAN_R2.md	bf0a2b81db0834d728ec28753f03fcebaef909b5abca3f3452bc550e97f97365	words replaced in comments and texts, the program is the same
 plans/PLAN_S5.md	7c378b67d842ab5f535287f5b3d2554352c5a64845a71337f6d5c6f4ade82dae	words replaced in comments and texts, the program is the same
 plans/PLAN_S5_ADDENDUM2.md	fe1114eef246c093371a5940d7203bfd864b5ab621ecfd45011c65d5eb3b7143	words replaced in comments and texts, the program is the same
 plans/PLAN_S6.md	1fb9a56b5a1de0b8a38f08a7da888d41b1555c99df8d5228cbe7aa8c4f5ca59f	words replaced in comments and texts, the program is the same
@@ -20,7 +21,8 @@ src/fetch_public.py	92c49a5e534abe6601ae893715195fc728bc56dd1c04a7b224b744bc49c6
 src/networks/s5.py	84c60f3cfd7988e49c908afb0a03ed308a7384bc38f8d9a4f28bc7d287df898d	words replaced in comments and texts, the program is the same
 src/rule/edge.py	657c1d820ead7c22b6dee079f2624321dbea86bea8417ec2dfcde5aad0a861d9	words replaced in comments and texts, the program is the same
 src/tables/final.py	39976a9afd8ea3bc87aa24d04efe92c685ab6bc61e5c1bf1f784aacfd86e1969	words replaced in comments and texts, the program is the same
-src/tables/recount.py	f4e8fdf60085fea7c5e6810d98e7cc1cbdb360b9f4dab15564d28e8b0fa2845a	words replaced in comments and texts, the program is the same
+src/tables/recount.py	21c09a6e63347e49d4b690663ac22f62096f12899f42654337a316f3f3c597b3	words replaced in comments and texts, the program is the same
+src/tables/text/derive_more.py	5536a8f5e2285bd6e84fef7abca450c1384f895461f0ccb4d46b0352a846170d	words replaced in comments and texts, the program is the same
 tests/check_theorem3.py	9b9c4e3b035dc0fe25703fb2866d57541ead6b1d4fbafcd2da5841dcfe6baf31	words replaced in comments and texts, the program is the same
 tests/test_known_result.py	1c3641a23c1c086a79e0c6e6707d3e48ff523fc2768e0f75985c11bcc4bea08b	words replaced in comments and texts, the program is the same
 tests/test_rule_property.py	7f6b06f67c31e4e3bdbbf8a6b8fb117b57dbad75cb69291f54d8435627e90600	words replaced in comments and texts, the program is the same

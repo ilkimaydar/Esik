@@ -94,6 +94,7 @@ if __name__ == "__main__":
     import rules, edge
     try: RES["cmapss_data"] = DT.get_cmapss()
     except Exception as e: RES["cmapss_data"] = dict(error=repr(e)[:500]); print("C-MAPSS not available", e)
+    INSIDE = os.environ.get("RUL_INSIDE") == "1"      # plan R2: only the four cases in which one failure mode of FD003 or FD004 is left out, three tasks of two divisions each
     sub = ["FD003"] if Q else ["FD004", "FD002", "FD003", "FD001"]; ok = "error" not in RES["cmapss_data"]; NF = 3 if Q else 8; SETS = [x for x in os.environ.get("RUL_SETS", "").split(",") if x]; queue, run, D, parts, want, tick, stop = [], {}, {}, {}, {}, 0, False
     def add(kind, name, args, rank, step=1.):
         """tasks in rounds: the i-th task of a set waits until the i-th tasks of the sets with a lower rank have started; step 0.5: two tasks per round"""
@@ -108,7 +109,7 @@ if __name__ == "__main__":
         if "running" in ONLY: add("running", nm, [(d, k, 1 if ONE else 2 if SH else 4) for k in range(1 if ONE else 6 if SH else 10)], .1 if big else .2)
         if "cells" in ONLY and d["cell"]: add("fold", nm, [(d, k, NF) for k in range(NF)], .1, 0.)
         if "newmode" in ONLY and nm == "MATR" and 0 < (d["batch"] == 3).sum() < len(d["T"]): e = dict(d, name="MATR>batch 3", role=(d["batch"] == 3).astype(int), kind=(d["batch"] == 3).astype(int), lean=True); D[e["name"]] = e; add("used", e["name"], many(e, range(3 if SH else 4), lambda k: 1), .15)
-    cells = ("MATR",) if ONLY == ["newmode"] else ("HUST", "MATR") if {"cells", "edge", "used", "running", "newmode"} & set(ONLY) else ()      # firsts: engines only
+    cells = () if INSIDE else ("MATR",) if ONLY == ["newmode"] else ("HUST", "MATR") if {"cells", "edge", "used", "running", "newmode"} & set(ONLY) else ()      # firsts: engines only
     for nm in cells:
         if not SETS or nm in SETS: add("bload", nm, [nm], -1)
     if ok:
@@ -127,12 +128,12 @@ if __name__ == "__main__":
             d = DT.cmapss(fd); L = lab[fd]
             for m in (0, 1):
                 e = dict(d, name=f"{fd} mode {m + 1}>mode {2 - m}", role=(L != m).astype(int), kind=np.where(L != m, 2, 0), lean=True); D[e["name"]] = e
-                if big: add("used", e["name"], many(e, range(4 if SH else 6 if fd == "FD003" else 5), lambda k: 1), 0. if fd == "FD004" else .01, .5)
+                if big: add("used", e["name"], many(e, range(3 if INSIDE else 4 if SH else 6 if fd == "FD003" else 5), lambda k: 1), 0. if fd == "FD004" else .01, .5)
                 for q in ((2,) if Q else (1, 2, 5, 10, 20) if fd == "FD003" else (2, 5, 10, 20)) if few else ():      # the first failures of the unknown mode enter the library, nothing else is changed; the others are new
                     jobs = []
                     for k in range(1 if Q else 3 if SH else 5): keep = np.random.default_rng([32, m, k]).permutation(np.flatnonzero(L != m))[:q]; role = (L != m).astype(int); role[keep] = 0; jobs += many(dict(d, name=f"{fd} mode {m + 1} and {q} of mode {2 - m}", role=role, keep=keep, kind=np.where(L != m, 2, 0), lean=True), [k], lambda k: 1)
                     D[jobs[0][0]["name"]] = jobs[0][0]; add("used", jobs[0][0]["name"], jobs, .1 if q == 5 else .2)
-        for x, y in ([("FD001", "FD003")] if Q else [("FD001", "FD003"), ("FD002", "FD004"), ("FD003", "FD001"), ("FD004", "FD002")]):
+        for x, y in () if INSIDE else ([("FD001", "FD003")] if Q else [("FD001", "FD003"), ("FD002", "FD004"), ("FD003", "FD001"), ("FD004", "FD002")]):
             up = y in lab
             if not (big or up): continue
             d = DT.cmapss(x, y); n0 = int((d["role"] == 0).sum()); n = len(d["X"])

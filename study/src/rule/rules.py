@@ -59,6 +59,7 @@ def judge(rec, cal, Tc, new, ids, Tn, tag, Ls, alphas, forms=(("", None, 0),), a
                 if R.order(len(me), al) <= len(me): rec.add(f"{L}|{al}|{tag} interval path", ids[e], run(L + quantile(me, al)), Te, L)
             A = int(-quantile(-(Tr - L).astype(float), al))      # age limit of the same level
             if age: rec.add(f"{L}|{al}|age", ids[e], np.full(len(e), A), Te, L)
+            if age: r0 = run(quantile(sc, al)); rec.add(f"{L}|{al}|{tag} or age", ids[e], np.minimum(r0, A), Te, L, A < r0)      # plan R2: threshold or age limit, whichever comes first
             for nm, (hi, hn) in (guard or {}).items():      # a guard calls a machine whose distance exceeds the order statistic (level 0.05) of the largest distances of the past machines
                 Di = np.array([hi[i][Tc[i] - L - FIRST] for i in c]); g = quantile(Di, .05); r2 = np.array([FIRST + int(np.searchsorted(hn[i], g, side="right")) if hn[i][-1] > g else 10 ** 9 for i in e]); r1 = run(quantile(sc, al)); rec.add(f"{L}|{al}|{tag} + {nm}", ids[e], np.minimum(r1, r2), Te, L, r2 < r1)
                 sj = quantile(np.where(Di > g, -np.inf, sc), al); rj = run(sj); rec.add(f"{L}|{al}|{tag} with {nm}", ids[e], np.minimum(rj, r2), Te, L, r2 < rj)      # calibrated together (MATH.md, Theorem 6): a past machine that the monitor calls in time needs no protection by the threshold, its score is minus infinity

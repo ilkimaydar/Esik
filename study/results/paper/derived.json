@@ -87,6 +87,7 @@
   "RUL-S10_two_checks/out/running_FD003_old_alarm_2.5.npz": "80ee27f6473ccdea5929ae217b0acc696a95e72221c98956283385c85dd557b2",
   "RUL-S10_two_checks/out/running_FD004_old_alarm_2.5.npz": "23d00c0cd6a809022305e7a86e8ace44a479a31ab45561fcc0a24cb7fc589978",
   "RUL-S4a_ncmapss/out/ncmapss_B.npz": "2f0f3ea0031fc727f78701a556d58ce5d6e1dd99e110b161fa62473860e848af",
+  "referee2_numbers.json": "0b2a2db213db3774cf13048024110ef478b6ec10c09ec133284ae2c9bef1dc60",
   "RUL-S1_main_engines/RUN_LOG.md": "861101af268c7b146b821c8ef1a9230948d30923f4925950c4978f56039b0795",
   "RUL-S2_unknown_mode/RUN_LOG.md": "5dffc9c68978cc9e00bb90a4266db21067fe4430abf804f238fa35ddc4832813",
   "RUL-S3a_cells/RUN_LOG.md": "0a212a2ac05b150be039e9c455691e753c0f38631ac87b0693badb22d5ced96b",
@@ -98,7 +99,8 @@
   "RUL-S4c_bboxx/RUN_LOG.md": "ca3c6e9339b337de9137244096df829827ff0514af1b6122b36e1258bf064909",
   "RUL-S9a_engines_by_division/RUN_LOG.md": "7d52f88043b5d2c9b7f272f29e5d7d82243233ba7463a634a30eaf228e10149a",
   "RUL-S9b_cells_by_division/RUN_LOG.md": "69894349e1839990b04b2de8746c9c72dbcf88eea00e4fd67e41a4b997b63ace",
-  "RUL-S10_two_checks/RUN_LOG.md": "eacba2b56680d52c0bd4bc5736261029e107b44ecb116381bfde7dc41effa3f3"
+  "RUL-S10_two_checks/RUN_LOG.md": "eacba2b56680d52c0bd4bc5736261029e107b44ecb116381bfde7dc41effa3f3",
+  "RUL-S11_uncut_lives/RUN_LOG.md": "9ff45694549c76327f189f09f6922eb0b6b46e910681e30fd8f695b968e91194"
  },
  "keys": {
   "remedy.known.none": {
@@ -1985,6 +1987,258 @@
    "unit": "fraction",
    "how": "sealed.other.fail / sealed.other.n"
   },
+  "either.unknown": {
+   "value": 0.31041,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / threshold or age limit / fail"
+  },
+  "either.sealed.b": {
+   "value": 0.0,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / threshold or age limit / fail"
+  },
+  "either.sealed.unused": {
+   "value": 20.797,
+   "round": "int",
+   "unit": "flights",
+   "how": "referee2_numbers.json: the same / unused"
+  },
+  "either.sealed.recorded": {
+   "value": 20.099,
+   "round": "int",
+   "unit": "flights",
+   "how": "referee2_numbers.json: N-CMAPSS, recorded components / 5 flights / threshold or age limit / unused_between / 0: at least"
+  },
+  "either.sealed.shortest": {
+   "value": 65,
+   "round": "int",
+   "unit": "flights",
+   "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / who is missed / shortest life of an engine that the threshold misses"
+  },
+  "either.sealed.limit.max": {
+   "value": 63,
+   "round": "int",
+   "unit": "flights",
+   "how": "referee2_numbers.json: the same / age_limits, largest"
+  },
+  "sealed.b.monitor.unused": {
+   "value": 34.819,
+   "round": "int",
+   "unit": "flights",
+   "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / states with scaled own start / unused"
+  },
+  "then_age.second.fd003": {
+   "value": 0.625,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / then age by case / FD003mode2_to_mode1"
+  },
+  "then_age.second.fd004": {
+   "value": 0.4955,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / then age by case / FD004mode2_to_mode1"
+  },
+  "cost.unknown.none": {
+   "value": 7.55999,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / states / excess_cost"
+  },
+  "cost.unknown.monitor": {
+   "value": 0.9131,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / states + scaled own start / excess_cost"
+  },
+  "cost.unknown.age": {
+   "value": 4.43884,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / age / excess_cost"
+  },
+  "cost.unknown.either": {
+   "value": 4.38377,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: the same / threshold or age limit / excess_cost_between / 0"
+  },
+  "cost.sealed.either": {
+   "value": 0.38311999999999996,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / threshold or age limit / excess_cost"
+  },
+  "cost.sealed.monitor": {
+   "value": 1.25808,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: the same / states + scaled own start / excess_cost"
+  },
+  "cost.monitor": {
+   "value": 0.8327,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, four engine sets, excess cost in percent / monitor, separate limits / ratio 10"
+  },
+  "check.matr": {
+   "value": 0.03617,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: cells, monitor / MATR / states + scaled own start / first_called_by_monitor"
+  },
+  "check.hust": {
+   "value": 0.01821,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: cells, monitor / HUST / states + scaled own start / first_called_by_monitor"
+  },
+  "bb.first": {
+   "value": 400,
+   "round": "int",
+   "unit": "days",
+   "how": "first decision of the plan (PLAN_SEALED.md)"
+  },
+  "bb.early": {
+   "value": 68,
+   "round": "int",
+   "unit": "batteries",
+   "how": "referee2_numbers.json: BBOXX / 28 days / repaired_too_early"
+  },
+  "bb.early.56": {
+   "value": 146,
+   "round": "int",
+   "unit": "batteries",
+   "how": "referee2_numbers.json: BBOXX / 56 days / repaired_too_early"
+  },
+  "bb.fail.all": {
+   "value": 0.15044000000000002,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: BBOXX / 28 days / fail_percent_with_them"
+  },
+  "bb.fail.all.56": {
+   "value": 0.21369,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: BBOXX / 56 days / fail_percent_with_them"
+  },
+  "bb.fail20.halves": {
+   "value": 0.20702,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: BBOXX / 28 days / separate_halves_percent / 0.2"
+  },
+  "replay.tight.cells": {
+   "value": 0.92593,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / cells / share"
+  },
+  "replay.tight.single.engines": {
+   "value": 0.9032899999999999,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / engines / single_share"
+  },
+  "replay.median.engines": {
+   "value": 0.10798,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / engines / single_median_deviation"
+  },
+  "formula.tight.engines": {
+   "value": 0.89969,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / engines / closed_form_share"
+  },
+  "replay.tight.single.cells": {
+   "value": 0.6180599999999999,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / cells / single_share"
+  },
+  "replay.median.cells": {
+   "value": 0.22832999999999998,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / cells / single_median_deviation"
+  },
+  "formula.tight.cells": {
+   "value": 0.5,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: replay / cells / closed_form_share"
+  },
+  "uncut.states": {
+   "value": 0.95845,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / states / fail"
+  },
+  "uncut.trees": {
+   "value": 0.95702,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / trees / fail"
+  },
+  "uncut.either": {
+   "value": 0.30946,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / states or age / fail"
+  },
+  "uncut.least": {
+   "value": 0.85578,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / smallest share of the other six predictors"
+  },
+  "uncut.unused": {
+   "value": 10.689,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "read_r2.json: R2b / unused_uncut"
+  },
+  "uncut.control": {
+   "value": 8.064,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "read_r2.json: R2b / unused_cut, the same divisions with the cut"
+  },
+  "uncut.divisions": {
+   "value": 6,
+   "round": "word",
+   "unit": "divisions",
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines / divisions"
+  },
+  "run.settings": {
+   "value": 24,
+   "round": "int",
+   "unit": "settings",
+   "how": "referee2_numbers.json: age limit in a single set / settings: four sets, three scenarios, two lead times"
+  },
+  "run.scatter": {
+   "value": 2.4,
+   "round": "int",
+   "unit": "points",
+   "how": "referee2_numbers.json: age limit in a single set / scatter_points, largest of the four sets"
+  },
+  "level.past": {
+   "value": 50,
+   "round": "int",
+   "unit": "engines",
+   "how": "half of the 100 engines of FD001 and of FD003"
+  },
+  "level.least": {
+   "value": 0.0196078431372549,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "1/(n + 1) at n = 50"
+  },
   "stat.known_none": {
    "value": 0.098,
    "round": "pct1",
@@ -2130,13 +2384,13 @@
    "how": "final.json: pooled_unknown_mode / states with residual own start / fail"
   },
   "run.minutes": {
-   "value": 156.1,
+   "value": 160.5,
    "round": "int",
    "unit": "min",
-   "how": "sum of the minutes in the run logs of RUL-S1, RUL-S2, RUL-S3a, RUL-S3b, RUL-S3c, RUL-S5a, RUL-S5b, RUL-S4a, RUL-S4c, RUL-S9a, RUL-S9b, RUL-S10"
+   "how": "sum of the minutes in the run logs of RUL-S1, RUL-S2, RUL-S3a, RUL-S3b, RUL-S3c, RUL-S5a, RUL-S5b, RUL-S4a, RUL-S4c, RUL-S9a, RUL-S9b, RUL-S10, RUL-S11"
   },
   "run.hours": {
-   "value": 2.6,
+   "value": 2.67,
    "round": "word",
    "unit": "h",
    "how": "the same in hours"
@@ -2148,5 +2402,5 @@
    "how": "machine block printed by every run (ram_GB 51.0)"
   }
  },
- "script": "222e4d489177591ea26958abe8b5c4af001d188dbf01d0ec362520a3137221dc"
+ "script": "2a22947c4559881c4d7b4adecc3c078eb7eaba8448ac8bdcd22dfe2cfc41d438"
 }

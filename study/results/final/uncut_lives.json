@@ -1,0 +1,114 @@
+{
+ "control": {
+  "FD003mode1_to_mode2": {
+   "divisions_S2": 6,
+   "divisions_S11": 6,
+   "rows_in_both": 246,
+   "equal": 246,
+   "different": [],
+   "unrecorded": {
+    "missed_as_run": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "then_age_S2": 0.0
+   },
+   "recorded": {
+    "missed_as_run": 3.0,
+    "limits": [
+     3.0,
+     3.0
+    ],
+    "then_age_S2": null
+   }
+  },
+  "FD003mode2_to_mode1": {
+   "divisions_S2": 6,
+   "divisions_S11": 6,
+   "rows_in_both": 246,
+   "equal": 246,
+   "different": [],
+   "unrecorded": {
+    "missed_as_run": 210.0,
+    "limits": [
+     210.0,
+     210.0
+    ],
+    "then_age_S2": 210.0
+   },
+   "recorded": {
+    "missed_as_run": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "then_age_S2": null
+   }
+  },
+  "FD004mode1_to_mode2": {
+   "divisions_S2": 8,
+   "divisions_S11": 6,
+   "rows_in_both": 246,
+   "equal": 0,
+   "different": "other number of divisions",
+   "unrecorded": {
+    "missed_as_run": 0.0,
+    "limits": [
+     0.0,
+     0.0
+    ],
+    "then_age_S2": null
+   },
+   "recorded": {
+    "missed_as_run": 5.0,
+    "limits": [
+     5.0,
+     5.0
+    ],
+    "then_age_S2": null
+   }
+  },
+  "FD004mode2_to_mode1": {
+   "divisions_S2": 6,
+   "divisions_S11": 6,
+   "rows_in_both": 246,
+   "equal": 246,
+   "different": [],
+   "unrecorded": {
+    "missed_as_run": 440.0,
+    "limits": [
+     440.0,
+     440.0
+    ],
+    "then_age_S2": 440.0
+   },
+   "recorded": {
+    "missed_as_run": 6.0,
+    "limits": [
+     6.0,
+     6.0
+    ],
+    "then_age_S2": null
+   }
+  }
+ },
+ "R2a": {
+  "share": [
+   95.845,
+   93.982,
+   97.564
+  ],
+  "with_cut": [
+   96.609,
+   94.65,
+   98.376
+  ],
+  "verdict": "PASS"
+ },
+ "R2b": {
+  "unused_uncut": 10.689,
+  "unused_cut": 8.064,
+  "verdict": "PASS"
+ }
+}

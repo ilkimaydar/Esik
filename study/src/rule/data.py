@@ -2,7 +2,7 @@
 import os, sys, io, json, zipfile, hashlib, re, warnings; warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd, loaders as L
 QUICK = os.environ.get("RUL_QUICK") == "1";      # short test of the code path: few engines, synthetic cells
-HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "data"); CAP = 125.
+HERE = os.path.dirname(os.path.abspath(__file__)); D = os.path.join(HERE, "data"); CAP = None if os.environ.get("RUL_UNCUT") == "1" else 125.      # RUL_UNCUT (plan R2): the remaining lives of the engines are not cut, neither for the library, the trees nor the predictions
 SHA = {"RUL_FD001.txt": "a19c8ec9", "RUL_FD002.txt": "c851dd96", "RUL_FD003.txt": "df1e0566", "RUL_FD004.txt": "196b836b", "test_FD001.txt": "3cda7109", "test_FD002.txt": "de7b5bf7", "test_FD003.txt": "299babd6", "test_FD004.txt": "1dc675ff", "train_FD001.txt": "963b5e22", "train_FD002.txt": "dac6c4db", "train_FD003.txt": "2abbe996", "train_FD004.txt": "27ef6160"}
 S14 = [2, 3, 4, 7, 8, 9, 11, 12, 13, 14, 15, 17, 20, 21]
 

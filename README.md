@@ -72,7 +72,7 @@ for name, paths in (("shared error of 20 cycles", shared), ("error that differs,
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | running example (100 past and 100 new engines) | the same | under a minute |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 2.6 hours together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 2.7 hours together |
 
 No graphics processor was used.
 
@@ -103,6 +103,7 @@ python verify_esik_harness.py      # modules, unit tests, recount of the printed
 | S9a | engines: the replay in every single division | 7.1 |
 | S9b | battery cells: the replay in every single division | 7.5 |
 | S10 | two further checks: separate halves with the chosen monitor; records that ended early, counted as another group defines them | 9.0 |
+| S11 | engines with an unrecorded failure mode, with and without the usual cut of the remaining lives at 125 cycles | 4.4 |
 | S6 | late and never in the public predictions of another group | 2.2 |
 
 ### 3. Tables and figures from the stored results
@@ -129,6 +130,8 @@ python plot_esik_figures.py        # results_esik/figures/*.pdf and *.png
 
 * **The monitor does not say how long a machine will last.** It asks for an inspection. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
 * **A fixed age can protect as well.** Of the 349 engines, those whose new failure mode takes longer than the recorded one are saved by replacement at a fixed age, too, and it leaves 144 cycles unused, about as many as the monitor. Where the new mode is the faster one, the fixed age loses half of the engines and more, and the monitor loses none.
+* **An age limit beside the threshold is a simpler second signal.** Replaced at the threshold or at the age limit, whichever comes first, 31 percent of the engines with an unrecorded mode still fail. On N-CMAPSS this rule loses 0 percent and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more.
+* **The usual cut of the remaining lives does not explain the failures.** Trained and used without the cut at 125 cycles, the threshold alone still loses 96 percent of the engines with an unrecorded mode.
 * **A missing component is not always an unknown symptom.** On the second set of simulated engines, N-CMAPSS, 35 percent of the engines whose failing component is missing in the records fail under the threshold alone, not nearly all, and the monitor calls 20 of the 74 engines before their fault begins.
 * **The promise is an average, and it ends at the border of the fleet.** It holds for new machines that could as well have been among the past ones. For another type or another way of use nothing is promised.
 * **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20.

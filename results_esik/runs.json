@@ -75,6 +75,12 @@
    "minutes": 9.0
   },
   {
+   "name": "S11",
+   "what": "engines with an unrecorded failure mode, with and without the usual cut of the remaining lives at 125 cycles",
+   "command": "cd src/rule; bash both.sh 8",
+   "minutes": 4.4
+  },
+  {
    "name": "S6",
    "what": "late and never in the public predictions of another group",
    "command": "cd src/public_predictions; python3 -B yy_late.py --minutes 24",

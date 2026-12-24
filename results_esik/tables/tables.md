@@ -31,7 +31,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 
 | Prediction | Engines, four sets, lead time 30 cycles: Unused | Engines, four sets, lead time 30 cycles: Difference | Engines, four sets, lead time 30 cycles: Fail (%) | Engines, four sets, lead time 30 cycles: Least cost (%) | Cells, two sets, lead time 5% of the median life: Unused | Cells, two sets, lead time 5% of the median life: Difference | Cells, two sets, lead time 5% of the median life: Fail (%) | Cells, two sets, lead time 5% of the median life: Least cost (%) |
 |---|---|---|---|---|---|---|---|---|
-| nearest states | 8.3 | – [–, –] | 9.6 | 19 | 61 | – [–, –] | 8.3 | 50 |
+| nearest states | 8.3 | – | 9.6 | 19 | 61 | – | 8.3 | 50 |
 | local linear fit (plane) | 8.2 | +0.0 [-0.2, +0.2] | 9.3 | 22 | 119 | +58 [+37, +79] | 8.9 | 45 |
 | mean of the nearest states | 8.3 | +0.0 [-0.2, +0.3] | 9.4 | 18 | 50 | -12 [-20, -4] | 8.2 | 40 |
 | whole machines, learned distance | 8.0 | -0.3 [-0.6, +0.0] | 9.7 | 20 | 42 | -20 [-29, -11] | 8.8 | 28 |
@@ -40,7 +40,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | average of similar machines | 17.0 | +8.8 [+7.9, +9.7] | 9.9 | 39 | 63 | +2 [-17, +17] | 5.5 | 33 |
 | local linear fit, whole machines | 18.4 | +10.1 [+7.4, +13.5] | 8.4 | 30 | 134 | +73 [+59, +89] | 1.7 | 40 |
 | boosted trees | 9.6 | +1.4 [+1.0, +1.8] | 7.6 | **17** | **29** | -32 [-58, -14] | 5.2 | **25** |
-| networks | 8.0 | -0.5 [-0.8, -0.1] | 8.3 | 18 | – | – [–, –] | – | – |
+| networks | 8.0 | -0.5 [-0.8, -0.1] | 8.3 | 18 | – | – | – | – |
 | age replacement | 75.7 | +67.4 [+62.2, +73.1] | 9.8 | 109 | 427 | +365 [+307, +415] | 11.5 | 123 |
 | chosen by the replay | **7.0** | -1.3 [-1.6, -1.0] | 10.0 | – | 31 | -30 [-42, -19] | 7.8 | – |
 
@@ -53,6 +53,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | slack of 5 cycles | 1.1 [0.1, 2.4] | 0 | 9.3 | 0.9 [0.0, 2.2] | 0 | 9.5 | 98.2 [96.2, 99.8] | 78 | 95 |
 | monitor | 8.3 [5.3, 11.8] | 0 | 7.6 | 9.4 [6.2, 12.8] | 0 | 6.3 | 0.0 [0.0, 2.5] | 0 | 145 |
 | slack and monitor | 1.1 [0.1, 2.4] | 0 | 11.5 | 0.4 [0.0, 1.1] | 0 | 10.4 | 0.0 [0.0, 2.5] | 0 | 145 |
+| threshold or age limit | 2.9 [1.1, 4.9] | 0 | 53.5 | 1.7 [0.5, 3.3] | 0 | 59.3 | 0.0 [0.0, 2.5] | 0 | 144 |
 | age replacement | 7.9 [4.7, 11.2] | 0 | 56.3 | 8.2 [4.7, 12.2] | 0 | 63.3 | 0.0 [0.0, 2.5] | 0 | 144 |
 
 **table check** (`table_check.csv`)
@@ -68,6 +69,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | without scaling, absolute | 0.0 [0.0, 1.1] | 15 | 3.8 | 3.6 | 2.0 |
 | isolation forest | 4.7 [2.9, 6.6] | 40 | 2.5 | 4.1 | – |
 | spread of networks | 72.2 [68.9, 75.5] | 55 | 3.3 | 2.8 | 3.3 |
+| age limit | 31.0 [26.5, 35.9] | 53 | – | – | 62.3 |
 
 **table running** (`table_running.csv`)
 
@@ -98,6 +100,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | threshold alone | 10.0 [5.9, 14.7] | 6.5 | 35.1 [24.3, 45.9] | 24 | 20 |
 | monitor, scaled distance | 8.9 [5.0, 13.5] | 6.5 | 2.7 [0.0, 6.8] | 1 | 35 |
 | monitor, without scaling | 9.7 [5.7, 14.3] | 6.4 | 5.4 [1.4, 10.8] | 1 | 18 |
+| threshold or age limit | 2.3 [0.6, 4.6] | 20.1 | 0.0 [0.0, 4.9] | 0 | 21 |
 | boosted trees | 9.9 [5.8, 14.7] | 7.2 | 36.5 [25.7, 47.3] | 35 | 10 |
 | age replacement | 9.3 [4.3, 14.8] | 21.1 | 10.8 [4.1, 18.9] | 4 | 17 |
 
@@ -280,6 +283,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 0.0 | 36 | 169.6 | 3.3 |
 |  | residual chart | 0.0 | 43 | 147.4 | 2.5 |
 |  | isolation forest | 0.0 | 13 | 238.2 | 1.7 |
+|  | age limit instead of a monitor | 0.0 | 45 | 149.8 | – |
 | FD002 to FD004 | scaled distance | 0.0 | 46 | 131.9 | 3.9 |
 |  | distance without scaling | 0.0 | 52 | 112.9 | 2.6 |
 |  | scaled distance, absolute | 0.0 | 9 | 239.1 | 5.8 |
@@ -287,6 +291,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 0.0 | 47 | 129.6 | 2.6 |
 |  | residual chart | 0.0 | 47 | 129.1 | 4.5 |
 |  | isolation forest | 0.0 | 14 | 226.6 | 3.2 |
+|  | age limit instead of a monitor | 0.0 | 44 | 141.8 | – |
 | FD003: first mode recorded, second new | scaled distance | 0.0 | 31 | 185.8 | 6.1 |
 |  | distance without scaling | 0.0 | 45 | 140.7 | 1.5 |
 |  | scaled distance, absolute | 0.0 | 8 | 253.3 | 13.6 |
@@ -294,6 +299,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 0.0 | 33 | 178.4 | 3.0 |
 |  | residual chart | 0.0 | 31 | 183.4 | 4.5 |
 |  | isolation forest | 0.0 | 24 | 205.4 | 6.1 |
+|  | age limit instead of a monitor | 0.0 | 45 | 147.7 | – |
 | FD003: second mode recorded, first new | scaled distance | 0.0 | 60 | 51.6 | 3.7 |
 |  | distance without scaling | 42.0 | 78 | 18.3 | 0.0 |
 |  | scaled distance, absolute | 0.0 | 12 | 148.7 | 0.0 |
@@ -301,6 +307,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 16.4 | 71 | 31.2 | 3.7 |
 |  | residual chart | 19.6 | 71 | 30.4 | 3.7 |
 |  | isolation forest | 8.9 | 53 | 64.3 | 0.0 |
+|  | age limit instead of a monitor | 62.5 | 71 | 44.0 | – |
 | FD004: first mode recorded, second new | scaled distance | 0.0 | 46 | 130.2 | 5.8 |
 |  | distance without scaling | 0.0 | 55 | 105.5 | 0.4 |
 |  | scaled distance, absolute | 0.0 | 10 | 236.7 | 6.7 |
@@ -308,6 +315,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 0.0 | 47 | 129.0 | 2.1 |
 |  | residual chart | 0.0 | 48 | 125.9 | 5.8 |
 |  | isolation forest | 1.0 | 24 | 195.5 | 1.7 |
+|  | age limit instead of a monitor | 0.0 | 45 | 140.8 | – |
 | FD004: second mode recorded, first new | scaled distance | 0.0 | 49 | 79.9 | 3.3 |
 |  | distance without scaling | 0.0 | 58 | 61.2 | 0.8 |
 |  | scaled distance, absolute | 0.0 | 10 | 162.4 | 4.2 |
@@ -315,6 +323,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | Mahalanobis distance | 0.0 | 52 | 74.6 | 0.8 |
 |  | residual chart | 2.2 | 63 | 51.7 | 0.8 |
 |  | isolation forest | 7.0 | 55 | 65.2 | 1.7 |
+|  | age limit instead of a monitor | 49.5 | 69 | 52.4 | – |
 
 **tableS first** (`tableS_first.csv`)
 
@@ -508,6 +517,7 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 |  | A slack of five cycles halves these late calls and changes nothing for the unrecorded mode, and the monitor does the reverse | in 2 of 2 transfers | yes |
 |  | Five records of the new mode halve its failures | from 98 to 40 percent with the nearest states | yes |
 |  | With 5 or 10 percent of a rare second mode the plane leaves at least 20 percent less unused life than the mean | 20, 11, 6, and 0 percent less in four fleets, in the first of them with more failures | in one |
+|  | With uncut lives at least 80 percent of the engines with an unrecorded mode still fail, and more life stays unused where the mode is recorded (written down after all other runs) | 95.8 percent; 10.7 instead of 8.1 cycles | yes |
 | Records without a failure | Cautious score and age limit keep the share of failures within two points of the promised level in every set and scenario | up to 16.4 percent at a promised 10 | no |
 |  | With half of the machines still running the age limit leaves less unused life than the cautious score | in 39 of 78 settings | no |
 |  | A threshold from the failed machines alone lets at least three points more fail than promised in one scenario | 25 percent at a promised 10 | yes |
@@ -559,6 +569,9 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | with monitor, distance without scaling | 9.7 | 6.4 | 9.6 | 6.9 | 5.4 | 17.7 | 5.4 | 18.9 |
 | with monitor, Mahalanobis distance | 9.7 | 6.5 | 9.5 | 7.1 | 5.4 | 32.7 | 5.4 | 32.1 |
 | with monitor, residual chart | 9.4 | 7.4 | 9.3 | 7.9 | 1.4 | 32.8 | 2.7 | 30.2 |
+| threshold or age limit | 2.3 | 20.1 | 2.6 | 20.2 | 0.0 | 20.8 | 0.0 | 21.8 |
+| boosted trees with monitor, scaled distance | 8.2 | 7.2 | 6.3 | 7.6 | 1.4 | 34.1 | 1.4 | 34.0 |
+| boosted trees with monitor, without scaling | 9.0 | 7.2 | 6.6 | 7.3 | 2.7 | 13.0 | 5.4 | 14.6 |
 | threshold equal to the lead time | 83.8 | 1.8 | 74.8 | 2.2 | 67.6 | 17.6 | 37.8 | 10.4 |
 
 **tableS bboxx** (`tableS_bboxx.csv`)
@@ -588,3 +601,4 @@ Written by `export_esik_tables.py` from the files in this folder. "open": this r
 | S9a | replay in every single division, engines | 7 | AMD EPYC 7B12 |
 | S9b | replay in every single division, cells | 8 | AMD EPYC 7B12 |
 | S10 | separate halves with the monitor; threshold after Raszka et al. | 9 | AMD EPYC 7B12 |
+| S11 | unknown failure modes with uncut lives | 4 | AMD EPYC 7B12 |

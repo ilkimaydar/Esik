@@ -1,0 +1,72 @@
+{
+ "RUL-S1_main_engines": {
+  "folder": "S1",
+  "minutes": 16.0,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S2_unknown_mode": {
+  "folder": "S2",
+  "minutes": 24.6,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S3a_cells": {
+  "folder": "S3a",
+  "minutes": 12.4,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S3b_running_engines": {
+  "folder": "S3b",
+  "minutes": 4.2,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S3c_cells_cut": {
+  "folder": "S3c",
+  "minutes": 9.9,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S5a_networks_main": {
+  "folder": "S5a",
+  "minutes": 9.0,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S5b_networks_unknown": {
+  "folder": "S5b",
+  "minutes": 20.5,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S4a_ncmapss": {
+  "folder": "S4a",
+  "minutes": 7.7,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S4c_bboxx": {
+  "folder": "S4c",
+  "minutes": 28.2,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S9a_engines_by_division": {
+  "folder": "S9a",
+  "minutes": 7.1,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S9b_cells_by_division": {
+  "folder": "S9b",
+  "minutes": 7.5,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S10_two_checks": {
+  "folder": "S10",
+  "minutes": 9.0,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S11_uncut_lives": {
+  "folder": "S11",
+  "minutes": 4.4,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S6_public_predictions": {
+  "folder": "S6",
+  "minutes": 2.2,
+  "processor": "AMD EPYC 7B12"
+ }
+}

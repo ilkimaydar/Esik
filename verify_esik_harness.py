@@ -60,6 +60,8 @@ def main():
         print("      left out: the running example (python study/src/fetch_public.py fetches the engines, 12 MB)")
     r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests", "-k", "not printed_numbers", cwd=os.path.join(ROOT, "study"))
     check("unit tests of the experiments", r.returncode == 0, r.stdout.strip().split("\n")[-1])
+    r = run("src/tables/paper_tables.py", cwd=os.path.join(ROOT, "study"))
+    check("every table of the experiments written again from the stored results", r.returncode == 0, r.stdout.strip().split("\n")[-1] + f" ({r.stdout.count('PASS')} files)" + r.stderr[-600:])
     r = run("src/tables/recount.py", cwd=os.path.join(ROOT, "study"))
     check("printed numbers counted again with other code", r.returncode == 0, r.stdout.strip().split("\n")[-1])
     if r.returncode:
