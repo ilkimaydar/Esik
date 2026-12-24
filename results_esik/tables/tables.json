@@ -1,0 +1,1315 @@
+[
+ {
+  "name": "table related",
+  "source": "table_related.csv",
+  "columns": [
+   {
+    "field": "study",
+    "head": "Study"
+   },
+   {
+    "field": "domain",
+    "head": "Field"
+   },
+   {
+    "field": "bound",
+    "head": "Bounded quantity"
+   },
+   {
+    "field": "mode",
+    "head": "Unknown failure mode"
+   },
+   {
+    "field": "open",
+    "head": "Records without failure"
+   },
+   {
+    "field": "decision",
+    "head": "Decision"
+   }
+  ],
+  "rules_after": [
+   7
+  ],
+  "rename": {
+   "fu": "K. Fu et al.",
+   "survival": "Candès et al., Davidov et al.",
+   "laxhammar": "Laxhammar and Falkman",
+   "feldman": "Feldman et al.",
+   "domingues": "Domingues and Ather",
+   "yeh": "Yeh and Yao",
+   "raszka": "Raszka et al.",
+   "ours": "**This paper**"
+  }
+ },
+ {
+  "name": "table data",
+  "source": "table_data.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set"
+   },
+   {
+    "field": "kind",
+    "head": "Machines"
+   },
+   {
+    "field": "failed",
+    "head": "Number",
+    "format": ",d"
+   },
+   {
+    "field": "median",
+    "head": "Median",
+    "format": ",d",
+    "rename": {
+     "220.5": "220.5",
+     "736.5": "736.5",
+     "499.5": "499.5"
+    }
+   },
+   {
+    "field": "shortest",
+    "head": "Shortest",
+    "format": ",d"
+   },
+   {
+    "field": "longest",
+    "head": "Longest",
+    "format": ",d"
+   },
+   {
+    "field": "modes",
+    "head": "Failure modes"
+   }
+  ],
+  "rules_after": [
+   4,
+   5,
+   7
+  ],
+  "groups": [
+   {
+    "head": "Life (cycles)",
+    "columns": [
+     "median",
+     "shortest",
+     "longest"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table rule",
+  "source": "table_rule.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Prediction"
+   },
+   {
+    "field": "e_u",
+    "head": "Unused",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "e_d",
+    "head": "Difference",
+    "format": "+.1f",
+    "interval": [
+     "e_dl",
+     "e_dh"
+    ]
+   },
+   {
+    "field": "e_f",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "e_k",
+    "head": "Least cost (%)",
+    "format": ".0f",
+    "best": "min"
+   },
+   {
+    "field": "c_u",
+    "head": "Unused",
+    "format": ".0f",
+    "best": "min"
+   },
+   {
+    "field": "c_d",
+    "head": "Difference",
+    "format": "+.0f",
+    "interval": [
+     "c_dl",
+     "c_dh"
+    ]
+   },
+   {
+    "field": "c_f",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "c_k",
+    "head": "Least cost (%)",
+    "format": ".0f",
+    "best": "min"
+   }
+  ],
+  "rules_after": [
+   1,
+   11
+  ],
+  "groups": [
+   {
+    "head": "Engines, four sets, lead time 30 cycles",
+    "columns": [
+     "e_u",
+     "e_d",
+     "e_f",
+     "e_k"
+    ]
+   },
+   {
+    "head": "Cells, two sets, lead time 5% of the median life",
+    "columns": [
+     "c_u",
+     "c_d",
+     "c_f",
+     "c_k"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table remedies",
+  "source": "table_remedies.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "like_fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "like_fail_low",
+     "like_fail_high"
+    ]
+   },
+   {
+    "field": "like_never",
+    "head": "Never",
+    "format": ".0f"
+   },
+   {
+    "field": "like_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "known_fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "known_fail_low",
+     "known_fail_high"
+    ]
+   },
+   {
+    "field": "known_never",
+    "head": "Never",
+    "format": ".0f"
+   },
+   {
+    "field": "known_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "unknown_fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "unknown_fail_low",
+     "unknown_fail_high"
+    ]
+   },
+   {
+    "field": "unknown_never",
+    "head": "Never",
+    "format": ".0f"
+   },
+   {
+    "field": "unknown_unused",
+    "head": "Unused",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": [
+   1,
+   5
+  ],
+  "groups": [
+   {
+    "head": "Same set",
+    "columns": [
+     "like_fail",
+     "like_never",
+     "like_unused"
+    ]
+   },
+   {
+    "head": "Other set, recorded mode",
+    "columns": [
+     "known_fail",
+     "known_never",
+     "known_unused"
+    ]
+   },
+   {
+    "head": "Other set, unrecorded mode",
+    "columns": [
+     "unknown_fail",
+     "unknown_never",
+     "unknown_unused"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table check",
+  "source": "table_check.csv",
+  "columns": [
+   {
+    "field": "detector",
+    "head": "Monitor"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "low",
+     "high"
+    ]
+   },
+   {
+    "field": "life",
+    "head": "Life (%)",
+    "format": ".0f"
+   },
+   {
+    "field": "same",
+    "head": "Same set",
+    "format": ".1f"
+   },
+   {
+    "field": "other",
+    "head": "Other set",
+    "format": ".1f"
+   },
+   {
+    "field": "price",
+    "head": "Price",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": [
+   1,
+   5,
+   8
+  ],
+  "groups": [
+   {
+    "head": "Needless calls (%)",
+    "columns": [
+     "same",
+     "other"
+    ]
+   }
+  ],
+  "rename": {
+   "forest": "isolation forest"
+  }
+ },
+ {
+  "name": "table running",
+  "source": "table_running.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Calibration"
+   },
+   {
+    "field": "a_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "a_unused",
+    "head": "Unused",
+    "format": ".0f"
+   },
+   {
+    "field": "b_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "b_unused",
+    "head": "Unused",
+    "format": ".0f"
+   },
+   {
+    "field": "c_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "c_unused",
+    "head": "Unused",
+    "format": ".0f"
+   },
+   {
+    "field": "d_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "d_unused",
+    "head": "Unused",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": [
+   1
+  ],
+  "groups": [
+   {
+    "head": "43% running",
+    "columns": [
+     "a_fail",
+     "a_unused"
+    ]
+   },
+   {
+    "head": "60% running",
+    "columns": [
+     "b_fail",
+     "b_unused"
+    ]
+   },
+   {
+    "head": "Old age rule",
+    "columns": [
+     "c_fail",
+     "c_unused"
+    ]
+   },
+   {
+    "head": "Older predictor",
+    "columns": [
+     "d_fail",
+     "d_unused"
+    ]
+   }
+  ],
+  "rename": {
+   "after Raszka et al.": "after Raszka et al."
+  }
+ },
+ {
+  "name": "table forms",
+  "source": "table_forms.csv",
+  "columns": [
+   {
+    "field": "form",
+    "head": "Form of the calibration"
+   },
+   {
+    "field": "bound",
+    "head": "Bound (%)"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "highest",
+    "head": "Highest (%)",
+    "format": ".0f"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": [
+   3
+  ]
+ },
+ {
+  "name": "table sealed",
+  "source": "table_sealed.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "a_fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "a_low",
+     "a_high"
+    ]
+   },
+   {
+    "field": "a_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "b_fail",
+    "head": "Fail (%)",
+    "format": ".1f",
+    "interval": [
+     "b_low",
+     "b_high"
+    ]
+   },
+   {
+    "field": "b_never",
+    "head": "Never",
+    "format": ".0f"
+   },
+   {
+    "field": "b_unused",
+    "head": "Unused",
+    "format": ".0f"
+   }
+  ],
+  "rules_after": [
+   3
+  ],
+  "groups": [
+   {
+    "head": "Recorded components",
+    "columns": [
+     "a_fail",
+     "a_unused"
+    ]
+   },
+   {
+    "head": "Unrecorded component",
+    "columns": [
+     "b_fail",
+     "b_never",
+     "b_unused"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "table accuracy",
+  "source": "table_accuracy.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Method"
+   },
+   {
+    "field": "fd001",
+    "head": "FD001",
+    "format": ".1f"
+   },
+   {
+    "field": "fd002",
+    "head": "FD002",
+    "format": ".1f"
+   },
+   {
+    "field": "fd003",
+    "head": "FD003",
+    "format": ".1f"
+   },
+   {
+    "field": "fd004",
+    "head": "FD004",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": [
+   5
+  ],
+  "rename": {
+   "tddn": "Qin et al.",
+   "rgpd": "Akbari Pour et al.",
+   "zhang": "Zhang et al."
+  }
+ },
+ {
+  "name": "tableS accuracy",
+  "source": "tableS_accuracy.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Method"
+   },
+   {
+    "field": "fd001",
+    "head": "FD001",
+    "format": ".1f"
+   },
+   {
+    "field": "fd002",
+    "head": "FD002",
+    "format": ".1f"
+   },
+   {
+    "field": "fd003",
+    "head": "FD003",
+    "format": ".1f"
+   },
+   {
+    "field": "fd004",
+    "head": "FD004",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": [
+   5
+  ]
+ },
+ {
+  "name": "tableS challenge",
+  "source": "tableS_challenge.csv",
+  "columns": [
+   {
+    "field": "method",
+    "head": "Method"
+   },
+   {
+    "field": "fd001",
+    "head": "FD001",
+    "format": ",.0f"
+   },
+   {
+    "field": "fd002",
+    "head": "FD002",
+    "format": ",.0f"
+   },
+   {
+    "field": "fd003",
+    "head": "FD003",
+    "format": ",.0f"
+   },
+   {
+    "field": "fd004",
+    "head": "FD004",
+    "format": ",.0f"
+   }
+  ]
+ },
+ {
+  "name": "tableS engines",
+  "source": "tableS_engines.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Prediction or rule"
+   },
+   {
+    "field": "u1",
+    "head": "10",
+    "format": ".1f"
+   },
+   {
+    "field": "u2",
+    "head": "20",
+    "format": ".1f"
+   },
+   {
+    "field": "u3",
+    "head": "30",
+    "format": ".1f"
+   },
+   {
+    "field": "u4",
+    "head": "40",
+    "format": ".1f"
+   },
+   {
+    "field": "u5",
+    "head": "50",
+    "format": ".1f"
+   },
+   {
+    "field": "u6",
+    "head": "60",
+    "format": ".1f"
+   },
+   {
+    "field": "f1",
+    "head": "10",
+    "format": ".1f"
+   },
+   {
+    "field": "f2",
+    "head": "20",
+    "format": ".1f"
+   },
+   {
+    "field": "f3",
+    "head": "30",
+    "format": ".1f"
+   },
+   {
+    "field": "f4",
+    "head": "40",
+    "format": ".1f"
+   },
+   {
+    "field": "f5",
+    "head": "50",
+    "format": ".1f"
+   },
+   {
+    "field": "f6",
+    "head": "60",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  },
+  "groups": [
+   {
+    "head": "Unused cycles at a lead time of",
+    "columns": [
+     "u1",
+     "u2",
+     "u3",
+     "u4",
+     "u5",
+     "u6"
+    ]
+   },
+   {
+    "head": "Fails in service at a lead time of",
+    "columns": [
+     "f1",
+     "f2",
+     "f3",
+     "f4",
+     "f5",
+     "f6"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "tableS cells",
+  "source": "tableS_cells.csv",
+  "columns": [
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Prediction or rule"
+   },
+   {
+    "field": "u1",
+    "head": "2.5%",
+    "format": ".0f"
+   },
+   {
+    "field": "u2",
+    "head": "5%",
+    "format": ".0f"
+   },
+   {
+    "field": "u3",
+    "head": "10%",
+    "format": ".0f"
+   },
+   {
+    "field": "u4",
+    "head": "20%",
+    "format": ".0f"
+   },
+   {
+    "field": "f1",
+    "head": "2.5%",
+    "format": ".1f"
+   },
+   {
+    "field": "f2",
+    "head": "5%",
+    "format": ".1f"
+   },
+   {
+    "field": "f3",
+    "head": "10%",
+    "format": ".1f"
+   },
+   {
+    "field": "f4",
+    "head": "20%",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "set"
+  },
+  "groups": [
+   {
+    "head": "Unused cycles",
+    "columns": [
+     "u1",
+     "u2",
+     "u3",
+     "u4"
+    ]
+   },
+   {
+    "head": "Fails in service",
+    "columns": [
+     "f1",
+     "f2",
+     "f3",
+     "f4"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "tableS unknown",
+  "source": "tableS_unknown.csv",
+  "columns": [
+   {
+    "field": "case",
+    "head": "Case",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Prediction"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "never",
+    "head": "Never (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "case"
+  }
+ },
+ {
+  "name": "tableS monitors",
+  "source": "tableS_monitors.csv",
+  "columns": [
+   {
+    "field": "case",
+    "head": "Case",
+    "merge": true
+   },
+   {
+    "field": "monitor",
+    "head": "Monitor"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "life",
+    "head": "Life at call (%)",
+    "format": ".0f"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "needless",
+    "head": "Needless (%)",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "case"
+  }
+ },
+ {
+  "name": "tableS first",
+  "source": "tableS_first.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Prediction or rule"
+   },
+   {
+    "field": "q0",
+    "head": "0",
+    "format": ".1f"
+   },
+   {
+    "field": "q1",
+    "head": "1",
+    "format": ".1f"
+   },
+   {
+    "field": "q2",
+    "head": "2",
+    "format": ".1f"
+   },
+   {
+    "field": "q5",
+    "head": "5",
+    "format": ".1f"
+   },
+   {
+    "field": "q10",
+    "head": "10",
+    "format": ".1f"
+   },
+   {
+    "field": "q20",
+    "head": "20",
+    "format": ".1f"
+   }
+  ],
+  "groups": [
+   {
+    "head": "Records of the new mode",
+    "columns": [
+     "q0",
+     "q1",
+     "q2",
+     "q5",
+     "q10",
+     "q20"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "tableS rare",
+  "source": "tableS_rare.csv",
+  "columns": [
+   {
+    "field": "fleet",
+    "head": "Fleet",
+    "merge": true
+   },
+   {
+    "field": "share",
+    "head": "Rare mode (%)",
+    "format": ".0f",
+    "merge": true
+   },
+   {
+    "field": "engines",
+    "head": "Its engines",
+    "format": ".0f",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Prediction"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "fail",
+    "head": "Fail, all (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "fail_rare",
+    "head": "Fail, rare mode (%)",
+    "format": ".1f"
+   }
+  ],
+  "rules_after": {
+   "field": "fleet"
+  }
+ },
+ {
+  "name": "tableS running",
+  "source": "tableS_running.csv",
+  "columns": [
+   {
+    "field": "scenario",
+    "head": "Scenario",
+    "merge": true
+   },
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "running",
+    "head": "Still running (%)",
+    "format": ".0f",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Calibration"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ",.0f"
+   }
+  ],
+  "rules_after": {
+   "field": "scenario"
+  }
+ },
+ {
+  "name": "tableS running 2",
+  "source": "tableS_running_2.csv",
+  "columns": [
+   {
+    "field": "scenario",
+    "head": "Scenario",
+    "merge": true
+   },
+   {
+    "field": "set",
+    "head": "Set",
+    "merge": true
+   },
+   {
+    "field": "running",
+    "head": "Still running (%)",
+    "format": ".0f",
+    "merge": true
+   },
+   {
+    "field": "rule",
+    "head": "Calibration"
+   },
+   {
+    "field": "fail",
+    "head": "Fail (%)",
+    "format": ".1f"
+   },
+   {
+    "field": "unused",
+    "head": "Unused",
+    "format": ",.0f"
+   }
+  ],
+  "rules_after": {
+   "field": "scenario"
+  }
+ },
+ {
+  "name": "tableS statements",
+  "source": "tableS_statements.csv",
+  "columns": [
+   {
+    "field": "group",
+    "head": "Block",
+    "merge": true
+   },
+   {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "outcome",
+    "head": "Outcome"
+   },
+   {
+    "field": "held",
+    "head": "Held"
+   }
+  ],
+  "rules_after": {
+   "field": "group"
+  }
+ },
+ {
+  "name": "tableS statements 2",
+  "source": "tableS_statements_2.csv",
+  "columns": [
+   {
+    "field": "group",
+    "head": "Block",
+    "merge": true
+   },
+   {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "outcome",
+    "head": "Outcome"
+   },
+   {
+    "field": "held",
+    "head": "Held"
+   }
+  ],
+  "rules_after": {
+   "field": "group"
+  }
+ },
+ {
+  "name": "tableS files",
+  "source": "tableS_files.csv",
+  "columns": [
+   {
+    "field": "file",
+    "head": "File"
+   },
+   {
+    "field": "engines",
+    "head": "Engines",
+    "format": ",d"
+   },
+   {
+    "field": "components",
+    "head": "Failing components"
+   },
+   {
+    "field": "none",
+    "head": "Threshold alone",
+    "format": ".0f"
+   },
+   {
+    "field": "monitor",
+    "head": "With monitor",
+    "format": ".0f"
+   }
+  ]
+ },
+ {
+  "name": "tableS sealed",
+  "source": "tableS_sealed.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "A5_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "A5_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "A10_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "A10_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "B5_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "B5_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "B10_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "B10_unused",
+    "head": "Unused",
+    "format": ".1f"
+   }
+  ],
+  "groups": [
+   {
+    "head": "Recorded, 5 flights",
+    "columns": [
+     "A5_fail",
+     "A5_unused"
+    ]
+   },
+   {
+    "head": "Recorded, 10 flights",
+    "columns": [
+     "A10_fail",
+     "A10_unused"
+    ]
+   },
+   {
+    "head": "Unrecorded, 5 flights",
+    "columns": [
+     "B5_fail",
+     "B5_unused"
+    ]
+   },
+   {
+    "head": "Unrecorded, 10 flights",
+    "columns": [
+     "B10_fail",
+     "B10_unused"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "tableS bboxx",
+  "source": "tableS_bboxx.csv",
+  "columns": [
+   {
+    "field": "rule",
+    "head": "Rule"
+   },
+   {
+    "field": "d28_10_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "d28_10_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "d28_20_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "d28_20_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "d56_10_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "d56_10_unused",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "d56_20_fail",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "d56_20_unused",
+    "head": "Unused",
+    "format": ".1f"
+   }
+  ],
+  "groups": [
+   {
+    "head": "28 days, 10 percent",
+    "columns": [
+     "d28_10_fail",
+     "d28_10_unused"
+    ]
+   },
+   {
+    "head": "28 days, 20 percent",
+    "columns": [
+     "d28_20_fail",
+     "d28_20_unused"
+    ]
+   },
+   {
+    "head": "56 days, 10 percent",
+    "columns": [
+     "d56_10_fail",
+     "d56_10_unused"
+    ]
+   },
+   {
+    "head": "56 days, 20 percent",
+    "columns": [
+     "d56_20_fail",
+     "d56_20_unused"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "tableS runs",
+  "source": "tableS_runs.csv",
+  "columns": [
+   {
+    "field": "run",
+    "head": "Run"
+   },
+   {
+    "field": "content",
+    "head": "Content"
+   },
+   {
+    "field": "minutes",
+    "head": "Minutes",
+    "format": ".0f"
+   },
+   {
+    "field": "processor",
+    "head": "Processor"
+   }
+  ]
+ }
+]

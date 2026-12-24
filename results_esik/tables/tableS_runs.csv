@@ -1,0 +1,13 @@
+run,content,minutes,processor
+S1,"rule on the engine sets, all predictors; test engines",16.0,AMD EPYC 7B12
+S2,"unknown failure modes, first failures, rare modes",24.6,AMD EPYC 7B12
+S3a,cells with uncut lives; cells still running,12.4,AMD EPYC 7B12
+S3b,engines still running,4.2,AMD EPYC 7B12
+S3c,"rule on the cells, all predictors",9.9,AMD EPYC 7B12
+S5a,networks on the engine sets,9.0,AMD EPYC 7B12
+S5b,networks under unknown failure modes,20.5,AMD EPYC 7B12
+S4a,"N-CMAPSS, opened last",7.7,AMD EPYC 7B12
+S4c,"BBOXX, opened last",28.2,AMD EPYC 7B12
+S9a,"replay in every single division, engines",7.1,AMD EPYC 7B12
+S9b,"replay in every single division, cells",7.5,AMD EPYC 7B12
+S10,separate halves with the monitor; threshold after Raszka et al.,9.0,AMD EPYC 7B12

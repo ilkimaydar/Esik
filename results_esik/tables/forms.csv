@@ -1,0 +1,7 @@
+form,bound,fail,highest,unused
+"leave-one-out, main comparison",none,9.612676,11.35,8.260594
+"leave-one-out, rank for 95% confidence",none,5.422535,7.35,10.912902
+leave-one-out with monitor,none,9.260563,11.375,12.476857
+separate halves,10,8.433099,10.2,13.130891
+"halves with monitor, separate limits",10,8.204225,10.05,15.415374
+"halves with monitor, joint calibration",10,8.239437,10.1,15.400902

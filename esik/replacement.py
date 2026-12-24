@@ -1,0 +1,134 @@
+"""The replacement rule of our experiments as a user runs it.
+
+A history is an array with one row per cycle and one column per reading; a past machine failed right after its last row (or at `lives[i]`, if the recording stopped earlier). The rule replaces a
+machine when the predicted remaining life falls to a threshold for the first time. The threshold comes from the past machines: among machines of the same kind at most the promised share fails
+less than `lead` cycles after the call or without a call. A monitor over all readings calls machines that move away from everything that the past machines have shown. Threshold and monitor are
+calibrated together, so one promise covers both."""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Sequence
+
+import numpy as np
+
+from . import rul as R
+
+NEVER = 10 ** 9
+
+
+def _rank(x, level: float) -> float:
+    """the order statistic that keeps the promise; infinite if there are too few past machines"""
+    k = R.order(len(x), level)
+    return float(np.sort(x)[k - 1]) if 1 <= k <= len(x) else np.inf
+
+
+def _scores(paths, lives, lead, first):
+    """per past machine that lived long enough: the smallest prediction up to the last cycle at which a call is still in time"""
+    T = np.asarray(lives, int)
+    c = R.low([R.extend(np.asarray(p, float), t) for p, t in zip(paths, T)], first)
+    ok = T - lead >= first
+    return c, T, ok, np.array([c[i][T[i] - lead - first] for i in np.flatnonzero(ok)])
+
+
+def calibrate(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0.1, *, first: int = 20) -> float:
+    """Threshold for any predictor. paths[i]: its prediction of the remaining life at every cycle of past machine i, made without that machine; lives[i]: its life in cycles.
+    Replace a new machine at the first cycle (from cycle `first` on) at which the prediction is at most the threshold."""
+    x = _scores(paths, lives, lead, first)[3]
+    if R.order(len(x), level) > len(x):
+        raise ValueError(f"at a level of {level:g} at least {int(np.ceil(1 / level - 1 - 1e-9))} past machines with a life of {lead + first} cycles or more are needed, {len(x)} are there")
+    return _rank(x, level)
+
+
+def replay(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0.1, *, groups: Sequence | None = None, first: int = 20) -> dict[str, float]:
+    """What the rule will cost, before it is used: every past machine is judged by a threshold from the others. fails: share without a call in time; unused: mean cycles that the others lose
+    beyond the lead time. The predictor with the smallest `unused` is the one to take; the one with the smallest average error often is not."""
+    T = np.asarray(lives, int)
+    rep, ok = R.one_out([R.extend(np.asarray(p, float), t) for p, t in zip(paths, T)], T, lead, level, groups, first)
+    late = rep[ok] > T[ok] - lead
+    return {"fails": float(late.mean()), "unused": float((T[ok] - lead - rep[ok])[~late].mean()) if (~late).any() else float("nan"), "machines": int(ok.sum())}
+
+
+@dataclass(frozen=True)
+class Decision:
+    cycle: int | None          # the cycle at which the machine is to be replaced; None: keep it running
+    reason: str                # "threshold", "monitor" or "" (keep it running)
+    remaining: np.ndarray      # predicted remaining life at every cycle
+    distance: np.ndarray       # distance of the monitor at every cycle (empty without a monitor)
+
+
+class Replacement:
+    """Replacement(histories, lead=30, level=0.1): past machines of the same kind, the cycles that the workshop needs before a failure, the share of machines that may fail in service.
+
+    monitor: level of the monitor (0.05), or None; a machine that it calls needs an inspection, its remaining life is unknown. slack: cycles added to the threshold, if new machines may differ
+    a little from the past ones (a few cycles remove nearly all late calls). regimes: per history the operating regime of every cycle, if there are several. groups: machines with the same mark
+    never answer for each other (the same batch, the same test protocol). cap: a prediction never exceeds it (engines: 125). windows, ages, sizes: settings to choose from by a replay on the
+    past machines; the defaults are those of the manuscript for engines with lives of some hundred cycles."""
+
+    def __init__(self, histories: Sequence, *, lead: int, level: float = 0.1, lives: Sequence[int] | None = None, regimes: Sequence | None = None, groups: Sequence | None = None,
+                 cap: float | None = 125, monitor: float | None = 0.05, slack: float = 0.0, first: int = 20, own_start: int = 30, neighbour: int = 50,
+                 windows: Sequence[int] = (60, 80), ages: Sequence[float] = (0.2, 0.4), sizes: Sequence[int] = (50, 200, 300, 1000)):
+        X = [np.asarray(h, float) for h in histories]
+        n = len(X)
+        if any(x.ndim != 2 or not np.isfinite(x).all() or x.shape[1] != X[0].shape[1] for x in X):
+            raise ValueError("every history must be an array of finite numbers, one row per cycle, with the same readings in the same order")
+        self.X, self.G = X, [np.zeros(len(x), int) for x in X] if regimes is None else [np.asarray(g, int) for g in regimes]
+        self.T = np.array([len(x) for x in X]) if lives is None else np.asarray(lives, int)
+        self.lead, self.level, self.first, self.slack = int(lead), float(level), int(first), float(slack)
+        F, Z, _ = R.prepare(self.X, self.G, range(n))
+        g = np.arange(n) if groups is None else np.unique(np.asarray(groups), return_inverse=True)[1]
+        kw = dict(cap=cap, left=[max(0, int(t) - len(x)) for t, x in zip(self.T, X)], group=g)
+        big, small = [k for k in sizes if k >= 300], [k for k in sizes if k != 300]
+        best = R.tune(F, [(w, d, a) for w in windows for d in (1, 2) for a in ages], big or list(sizes), small or list(sizes), (True,), self.first, 6000, **kw)
+        self.predictor = "plane" if best["plane"][0] <= best["mean"][0] else "mean"
+        self.error, (_, w, d, a, self._K) = best[self.predictor]
+        self.setting = {"window": w, "degree": d, "weight of the age": a, "neighbours": self._K}
+        self._past, self._col = R.Past(F, w, d, a, metric=True, **kw), 0 if self.predictor == "plane" else 1
+        cut = np.cumsum([len(x) for x in X])[:-1]
+        self.paths = np.split(self._past.replay(self._K)[self._col], cut)                       # every past machine predicted by the others
+        c, T, ok, s = _scores(self.paths, self.T, self.lead, self.first)
+        if R.order(len(s), self.level) > len(s):
+            raise ValueError(f"at a level of {level:g} at least {int(np.ceil(1 / level - 1 - 1e-9))} past machines with a life of {lead + first} cycles or more are needed, {len(s)} are there")
+        self.limit, self._ground = np.inf, None
+        if monitor is not None:
+            self._ground = R.Ground(Z, list(range(n)), g, w, neighbour, own=own_start, scaled=True)
+            D = np.split(self._ground.replay(), cut)
+            far = np.array([self._highest(D[i], T[i])[T[i] - self.lead - self.first] for i in np.flatnonzero(ok)])
+            self.limit = _rank(far, float(monitor))
+            s = np.where(far > self.limit, -np.inf, s)                                          # a machine that the monitor calls in time needs no protection by the threshold
+        self.threshold = _rank(s, self.level) + self.slack
+        self.expected = replay(self.paths, self.T, self.lead, self.level, groups=g, first=self.first)
+
+    def _highest(self, d, life=0):
+        return np.maximum.accumulate(np.r_[d, np.full(max(0, int(life) - len(d)), d[-1])][self.first - 1:])
+
+    def follow(self, history, regimes=None) -> Decision:
+        """the decision for a machine in service, from everything that it has reported so far"""
+        x = np.asarray(history, float)
+        if x.ndim != 2 or x.shape[1] != self.X[0].shape[1] or not np.isfinite(x).all():
+            raise ValueError("the history must have the same readings as the past machines, all of them finite")
+        F, Z, _ = R.prepare([*self.X, x], [*self.G, np.zeros(len(x), int) if regimes is None else np.asarray(regimes, int)], range(len(self.X)))
+        p = self._past.ask(F[-1:], self._K)[self._col]
+        a = R.crossing(R.low([p], self.first)[0], self.threshold, self.first) if len(x) >= self.first else NEVER
+        d, b = np.empty(0), NEVER
+        if self._ground is not None:
+            d = self._ground.ask(Z[-1:])
+            up = self._highest(d) if len(x) >= self.first else np.empty(0)
+            b = self.first + int(np.searchsorted(up, self.limit, side="right")) if len(up) and up[-1] > self.limit else NEVER
+        c = min(a, b)
+        return Decision(None if c >= NEVER else c, "" if c >= NEVER else "monitor" if b < a else "threshold", p, d)
+
+    def __del__(self):
+        for x in (getattr(self, "_past", None), getattr(self, "_ground", None)):
+            if x is not None and getattr(x.B, "h", None):
+                x.free()
+
+
+def workshop(n: int, seed: int = 0, mode: str = "known") -> list[np.ndarray]:
+    """n invented machines with eight noisy readings that lived 120 to 400 cycles. mode "known": the first four readings drift towards the failure; "unknown": three others do"""
+    g, out = np.random.default_rng(seed), []
+    for _ in range(n):
+        life = int(np.clip(np.exp(g.normal(5.35, 0.25)), 120, 400))
+        wear = ((np.arange(1, life + 1) / life) ** 3)[:, None] * np.exp(g.normal(0, 0.12))
+        way = np.array([4.0, -3.0, 3.5, 2.5, 0, 0, 0, 0]) if mode == "known" else np.array([0, 0, 0, 0, 4.0, 3.0, -3.5, 0])
+        out.append(50 + 10 * np.arange(8) + g.normal(0, 0.3, 8) + wear * way + g.normal(0, 1, (life, 8)))
+    return out

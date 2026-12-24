@@ -1,0 +1,11 @@
+group,statement,outcome,held
+N-CMAPSS,Recorded components: at most three points more fail than promised,"10.0 and 19.3 percent at promised 10 and 20, lead time 5 flights; 9.7 and 19.8 at 10 flights",yes
+N-CMAPSS,At most 8 percent of these engines are called by the monitor before their fault begins,no engine,yes
+N-CMAPSS,Unrecorded component: the monitor at least halves the failures,"from 35.1 to 5.4 percent with the distance without scaling, to 2.7 with the scaled one",yes
+N-CMAPSS,"At least 80 percent of the engines that fail are never called, and a slack of two flights saves at most 10 points",69 percent; 1.4 points,no
+N-CMAPSS,"Threshold and scaled monitor, calibrated together: at most three points more fail than promised",8.9 and 17.9 percent at promised 10 and 20,yes
+N-CMAPSS,The replay is within 30 percent or 2 flights in at least 10 of 12 settings,in 12 of 12,yes
+N-CMAPSS,The predictor chosen by the replay leaves at most 10 percent or 1 flight more than the best one in at least 3 of 4 settings,in 4 of 4,yes
+BBOXX,The rule with the age limit lets at most three points more fail than promised,"8.9 and 7.4 percent at a promised 10, 25.7 and 23.6 at 20",no
+BBOXX,It leaves fewer days unused than the best fixed age with the same share of failures,in 4 of 4 settings,yes
+BBOXX,A threshold from the repaired batteries alone calls at least 10 points more of the running batteries,8.2 points in the first setting,no

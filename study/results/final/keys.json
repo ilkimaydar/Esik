@@ -1,0 +1,2914 @@
+{
+ "final": "results/final.json",
+ "final_sha256": "ab091b7dfae1d2066ae952b8571ce9c215fca7155dae4b4fabea63d4d17f491b",
+ "monitor": "scaled own start",
+ "keys": {
+  "main.unused.nearest": {
+   "value": 8.2606,
+   "pointer": "#/rule_main/states/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.nearest": {
+   "value": 0.0961,
+   "pointer": "#/rule_main/states/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.plane": {
+   "value": 8.2154,
+   "pointer": "#/rule_main/plane/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "plane",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.plane": {
+   "value": 0.0931,
+   "pointer": "#/rule_main/plane/fail_engines/0",
+   "path": [
+    "rule_main",
+    "plane",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.mean": {
+   "value": 8.3099,
+   "pointer": "#/rule_main/mean/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "mean",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.mean": {
+   "value": 0.094,
+   "pointer": "#/rule_main/mean/fail_engines/0",
+   "path": [
+    "rule_main",
+    "mean",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.trees": {
+   "value": 9.6447,
+   "pointer": "#/rule_main/trees/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "trees",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.trees": {
+   "value": 0.0755,
+   "pointer": "#/rule_main/trees/fail_engines/0",
+   "path": [
+    "rule_main",
+    "trees",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.vote": {
+   "value": 17.0422,
+   "pointer": "#/rule_main/vote/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "vote",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.vote": {
+   "value": 0.0987,
+   "pointer": "#/rule_main/vote/fail_engines/0",
+   "path": [
+    "rule_main",
+    "vote",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.vote_learned": {
+   "value": 7.9565,
+   "pointer": "#/rule_main/vote learned/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "vote learned",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.vote_learned": {
+   "value": 0.0966,
+   "pointer": "#/rule_main/vote learned/fail_engines/0",
+   "path": [
+    "rule_main",
+    "vote learned",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.vote_states": {
+   "value": 21.1961,
+   "pointer": "#/rule_main/vote states/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "vote states",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.vote_states": {
+   "value": 0.0845,
+   "pointer": "#/rule_main/vote states/fail_engines/0",
+   "path": [
+    "rule_main",
+    "vote states",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.mean_plain": {
+   "value": 20.5893,
+   "pointer": "#/rule_main/mean plain/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "mean plain",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.mean_plain": {
+   "value": 0.0936,
+   "pointer": "#/rule_main/mean plain/fail_engines/0",
+   "path": [
+    "rule_main",
+    "mean plain",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.plane_plain": {
+   "value": 11.9092,
+   "pointer": "#/rule_main/plane plain/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "plane plain",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.plane_plain": {
+   "value": 0.0854,
+   "pointer": "#/rule_main/plane plain/fail_engines/0",
+   "path": [
+    "rule_main",
+    "plane plain",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.units": {
+   "value": 18.3899,
+   "pointer": "#/rule_main/units/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "units",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.units": {
+   "value": 0.0837,
+   "pointer": "#/rule_main/units/fail_engines/0",
+   "path": [
+    "rule_main",
+    "units",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.age": {
+   "value": 75.6819,
+   "pointer": "#/rule_main/age/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "age",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.age": {
+   "value": 0.0977,
+   "pointer": "#/rule_main/age/fail_engines/0",
+   "path": [
+    "rule_main",
+    "age",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.scaled": {
+   "value": 8.7544,
+   "pointer": "#/rule_main/states scaled/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states scaled",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.scaled": {
+   "value": 0.0984,
+   "pointer": "#/rule_main/states scaled/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states scaled",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.bound": {
+   "value": 8.1437,
+   "pointer": "#/rule_main/states bound/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states bound",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.bound": {
+   "value": 0.0923,
+   "pointer": "#/rule_main/states bound/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states bound",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.slack": {
+   "value": 12.391,
+   "pointer": "#/rule_main/states slack/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states slack",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.slack": {
+   "value": 0.0273,
+   "pointer": "#/rule_main/states slack/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states slack",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.separate": {
+   "value": 12.6422,
+   "pointer": "#/rule_main/states + scaled own start/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states + scaled own start",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.separate": {
+   "value": 0.0886,
+   "pointer": "#/rule_main/states + scaled own start/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states + scaled own start",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.together": {
+   "value": 12.4769,
+   "pointer": "#/rule_main/states with scaled own start/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states with scaled own start",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.together": {
+   "value": 0.0926,
+   "pointer": "#/rule_main/states with scaled own start/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states with scaled own start",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.split": {
+   "value": 13.1309,
+   "pointer": "#/rule_main/states spa file of ours",
+   "path": [
+    "rule_main",
+    "states split",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.split": {
+   "value": 0.0843,
+   "pointer": "#/rule_main/states spa file of ours",
+   "path": [
+    "rule_main",
+    "states split",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.sure": {
+   "value": 10.9129,
+   "pointer": "#/rule_main/states 95/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states 95",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.sure": {
+   "value": 0.0542,
+   "pointer": "#/rule_main/states 95/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states 95",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.chosen": {
+   "value": 6.964,
+   "pointer": "#/rule_main/chosen by replayed loss/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "chosen by replayed loss",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.chosen": {
+   "value": 0.1,
+   "pointer": "#/rule_main/chosen by replayed loss/fail_engines/0",
+   "path": [
+    "rule_main",
+    "chosen by replayed loss",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "main.unused.chosen_by_error": {
+   "value": 8.603,
+   "pointer": "#/rule_main/chosen by replayed error/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "chosen by replayed error",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "main.fail.chosen_by_error": {
+   "value": 0.0888,
+   "pointer": "#/rule_main/chosen by replayed error/fail_engines/0",
+   "path": [
+    "rule_main",
+    "chosen by replayed error",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "late.fail_uncalibrated": {
+   "value": 0.5957,
+   "pointer": "#/rule_main/vote at the lead time/fail_engines/0",
+   "path": [
+    "rule_main",
+    "vote at the lead time",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "late.fail_uncalibrated_states": {
+   "value": 0.603,
+   "pointer": "#/rule_main/states at the lead time/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states at the lead time",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "late.mean": {
+   "value": 3.6596,
+   "pointer": "#/derived/error_last_5_percent/mean/mean_of_engine_sets",
+   "path": [
+    "derived",
+    "error_last_5_percent",
+    "mean",
+    "mean_of_engine_sets"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "late.plane": {
+   "value": 0.9591,
+   "pointer": "#/derived/error_last_5_percent/plane/mean_of_engine_sets",
+   "path": [
+    "derived",
+    "error_last_5_percent",
+    "plane",
+    "mean_of_engine_sets"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "late.vote": {
+   "value": 1.7722,
+   "pointer": "#/derived/error_last_5_percent/vote/mean_of_engine_sets",
+   "path": [
+    "derived",
+    "error_last_5_percent",
+    "vote",
+    "mean_of_engine_sets"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "late.trees": {
+   "value": 3.0168,
+   "pointer": "#/derived/error_last_5_percent/trees/mean_of_engine_sets",
+   "path": [
+    "derived",
+    "error_last_5_percent",
+    "trees",
+    "mean_of_engine_sets"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "price.share": {
+   "value": 0.8271,
+   "pointer": "#/derived/price_share/planned predictors, all sets",
+   "path": [
+    "derived",
+    "price_share",
+    "planned predictors, all sets"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "price.share_engines": {
+   "value": 0.8972,
+   "pointer": "#/derived/price_share/planned predictors, engines",
+   "path": [
+    "derived",
+    "price_share",
+    "planned predictors, engines"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "price.share_cells": {
+   "value": 0.6167,
+   "pointer": "#/derived/price_share/planned predictors, cells",
+   "path": [
+    "derived",
+    "price_share",
+    "planned predictors, cells"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "cost.level01": {
+   "value": 0.014,
+   "pointer": "#/derived/cheapest_level_mean_of_engine_sets/states",
+   "path": [
+    "derived",
+    "cheapest_level_mean_of_engine_sets",
+    "states"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "cost.excess.nearest": {
+   "value": 0.1856,
+   "pointer": "#/rule_main/states/cost_excess_engines_0.1",
+   "path": [
+    "rule_main",
+    "states",
+    "cost_excess_engines_0.1"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "cost.excess.age": {
+   "value": 1.0866,
+   "pointer": "#/rule_main/age/cost_excess_engines_0.1",
+   "path": [
+    "rule_main",
+    "age",
+    "cost_excess_engines_0.1"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "cost.excess.trees": {
+   "value": 0.1746,
+   "pointer": "#/rule_main/trees/cost_excess_engines_0.1",
+   "path": [
+    "rule_main",
+    "trees",
+    "cost_excess_engines_0.1"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "cost.excess.vote": {
+   "value": 0.3943,
+   "pointer": "#/rule_main/vote/cost_excess_engines_0.1",
+   "path": [
+    "rule_main",
+    "vote",
+    "cost_excess_engines_0.1"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "form.shortcut.fail": {
+   "value": 0.0961,
+   "pointer": "#/rule_main/states/fail_engines/0",
+   "path": [
+    "rule_main",
+    "states",
+    "fail_engines",
+    "0"
+   ],
+   "rnd": "pct1",
+   "unit": "fraction"
+  },
+  "form.shortcut.unused": {
+   "value": 8.2606,
+   "pointer": "#/rule_main/states/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "form.split.unused": {
+   "value": 13.1309,
+   "pointer": "#/rule_main/states spa file of ours",
+   "path": [
+    "rule_main",
+    "states split",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "form.sure.unused": {
+   "value": 10.9129,
+   "pointer": "#/rule_main/states 95/unused_mean_of_engine_sets/0",
+   "path": [
+    "rule_main",
+    "states 95",
+    "unused_mean_of_engine_sets",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "setup.splits": {
+   "value": 16,
+   "pointer": "#/splits/FD001",
+   "path": [
+    "splits",
+    "FD001"
+   ],
+   "rnd": "int",
+   "unit": "splits"
+  },
+  "newmode.failed.noguard": {
+   "value": 0.9663,
+   "pointer": "#/pooled_unknown_mode/states/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.own": {
+   "value": 0.0673,
+   "pointer": "#/pooled_unknown_mode/states + check own start/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states + check own start",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.guard": {
+   "value": 0.0,
+   "pointer": "#/pooled_unknown_mode/states + check/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states + check",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.chosen": {
+   "value": 0.0,
+   "pointer": "#/pooled_unknown_mode/states + scaled own start/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states + scaled own start",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.together": {
+   "value": 0.0,
+   "pointer": "#/pooled_unknown_mode/states with scaled own start/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states with scaled own start",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.trees": {
+   "value": 0.9558,
+   "pointer": "#/pooled_unknown_mode/trees/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "trees",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.vote": {
+   "value": 0.9074,
+   "pointer": "#/pooled_unknown_mode/vote/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "vote",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.units": {
+   "value": 0.8713,
+   "pointer": "#/pooled_unknown_mode/units/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "units",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.age": {
+   "value": 0.3152,
+   "pointer": "#/pooled_unknown_mode/age/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "age",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.failed.slack": {
+   "value": 0.9534,
+   "pointer": "#/pooled_unknown_mode/states slack/fail/0",
+   "path": [
+    "pooled_unknown_mode",
+    "states slack",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.never": {
+   "value": 0.899,
+   "pointer": "#/derived/never_share_of_failures/states",
+   "path": [
+    "derived",
+    "never_share_of_failures",
+    "states"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.life_at_call": {
+   "value": 0.478,
+   "pointer": "#/pooled_unknown_mode/states + scaled own start/life_at_call",
+   "path": [
+    "pooled_unknown_mode",
+    "states + scaled own start",
+    "life_at_call"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "newmode.engines": {
+   "value": 349,
+   "pointer": "#/pooled_engines",
+   "path": [
+    "pooled_engines"
+   ],
+   "rnd": "int",
+   "unit": "engines"
+  },
+  "newmode.records.states": {
+   "value": 5,
+   "pointer": "#/derived/records_until_half/states",
+   "path": [
+    "derived",
+    "records_until_half",
+    "states"
+   ],
+   "rnd": "int",
+   "unit": "engines"
+  },
+  "newmode.records.plane": {
+   "value": 1,
+   "pointer": "#/derived/records_until_half/plane",
+   "path": [
+    "derived",
+    "records_until_half",
+    "plane"
+   ],
+   "rnd": "int",
+   "unit": "engines"
+  },
+  "newmode.records.mean": {
+   "value": 10,
+   "pointer": "#/derived/records_until_half/mean",
+   "path": [
+    "derived",
+    "records_until_half",
+    "mean"
+   ],
+   "rnd": "int",
+   "unit": "engines"
+  },
+  "newmode.records.trees": {
+   "value": 1,
+   "pointer": "#/derived/records_until_half/trees",
+   "path": [
+    "derived",
+    "records_until_half",
+    "trees"
+   ],
+   "rnd": "int",
+   "unit": "engines"
+  },
+  "sister.failed.states": {
+   "value": 0.098,
+   "pointer": "#/known_mode_new_fleet/states/fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "states",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.reserve.states": {
+   "value": 4.833,
+   "pointer": "#/derived/known_mode/states/reserve_mean",
+   "path": [
+    "derived",
+    "known_mode",
+    "states",
+    "reserve_mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "sister.late.states": {
+   "value": 1.0,
+   "pointer": "#/derived/known_mode/states/late_share_of_failures",
+   "path": [
+    "derived",
+    "known_mode",
+    "states",
+    "late_share_of_failures"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.like_past.states": {
+   "value": 0.091,
+   "pointer": "#/known_mode_new_fleet/states/like_past_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "states",
+    "like_past_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.slack.states": {
+   "value": 0.009,
+   "pointer": "#/known_mode_new_fleet/states/slack_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "states",
+    "slack_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.failed.plane": {
+   "value": 0.1405,
+   "pointer": "#/known_mode_new_fleet/plane/fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "plane",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.reserve.plane": {
+   "value": 3.707,
+   "pointer": "#/derived/known_mode/plane/reserve_mean",
+   "path": [
+    "derived",
+    "known_mode",
+    "plane",
+    "reserve_mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "sister.late.plane": {
+   "value": 1.0,
+   "pointer": "#/derived/known_mode/plane/late_share_of_failures",
+   "path": [
+    "derived",
+    "known_mode",
+    "plane",
+    "late_share_of_failures"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.like_past.plane": {
+   "value": 0.0891,
+   "pointer": "#/known_mode_new_fleet/plane/like_past_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "plane",
+    "like_past_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.slack.plane": {
+   "value": 0.0098,
+   "pointer": "#/known_mode_new_fleet/plane/slack_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "plane",
+    "slack_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.failed.mean": {
+   "value": 0.085,
+   "pointer": "#/known_mode_new_fleet/mean/fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "mean",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.reserve.mean": {
+   "value": 6.093,
+   "pointer": "#/derived/known_mode/mean/reserve_mean",
+   "path": [
+    "derived",
+    "known_mode",
+    "mean",
+    "reserve_mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "sister.late.mean": {
+   "value": 1.0,
+   "pointer": "#/derived/known_mode/mean/late_share_of_failures",
+   "path": [
+    "derived",
+    "known_mode",
+    "mean",
+    "late_share_of_failures"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.like_past.mean": {
+   "value": 0.1054,
+   "pointer": "#/known_mode_new_fleet/mean/like_past_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "mean",
+    "like_past_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.slack.mean": {
+   "value": 0.0123,
+   "pointer": "#/known_mode_new_fleet/mean/slack_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "mean",
+    "slack_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.failed.vote": {
+   "value": 0.0654,
+   "pointer": "#/known_mode_new_fleet/vote/fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "vote",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.reserve.vote": {
+   "value": 14.131,
+   "pointer": "#/derived/known_mode/vote/reserve_mean",
+   "path": [
+    "derived",
+    "known_mode",
+    "vote",
+    "reserve_mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "sister.late.vote": {
+   "value": 1.0,
+   "pointer": "#/derived/known_mode/vote/late_share_of_failures",
+   "path": [
+    "derived",
+    "known_mode",
+    "vote",
+    "late_share_of_failures"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.like_past.vote": {
+   "value": 0.081,
+   "pointer": "#/known_mode_new_fleet/vote/like_past_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "vote",
+    "like_past_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.slack.vote": {
+   "value": 0.0261,
+   "pointer": "#/known_mode_new_fleet/vote/slack_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "vote",
+    "slack_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.failed.trees": {
+   "value": 0.0703,
+   "pointer": "#/known_mode_new_fleet/trees/fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "trees",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.reserve.trees": {
+   "value": 6.1665,
+   "pointer": "#/derived/known_mode/trees/reserve_mean",
+   "path": [
+    "derived",
+    "known_mode",
+    "trees",
+    "reserve_mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "sister.late.trees": {
+   "value": 1.0,
+   "pointer": "#/derived/known_mode/trees/late_share_of_failures",
+   "path": [
+    "derived",
+    "known_mode",
+    "trees",
+    "late_share_of_failures"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.like_past.trees": {
+   "value": 0.0968,
+   "pointer": "#/known_mode_new_fleet/trees/like_past_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "trees",
+    "like_past_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "sister.slack.trees": {
+   "value": 0.0033,
+   "pointer": "#/known_mode_new_fleet/trees/slack_fail/0",
+   "path": [
+    "known_mode_new_fleet",
+    "trees",
+    "slack_fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "rare.plane.05": {
+   "value": 5.5038,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.05/plane",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.05",
+    "plane"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "rare.mean.05": {
+   "value": 6.3111,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.05/mean",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.05",
+    "mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "rare.plane.1": {
+   "value": 6.3741,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.1/plane",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.1",
+    "plane"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "rare.mean.1": {
+   "value": 6.7299,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.1/mean",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.1",
+    "mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "rare.plane.2": {
+   "value": 6.374,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.2/plane",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.2",
+    "plane"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "rare.mean.2": {
+   "value": 6.0487,
+   "pointer": "#/derived/rare_mode_mean_of_fleets/0.2/mean",
+   "path": [
+    "derived",
+    "rare_mode_mean_of_fleets",
+    "0.2",
+    "mean"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.share": {
+   "value": 0.4282,
+   "pointer": "#/derived/running_engines/study 2.5/still_running",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "still_running"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.known.unused": {
+   "value": 17.9995,
+   "pointer": "#/derived/running_engines/study 2.5/30/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.known.fail": {
+   "value": 0.1056,
+   "pointer": "#/derived/running_engines/study 2.5/30/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.known.unused.l10": {
+   "value": 15.147,
+   "pointer": "#/derived/running_engines/study 2.5/10/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.known.fail.l10": {
+   "value": 0.0978,
+   "pointer": "#/derived/running_engines/study 2.5/10/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.failed.unused": {
+   "value": 18.0066,
+   "pointer": "#/derived/running_engines/study 2.5/30/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.failed.fail": {
+   "value": 0.0932,
+   "pointer": "#/derived/running_engines/study 2.5/30/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.failed.unused.l10": {
+   "value": 15.0726,
+   "pointer": "#/derived/running_engines/study 2.5/10/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.failed.fail.l10": {
+   "value": 0.101,
+   "pointer": "#/derived/running_engines/study 2.5/10/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.safe.unused": {
+   "value": 173.0281,
+   "pointer": "#/derived/running_engines/study 2.5/30/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.safe.fail": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/study 2.5/30/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.safe.unused.l10": {
+   "value": 180.8612,
+   "pointer": "#/derived/running_engines/study 2.5/10/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.safe.fail.l10": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/study 2.5/10/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.early.unused": {
+   "value": 24.1675,
+   "pointer": "#/derived/running_engines/study 2.5/30/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.early.fail": {
+   "value": 0.1081,
+   "pointer": "#/derived/running_engines/study 2.5/30/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.early.unused.l10": {
+   "value": 21.9641,
+   "pointer": "#/derived/running_engines/study 2.5/10/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.early.fail.l10": {
+   "value": 0.1141,
+   "pointer": "#/derived/running_engines/study 2.5/10/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.limit.unused": {
+   "value": 25.9178,
+   "pointer": "#/derived/running_engines/study 2.5/30/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.limit.fail": {
+   "value": 0.1148,
+   "pointer": "#/derived/running_engines/study 2.5/30/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.limit.unused.l10": {
+   "value": 23.4269,
+   "pointer": "#/derived/running_engines/study 2.5/10/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.limit.fail.l10": {
+   "value": 0.1194,
+   "pointer": "#/derived/running_engines/study 2.5/10/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.raszka.unused": {
+   "value": 25.4401,
+   "pointer": "#/derived/running_engines/study 2.5/30/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.raszka.fail": {
+   "value": 0.1158,
+   "pointer": "#/derived/running_engines/study 2.5/30/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "30",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.long.raszka.unused.l10": {
+   "value": 23.2278,
+   "pointer": "#/derived/running_engines/study 2.5/10/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.long.raszka.fail.l10": {
+   "value": 0.1102,
+   "pointer": "#/derived/running_engines/study 2.5/10/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 2.5",
+    "10",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.share": {
+   "value": 0.5992,
+   "pointer": "#/derived/running_engines/study 1.75/still_running",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "still_running"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.known.unused": {
+   "value": 20.6872,
+   "pointer": "#/derived/running_engines/study 1.75/30/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.known.fail": {
+   "value": 0.102,
+   "pointer": "#/derived/running_engines/study 1.75/30/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.known.unused.l10": {
+   "value": 17.2201,
+   "pointer": "#/derived/running_engines/study 1.75/10/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.known.fail.l10": {
+   "value": 0.0946,
+   "pointer": "#/derived/running_engines/study 1.75/10/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.failed.unused": {
+   "value": 21.6947,
+   "pointer": "#/derived/running_engines/study 1.75/30/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.failed.fail": {
+   "value": 0.0749,
+   "pointer": "#/derived/running_engines/study 1.75/30/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.failed.unused.l10": {
+   "value": 17.0542,
+   "pointer": "#/derived/running_engines/study 1.75/10/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.failed.fail.l10": {
+   "value": 0.0869,
+   "pointer": "#/derived/running_engines/study 1.75/10/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.safe.unused": {
+   "value": 175.8455,
+   "pointer": "#/derived/running_engines/study 1.75/30/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.safe.fail": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/study 1.75/30/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.safe.unused.l10": {
+   "value": 191.5276,
+   "pointer": "#/derived/running_engines/study 1.75/10/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.safe.fail.l10": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/study 1.75/10/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.early.unused": {
+   "value": 51.3804,
+   "pointer": "#/derived/running_engines/study 1.75/30/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.early.fail": {
+   "value": 0.053,
+   "pointer": "#/derived/running_engines/study 1.75/30/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.early.unused.l10": {
+   "value": 51.3148,
+   "pointer": "#/derived/running_engines/study 1.75/10/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.early.fail.l10": {
+   "value": 0.041,
+   "pointer": "#/derived/running_engines/study 1.75/10/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.limit.unused": {
+   "value": 43.6406,
+   "pointer": "#/derived/running_engines/study 1.75/30/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.limit.fail": {
+   "value": 0.0826,
+   "pointer": "#/derived/running_engines/study 1.75/30/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.limit.unused.l10": {
+   "value": 41.9341,
+   "pointer": "#/derived/running_engines/study 1.75/10/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.limit.fail.l10": {
+   "value": 0.0968,
+   "pointer": "#/derived/running_engines/study 1.75/10/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.raszka.unused": {
+   "value": 43.1666,
+   "pointer": "#/derived/running_engines/study 1.75/30/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.raszka.fail": {
+   "value": 0.0911,
+   "pointer": "#/derived/running_engines/study 1.75/30/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "30",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.short.raszka.unused.l10": {
+   "value": 41.9618,
+   "pointer": "#/derived/running_engines/study 1.75/10/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.short.raszka.fail.l10": {
+   "value": 0.095,
+   "pointer": "#/derived/running_engines/study 1.75/10/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "study 1.75",
+    "10",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.share": {
+   "value": 0.5825,
+   "pointer": "#/derived/running_engines/old age rule 2.5/still_running",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "still_running"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.known.unused": {
+   "value": 27.3905,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.known.fail": {
+   "value": 0.0968,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.known.unused.l10": {
+   "value": 26.6282,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.known.fail.l10": {
+   "value": 0.0918,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.failed.unused": {
+   "value": 29.1005,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.failed.fail": {
+   "value": 0.0904,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.failed.unused.l10": {
+   "value": 24.6694,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.failed.fail.l10": {
+   "value": 0.173,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.safe.unused": {
+   "value": 172.4413,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.safe.fail": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.safe.unused.l10": {
+   "value": 179.5998,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.safe.fail.l10": {
+   "value": 0.0011,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.early.unused": {
+   "value": 73.5258,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.early.fail": {
+   "value": 0.0025,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.early.unused.l10": {
+   "value": 80.3225,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.early.fail.l10": {
+   "value": 0.0071,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.limit.unused": {
+   "value": 37.9603,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.limit.fail": {
+   "value": 0.0929,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.limit.unused.l10": {
+   "value": 36.3469,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.limit.fail.l10": {
+   "value": 0.101,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.raszka.unused": {
+   "value": 38.1729,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.raszka.fail": {
+   "value": 0.0918,
+   "pointer": "#/derived/running_engines/old age rule 2.5/30/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "30",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.agerule.raszka.unused.l10": {
+   "value": 36.0457,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.agerule.raszka.fail.l10": {
+   "value": 0.1028,
+   "pointer": "#/derived/running_engines/old age rule 2.5/10/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old age rule 2.5",
+    "10",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.share": {
+   "value": 0.7095,
+   "pointer": "#/derived/running_engines/old alarm 2.5/still_running",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "still_running"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.known.unused": {
+   "value": 22.2311,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.known.fail": {
+   "value": 0.0957,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.known.unused.l10": {
+   "value": 20.1004,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/known/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "known",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.known.fail.l10": {
+   "value": 0.0911,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/known/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "known",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.failed.unused": {
+   "value": 22.0818,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.failed.fail": {
+   "value": 0.0933,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.failed.unused.l10": {
+   "value": 18.7387,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/failed/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "failed",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.failed.fail.l10": {
+   "value": 0.0989,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/failed/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "failed",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.safe.unused": {
+   "value": 172.5177,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.safe.fail": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.safe.unused.l10": {
+   "value": 181.4213,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/safe/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "safe",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.safe.fail.l10": {
+   "value": 0.0,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/safe/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "safe",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.early.unused": {
+   "value": 49.6498,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.early.fail": {
+   "value": 0.0046,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.early.unused.l10": {
+   "value": 43.1267,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/early 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "early 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.early.fail.l10": {
+   "value": 0.0056,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/early 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "early 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.limit.unused": {
+   "value": 49.9599,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.limit.fail": {
+   "value": 0.0049,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.limit.unused.l10": {
+   "value": 45.2078,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/limit 19/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "limit 19",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.limit.fail.l10": {
+   "value": 0.0081,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/limit 19/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "limit 19",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.raszka.unused": {
+   "value": 54.721,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.raszka.fail": {
+   "value": 0.0088,
+   "pointer": "#/derived/running_engines/old alarm 2.5/30/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "30",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.alarm.raszka.unused.l10": {
+   "value": 56.5113,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/limit 19 scaled/unused/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "limit 19 scaled",
+    "unused",
+    "0"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.alarm.raszka.fail.l10": {
+   "value": 0.0095,
+   "pointer": "#/derived/running_engines/old alarm 2.5/10/limit 19 scaled/fail/0",
+   "path": [
+    "derived",
+    "running_engines",
+    "old alarm 2.5",
+    "10",
+    "limit 19 scaled",
+    "fail",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.known.unused": {
+   "value": 18.0,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/known/1",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "known",
+    "1"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.known.fail": {
+   "value": 0.0986,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/known/0",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "known",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.safe.unused": {
+   "value": 173.03,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/safe/1",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "safe",
+    "1"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.safe.fail": {
+   "value": 0.0,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/safe/0",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "safe",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.limit.unused": {
+   "value": 25.9175,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/limit 19/1",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "limit 19",
+    "1"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.limit.fail": {
+   "value": 0.1086,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/limit 19/0",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "limit 19",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.scaled.unused": {
+   "value": 25.44,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/limit 19 scaled/1",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "limit 19 scaled",
+    "1"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.scaled.fail": {
+   "value": 0.1019,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/limit 19 scaled/0",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "limit 19 scaled",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.failed_only.unused": {
+   "value": 18.0075,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/failed/1",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "failed",
+    "1"
+   ],
+   "rnd": ".1f",
+   "unit": "cycles"
+  },
+  "run.failed_only.fail": {
+   "value": 0.0916,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/failed/0",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "failed",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.share": {
+   "value": 0.4282,
+   "pointer": "#/derived/running_mean_of_engine_sets/study 2.5/still_running",
+   "path": [
+    "derived",
+    "running_mean_of_engine_sets",
+    "study 2.5",
+    "still_running"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  },
+  "run.largest_fail": {
+   "value": 0.1637,
+   "pointer": "#/derived/running_largest_failure_rate_at_0.1/limit/0",
+   "path": [
+    "derived",
+    "running_largest_failure_rate_at_0.1",
+    "limit",
+    "0"
+   ],
+   "rnd": "pct0",
+   "unit": "fraction"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+rule,d28_10_fail,d28_10_unused,d28_10_running,d28_20_fail,d28_20_unused,d28_20_running,d56_10_fail,d56_10_unused,d56_10_running,d56_20_fail,d56_20_unused,d56_20_running
+"nearest states, early entrants, age limit",8.9,74.7,57.1,25.7,58.6,33.2,7.4,77.2,69.9,23.6,63.8,45.2
+"the same, with separate halves",12.5,71.8,52.7,20.7,65.4,42.0,10.2,75.2,66.4,17.6,70.2,55.6
+"nearest states, all batteries, cautious score",0.6,98.6,95.3,2.2,88.9,80.9,0.0,96.2,100.0,1.0,89.3,92.5
+"nearest states, repaired batteries alone",5.3,80.1,65.3,11.9,70.1,48.9,5.4,78.9,74.5,11.7,70.9,58.7
+"boosted trees, early entrants, age limit",15.4,63.2,52.3,23.1,54.2,39.8,10.0,71.4,68.3,19.4,61.3,54.9
+age replacement,9.7,95.0,87.8,19.8,79.8,71.4,10.0,81.3,85.3,19.4,72.7,72.4

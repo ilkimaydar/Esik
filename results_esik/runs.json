@@ -1,0 +1,84 @@
+{
+ "machine": "Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13",
+ "made-up data if set": [],
+ "runs": [
+  {
+   "name": "S1",
+   "what": "engines: the rule with every predictor; official test",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_ONLY=used,official RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 20",
+   "minutes": 16.0
+  },
+  {
+   "name": "S2",
+   "what": "engines with an unknown failure mode; first failures; rare modes",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_ONLY=newmode,firsts RUL_SETS=FD001,FD002,FD003,FD004,MATR python3 run.py --jobs 8 --minutes 22",
+   "minutes": 24.6
+  },
+  {
+   "name": "S3a",
+   "what": "battery cells: the rule with every predictor; machines still running",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_ONLY=used,running RUL_SETS=MATR,HUST python3 run.py --jobs 8 --minutes 18",
+   "minutes": 12.4
+  },
+  {
+   "name": "S3b",
+   "what": "engines that are still running",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_ONLY=running RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 12",
+   "minutes": 4.2
+  },
+  {
+   "name": "S3c",
+   "what": "battery cells, lives cut at 0.6 of the median life",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_CUT=0.6 RUL_SLOW=1 RUL_ONLY=used RUL_SETS=MATR,HUST python3 run.py --jobs 8 --minutes 18",
+   "minutes": 9.9
+  },
+  {
+   "name": "S5a",
+   "what": "small networks: official test and rule on the engines",
+   "command": "cd src/networks; python3 -B s5.py main --jobs 8 --minutes 22",
+   "minutes": 9.0
+  },
+  {
+   "name": "S5b",
+   "what": "small networks: engines with an unknown failure mode",
+   "command": "cd src/networks; python3 -B s5.py unknown --jobs 8 --minutes 22",
+   "minutes": 20.5
+  },
+  {
+   "name": "S4a",
+   "what": "N-CMAPSS, the set that stayed closed until everything was fixed",
+   "command": "cd src/closed_test; mkdir -p big out; python3 fetch.py https://filedn.eu/loXpIrTnEJNpqcMnQVXex9m/PhmDatasets/NCMAPSS.zip big/NCMAPSS.zip 14731292999 ce971aede97e824c6531c5e41e1db897 12; python3 sealed.py ncmapss --jobs 8 --splits 50",
+   "minutes": 7.7
+  },
+  {
+   "name": "S4c",
+   "what": "batteries of solar home systems, the second set that stayed closed",
+   "command": "cd src/closed_test; mkdir -p out && python3 sealed.py bboxx --jobs 8 --splits 50 --minutes 25",
+   "minutes": 28.2
+  },
+  {
+   "name": "S9a",
+   "what": "engines: the replay in every single division",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_BARE=1 RUL_ONLY=used RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 18",
+   "minutes": 7.1
+  },
+  {
+   "name": "S9b",
+   "what": "battery cells: the replay in every single division",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_BARE=1 RUL_CUT=0.6 RUL_SLOW=1 RUL_ONLY=used RUL_SETS=MATR,HUST python3 run.py --jobs 8 --minutes 18",
+   "minutes": 7.5
+  },
+  {
+   "name": "S10",
+   "what": "two further checks: separate halves with the chosen monitor; records that ended early, counted as another group defines them",
+   "command": "cd src/rule; RUL_SHORT=1 RUL_HALVES=1 RUL_ONLY=used,newmode,running RUL_SETS=FD001,FD002,FD003,FD004 python3 run.py --jobs 8 --minutes 15",
+   "minutes": 9.0
+  },
+  {
+   "name": "S6",
+   "what": "late and never in the public predictions of another group",
+   "command": "cd src/public_predictions; python3 -B yy_late.py --minutes 24",
+   "minutes": 2.2
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "case": {
+  "past": 100,
+  "states": 20631,
+  "new": 100,
+  "rank": 91,
+  "n_known": 56,
+  "n_unknown": 44,
+  "life_known": 193,
+  "life_unknown": 285,
+  "factors": 2,
+  "window": 80,
+  "limit_abs": 16.27908492382269,
+  "limit_rel": 14.535030800150652,
+  "vote": {
+   "threshold": 42.952508405880074,
+   "reserve": 12.952508405880074,
+   "left": 31,
+   "unused": 1,
+   "too_high_mean": 13.809632811546326,
+   "too_high_share": 1.0,
+   "known_missed": 1,
+   "known_missed_share": 0.017857142857142856,
+   "known_never": 0,
+   "known_late_by_one": 0,
+   "known_late_max": 4,
+   "unknown_missed": 44,
+   "unknown_never": 44,
+   "score_min": 16.18936538696289,
+   "score_max": 52.470359802246094,
+   "unused_past": 11.736263275146484,
+   "beyond": 9,
+   "unknown_beyond": 44,
+   "unknown_smallest": 105.99385833740234,
+   "past_too_high_mean": 5.5872249686971305,
+   "past_too_high_engines": 74,
+   "unused_past_replay": 11.934065934065934
+  },
+  "mean": {
+   "threshold": 34.42858765320503,
+   "reserve": 4.428587653205028,
+   "left": 36,
+   "unused": 6,
+   "too_high_mean": -1.2283934569358825,
+   "too_high_share": 0.29,
+   "known_missed": 3,
+   "known_missed_share": 0.05357142857142857,
+   "known_never": 0,
+   "known_late_by_one": 1,
+   "known_late_max": 4,
+   "unknown_missed": 44,
+   "unknown_never": 44,
+   "score_min": 24.14652442932129,
+   "score_max": 39.78691864013672,
+   "unused_past": 4.065934181213379,
+   "beyond": 9,
+   "unknown_beyond": 44,
+   "unknown_smallest": 52.986392974853516,
+   "unused_past_replay": 3.956043956043956
+  },
+  "plane": {
+   "threshold": 32.53791882000545,
+   "reserve": 2.5379188200054514,
+   "left": 35,
+   "unused": 5,
+   "too_high_mean": -1.356495938897133,
+   "too_high_share": 0.3,
+   "known_missed": 12,
+   "known_missed_share": 0.21428571428571427,
+   "known_never": 0,
+   "known_late_by_one": 10,
+   "known_late_max": 6,
+   "unknown_missed": 44,
+   "unknown_never": 44,
+   "score_min": 24.373573303222656,
+   "score_max": 39.28483963012695,
+   "unused_past": 2.7252748012542725,
+   "beyond": 9,
+   "unknown_beyond": 44,
+   "unknown_smallest": 87.00212097167969,
+   "unused_past_shifted": 2.7252748012542725,
+   "unused_past_replay": 2.7252747252747254
+  },
+  "never_smallest": 44,
+  "check": {
+   "abs_first": 60.38852310180664,
+   "abs_last": 344.7068176269531,
+   "abs_unknown_in_time": 44,
+   "abs_unknown_at_first": 40,
+   "abs_known": 1,
+   "rel_unknown_in_time": 44,
+   "rel_unknown_at_first": 0,
+   "rel_known": 1,
+   "rel_call": 134,
+   "rel_left": 151,
+   "rel_share": {
+    "min": 0.13562753036437247,
+    "q25": 0.3304947866692254,
+    "median": 0.44070403280929593,
+    "q75": 0.4903699978950815,
+    "max": 0.5939086294416244
+   },
+   "rel_left_median": 169.0,
+   "rel_known_largest": 11.077428817749023,
+   "rel_known_last": 22.478511810302734
+  },
+  "monitor": {
+   "rel_limit": 5.3400305580664975,
+   "rel_left": 174,
+   "rel_call": 111,
+   "rel_known": 1,
+   "rel_share": {
+    "q25": 0.25725895334253895,
+    "median": 0.3717659152441761,
+    "q75": 0.428367057990679
+   },
+   "rel_unknown_in_time": 44,
+   "rel_unknown_at_first": 0,
+   "abs_limit": 4.599829562802945,
+   "abs_first": 33.47961534358911,
+   "abs_unknown_at_first": 43,
+   "abs_unknown_in_time": 44,
+   "abs_known": 1,
+   "level": 0.05,
+   "neighbour": 50,
+   "window": 80
+  }
+ },
+ "drift": {
+  "past_start": -2.98,
+  "past_end": 11.9,
+  "e82_start": -10.13,
+  "e82_end": -23.02,
+  "pressure_past_fall": 2.77,
+  "pressure_e82_rise": 13.9,
+  "past_outside": 1.6,
+  "e82_outside": 56.8,
+  "e82_end_window30": -20.287559509277344,
+  "past_end_window30": 9.214962005615234
+ },
+ "drift30": {
+  "window": 30,
+  "past_start": -2.9796883854103413,
+  "past_end": 9.214961962594534,
+  "e82_start": -10.125482801746854,
+  "e82_end": -20.287560078903223,
+  "pressure_past_fall": 2.130902957569663,
+  "pressure_e82_rise": 10.941874094427593,
+  "past_outside": 0.9486251153430327,
+  "e82_outside": 45.04227160124756
+ },
+ "edge": {
+  "left": 2,
+  "K": 1000,
+  "less_worn": 0.942,
+  "mean": 6.49,
+  "plane": 0.94,
+  "machines": 73,
+  "more_left": 0.787,
+  "same_left": 0.069,
+  "fewer_left": 0.144,
+  "c7": 0.24609375000000003
+ },
+ "setting": {
+  "lead": 30,
+  "first": 20,
+  "level": 0.1,
+  "cap": 125,
+  "readings": 14,
+  "neighbour": 50,
+  "check_level": 0.05,
+  "own_start": 30,
+  "past_mode_engines": 100
+ },
+ "grid": {
+  "ridge": 0.01,
+  "metric_states": 6000,
+  "metric_top": 1,
+  "metric_floor": 0.001,
+  "engine": {
+   "w": [
+    60,
+    80
+   ],
+   "g": [
+    1,
+    2
+   ],
+   "a": [
+    0.2,
+    0.4
+   ]
+  },
+  "cell": {
+   "w": [
+    20,
+    50
+   ],
+   "g": [
+    1
+   ],
+   "a": [
+    0,
+    0.03,
+    0.1
+   ]
+  },
+  "plane_K": [
+   300,
+   1000
+  ],
+  "mean_K": [
+   50,
+   200,
+   1000
+  ]
+ },
+ "plan": {
+  "interval": 0.95,
+  "sure": 0.95,
+  "lead": 30,
+  "level": 0.1,
+  "cell_lead": 0.05,
+  "tail": 0.05,
+  "band": 0.3,
+  "near": 0.1,
+  "rare": 0.1,
+  "lead_min": 10,
+  "lead_max": 60,
+  "shift": 20,
+  "low_level": 0.01,
+  "low_need": 99,
+  "own_need": 9,
+  "mixed_n": 60,
+  "mixed_free": 5,
+  "twice": 0.2,
+  "ratio": 10,
+  "share": 0.1,
+  "numerator": 0.9
+ },
+ "cited": {
+  "faa_cycles": 50,
+  "pater_alarm": 49,
+  "coverage": 0.9,
+  "cell_end": 0.8
+ },
+ "luck": {
+  "above": 0.45129016544200484,
+  "rank": 96
+ },
+ "joint": {
+  "n": 100,
+  "beta": 0.05,
+  "rank": 96,
+  "relief": 4
+ },
+ "modes": {
+  "fd003": {
+   "known": 56,
+   "other": 44
+  },
+  "fd004": {
+   "known": 148,
+   "other": 101
+  }
+ },
+ "data": {
+  "bboxx": {
+   "all": 1027,
+   "repaired": 462,
+   "running": 565
+  },
+  "scania": {
+   "trucks": 23550,
+   "not_repaired": 21278,
+   "share": 0.9035244161358811
+  },
+  "fd001": {
+   "n": 100,
+   "min": 128,
+   "max": 362,
+   "median": 199.0
+  },
+  "fd002": {
+   "n": 260,
+   "min": 128,
+   "max": 378,
+   "median": 199.0
+  },
+  "fd003": {
+   "n": 100,
+   "min": 145,
+   "max": 525,
+   "median": 220.5
+  },
+  "fd004": {
+   "n": 249,
+   "min": 128,
+   "max": 543,
+   "median": 234.0
+  },
+  "hust": {
+   "n": 51,
+   "loaded": 77,
+   "gap": 60,
+   "protocols": 51,
+   "min": 1164,
+   "median": 1747.0,
+   "max": 2344,
+   "half": 25,
+   "smallest_level": 0.038461538461538464
+  },
+  "matr": {
+   "n": 124,
+   "protocols": 68,
+   "min": 148,
+   "median": 736.5,
+   "max": 2237
+  },
+  "ncmapss": {
+   "n": 99,
+   "stated": 128
+  }
+ },
+ "floor": {
+  "fd001": 3.738,
+  "fd002": 18.317,
+  "fd003": 4.71,
+  "fd004": 19.529
+ },
+ "pub": {
+  "tddn": {
+   "fd001": 9.47,
+   "fd002": 10.93,
+   "fd003": 9.17,
+   "fd004": 11.16
+  },
+  "rgpd": {
+   "fd001": 10.77,
+   "fd002": 11.58,
+   "fd003": 10.78,
+   "fd004": 12.38
+  },
+  "tcft": {
+   "fd001": 11.53,
+   "fd002": 13.65,
+   "fd003": 9.31,
+   "fd004": 14.24
+  },
+  "xgb": {
+   "fd001": 11.57,
+   "fd002": 12.8,
+   "fd003": 11.92,
+   "fd004": 14.58
+  },
+  "zhang": {
+   "fd001": 10.3,
+   "fd002": 16.24,
+   "fd003": 10.15,
+   "fd004": 18.71
+  },
+  "domingues": {
+   "note": [
+    "- **FD001 to FD003 (Section 4.5, Table 4, trees and forest).** All engines 68.4 to 75.1 percent. Near failure 36.9 to 43.1 percent; the text says 36.9 to 50.0, the abstract 37 to 50, no printed row reaches 50. Calibration in bands does not help (40.0 and 43.1). Ridge and network: 50 to 60 percent of all engines, near failure not given. RMSE of the trees 19.5 to 21.5 instead of 12 to 14."
+   ],
+   "near": 0.4
+  },
+  "survey": {
+   "fd002": 12.24,
+   "fd004": 13.19
+  }
+ },
+ "unit": {
+  "own_min": 0.9004642896335247,
+  "own_max": 0.904008361571863,
+  "new_min": 0.502207,
+  "new_max": 0.7082028112449799
+ },
+ "stops": {
+  "failed_only": 0.451
+ },
+ "script_sha256": "d49833bd45467d4ab314c69510b01387f142241f155c563bf115d9c427c6dcf3",
+ "utc": "2026-12-24T10:13:56Z",
+ "inputs_sha256": {
+  "results/case/case_all.json": "707d84ea06298f35ba7da4de44aa53bd89dcbc98fb23066865ad15046342ba3d",
+  "results/case/case_paths.npz": "884c176dc9cfd2dbca4aeec6c0f5639c614526d777279cdc26707b458756d774",
+  "results/case/drift.json": "76c0e88d366fe737a71e071ca0556f1b9c91e9fa5cffbcc9ccd4699efb344db4",
+  "results/case/neighbours.json": "684a35ef21e2fc72548316b70966dc597d75b0162f934f4c35593e6fa693ce40",
+  "results/case/early.log": "2be69361d16053008b45b11a2f879db0eafcd58517c72c3fbc9380d81000f01f",
+  "results/case/scaled.json": "59888a625c1191603fe9bbdfa76ce7c046b53bdbd71577bdc4bb04ea7593d4ff",
+  "results/case/plane_of_factors.npz": "5f97274b74b0109b66c6a31dc21e649ad2ed8a05acd70575506a8869eb2b9281",
+  "results/case/window30.json": "aac88f2f56f21e0ad040a7b511ac16abe003e0bc7eb79d6e61f278866e18c513",
+  "src/rule/tasks.py (earlier version)": "91fa7d43b96abe9d6d32e7517e69b49f4346f76483e0d7a019665c09ac440420",
+  "src/rule/rul.py (earlier version)": "5821179a0563014eae090375b43535b14981b0642637efcf65f7dfdb239add3d",
+  "src/rule/plane.py": "cbbd99d1194757dc4eafd66d7edb29787f789e60accc74d1a0f69d5bda09a6c5",
+  "our notes, file 12": "d527746f086b47b34ec7d9cbdeafb8a94ff66c35dcf408688ebd6eaefad885d8",
+  "table of the data sets": "7171cbab626bd2da8038046252a1a6022ce4e759aecbd22b54f8826709867c48",
+  "results/runs/S3a/all.json": "01a7bdfb087eeae12c0fc633651e76bb8fc86775805eac3ad10f11c95c2746c9",
+  "src/rule/data.py": "6bd1f439b4dfd97d1610dda9e196c6ac496efbe4d103cc7c81cb49c20874cc9f",
+  "results/published/smallest_possible_error.csv": "521be2c0b67f00c18e23e47fc81406cbfad54e682fc2035d7408a367576e4673",
+  "results/published/published_results.csv": "fb7c0f8b0521e441a20eba412ca3eaa0633069bafd24e48816339b89d2046cb8",
+  "our notes, file 18": "b643a7bc09628fc0294cae2e63dfc11c0ecac697c5f402a1321145491516a51a",
+  "our notes, file 19": "467e4291ef12a589ac19b3e7f84e3186044d0326e86b8ae4c8822532e8eb2402",
+  "count of failures if single cycles are drawn": "316c63a9b655cc2d1f978dae014be1a00e5605e9c74704c560234625026817cc",
+  "our notes, file 21": "b21dac56bb0b2b99eae01c1cf576e32d8bd54fbc4a6e311ecdecee1494ee2785"
+ }
+}

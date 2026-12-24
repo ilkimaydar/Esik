@@ -1,0 +1,9 @@
+set,kind,failed,median,shortest,longest,modes
+FD001,"engines, one regime",100,199.0,128,362,one
+FD002,"engines, six regimes",260,199.0,128,378,one
+FD003,"engines, one regime",100,220.5,145,525,"two (56, 44)"
+FD004,"engines, six regimes",249,234.0,128,543,"two (148, 101)"
+N-CMAPSS,"engines, real flights",99,75.0,48.0,100.0,several
+MATR,"cells, 68 protocols",124,736.5,148,2237,not named
+HUST,"cells, 51 protocols",51,1747.0,1164,2344,not named
+BBOXX,"batteries, field",1027,499.5,401.0,736.0,not named

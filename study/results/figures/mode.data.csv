@@ -1,0 +1,24 @@
+panel,rule,never,late,fail,low,high,records
+a,nearest states,86.91,9.720000000000013,96.63000000000001,94.67,98.4,
+a,whole machines,87.77000000000001,9.169999999999987,96.94,95.13000000000001,98.57000000000001,
+a,trees,75.0,20.58,95.58,93.47999999999999,97.52,
+a,networks,85.06,9.89,94.95,92.84,96.85000000000001,
+a,machine average,78.8,11.939999999999998,90.74,87.77000000000001,93.60000000000001,
+a,local fit,74.0,13.129999999999995,87.13,83.74000000000001,90.35,
+a,age,12.94,18.58,31.52,26.889999999999997,36.39,
+a,with monitor,0.0,0.0,0.0,0.0,0.0,
+b,states,,,97.99,,,0
+b,states,,,56.8,,,2
+b,states,,,39.93,,,5
+b,states,,,31.61,,,10
+b,states,,,24.779999999999998,,,20
+b,trees,,,97.18,,,0
+b,trees,,,36.14,,,2
+b,trees,,,24.05,,,5
+b,trees,,,14.719999999999999,,,10
+b,trees,,,13.170000000000002,,,20
+b,states with scaled own start,,,0.0,,,0
+b,states with scaled own start,,,13.639999999999999,,,2
+b,states with scaled own start,,,25.66,,,5
+b,states with scaled own start,,,27.6,,,10
+b,states with scaled own start,,,21.81,,,20

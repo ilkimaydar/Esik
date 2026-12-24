@@ -1,0 +1,6 @@
+# Addendum 3 to job4/PLAN_JOBS.md (fifth version, 5aa9ef85...), written 2026-12-24T02:54:04Z. RUL-25b is in the queue of whoever starts the run; no result of any job with this code has been seen
+Hypotheses, settings, sets and measures are unchanged. Technical points for RUL-22a, 22b, 23a, 23b and 24:
+1. **The rehearsal RUL-27b is dropped.** Every branch of the program ran without an error in a short test on this machine (40 and 60 engines, synthetic cells, 02:37Z to 02:50Z; numbers of such tests are never reported), and every job stops by itself.
+2. RUL-23 becomes two jobs, 23a (FD001 to FD004) and 23b (MATR, HUST), so that each set gets more splits within 45 minutes. Upper limits as before: 30 splits per set. On FD002, FD004, MATR and HUST a task holds one split (task k, split 0), and every third task has trees, vote and the local fit over whole machines (at most 10 splits instead of 5); the form "twice" in every sixth task on the cells (at most 5), in every third on FD001 and FD003 (at most 5).
+3. RUL-22a uses 8 folds by protocol instead of 10, because 16 tasks fit two rounds of 8 processes.
+4. The time after which no new task starts is 33 minutes in RUL-23a, 23b and 24, 36 minutes in the others.

@@ -1,0 +1,8 @@
+# Addendum 1 to job4/PLAN_JOBS.md (fifth version, 5aa9ef85...), written 2026-12-24T02:37:28Z. No job with this code has started
+Hypotheses, settings, sets and measures are unchanged. Changed are only these technical points:
+1. The rehearsal is shorter: RUL-27b runs the short test and then the first split of the six sets of RUL-22 to RUL-24. RUL-25 is tested on this machine (60 engines) and filed without waiting for it, because it is needed most.
+2. In RUL-25 the four cases with one mode left out and the two forward transfers get two tasks (four splits) per round, all other cases one task (two splits), so that the main cases have more splits if the time runs out.
+3. Repaired: in the short test the second subset has 12 engines, its mode labels came from 60 (the program stopped); a worker process that dies no longer ends the job without a summary.
+4. Rows per machine: level 0.1 for every form; levels 0.05 and 0.2 in RUL-25 only for plane, mean, states, trees, vote and the two forms of the check. All averages at all levels are kept.
+5. Words, after the citation audit of the citation check: "the score of Raszka et al." in U3 means a score like theirs, (prediction minus lead time) divided by the spread of the neighbours, which stands in for their predicted error size; their inspection interval and weights are not used. "Vote" is the form of Li et al. 2024 and Bektas et al. 2019.
+6. RUL-26 (the baseline step) uses the same check and rule; its statements P4 and P5 decide whether the manuscript may say that a distance to the library is needed, or only that some monitor over all sensors is.

@@ -1,0 +1,41 @@
+{
+ "window": 30,
+ "factor2": {
+  "past_start": -2.9796883854103413,
+  "past_end": 9.214961962594534,
+  "e82_start": -10.125482801746854,
+  "e82_end": -20.287560078903223
+ },
+ "pressure": {
+  "past_fall_median": 2.130902957569663,
+  "past_fall_mean": 2.1620040473957642,
+  "e82_rise": 10.941874094427593
+ },
+ "outside": {
+  "past_median": 0.9486251153430327,
+  "e82": 45.04227160124756
+ },
+ "replay_past": {
+  "vote": {
+   "unused_mean": 11.934065934065934,
+   "called_in_time": 91,
+   "failed": 9
+  },
+  "mean": {
+   "unused_mean": 3.956043956043956,
+   "called_in_time": 91,
+   "failed": 9
+  },
+  "plane": {
+   "unused_mean": 2.7252747252747254,
+   "called_in_time": 91,
+   "failed": 9
+  }
+ },
+ "nearest_1000": {
+  "more_left": 0.787,
+  "same_left": 0.069,
+  "fewer_left": 0.144
+ },
+ "script_sha256": "840d61ed34661a2ffff7867ca51535ea91181d310c4d3fcbe69c9381c403603c"
+}

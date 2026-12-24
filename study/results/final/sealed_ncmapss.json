@@ -1,0 +1,11665 @@
+{
+"ncmapss": {
+"synthetic": false,
+"errors": [],
+"files": {
+"DS01": {
+"sha256": "3abdcee2a3c8136e8880e5d43ac8cdf12ab9f7f3ab37145f23b24c11335afbed",
+"engines": 10
+},
+"DS02": {
+"sha256": "47971a68b239ecb756833218a95d68ded6eb7e63ee84e86671c8b188de1ca765",
+"engines": 9
+},
+"DS03": {
+"sha256": "f67cc4bd0cf927f09eb8e0198bd62c777e1c6213177cfc46d81cc43bba52c333",
+"engines": 15
+},
+"DS04": {
+"sha256": "2b58cbb78497679fadafe0761203b2ae3b0e4e1193039dc34ca25f17ecaeb2e6",
+"engines": 10
+},
+"DS05": {
+"sha256": "ef99ead42ac184503035895797c16e9a7e42554a08074aa760d0bba39db42e23",
+"engines": 10
+},
+"DS06": {
+"sha256": "91ccf478b21dd6337cfa608f20b647ec04228d59cf4ee59be87fad5f08b17b20",
+"engines": 10
+},
+"DS07": {
+"sha256": "2f88abc61a532d2e30a6e5ff100a511be4921484a6c7071bc8504e300da4d3bd",
+"engines": 10
+},
+"DS08a": {
+"sha256": "10ddf52e5441a05e3d0d8d797a34e0e5a9ac73dce8ae35d7b22d1ef224d24836",
+"engines": 15
+},
+"DS08c": {
+"sha256": "150bf696dcf4bbac84518f439ac0d491410037881e214c5b10c048a71770bb38",
+"engines": 10
+}
+},
+"code": {
+"PLAN_SEALED.md": "bb6b450ce3089d417564880430c28f9f908faec5dd2f00a5d130bbfa76af1549",
+"PLAN_SEALED_ADDENDUM1.md": "0ef7bd73199065e21dae2b90991dc6c5bc8095db86c48bf3359aeb822954fedb",
+"PLAN_SEALED_ADDENDUM2.md": "556aee1cac053c7b7421825109a3d67556a93895666c2e156677d9b68d2d16a4",
+"PLAN_SEALED_ADDENDUM3.md": "e8ec99e69b62447a72300ab17d1b5e769f641539c626d3a0533f2f143b64cb30",
+"bboxx_files.py": "a4f5a41398c5d4d6b6ec845344664239ea5d243af84122ac217849d108d6cc37",
+"data.py": "95028bf475c9b5dc8490677ab6d06ad0cd0284c01272f23ef5a5acd2cb3cf2ba",
+"fetch.py": "bedae5674862d36d4c3fdf9686c9552cec5dff7991f2b2ebe62c6e060f499bab",
+"loaders.py": "4550108291757346527c9cc039d905dcdd6704f7fb3de5c7d60cd11fbeab51e5",
+"plane.cpp": "da39279077761286c24413827fd6547c4aaef2dca3f430a388d3fb7e4d214165",
+"plane.py": "cbbd99d1194757dc4eafd66d7edb29787f789e60accc74d1a0f69d5bda09a6c5",
+"rul.py": "ecfd890cf2ec3d7cecbc091f585f4918bc2dd4ae489557519a80469425ba428b",
+"rules.py": "c98f59734b865dbb601b39486e43bcc7b2d828461b0776e85732aead08b6206a",
+"sealed.py": "30f5b4bac630a48c35a30935494b42006c1574bbcf8f029c7599bb275727319a",
+"synth_batt.py": "56369b7eb8c58d92ab4f6c4028a937688132c155715f43744a0fcd4b229515f1",
+"tasks.py": "d02c189c2cb734fd5285a8c79b4b7ce432d9805a1f10f4fac2161780c3f173ca"
+},
+"facts": {
+"engines": 99,
+"by_file": {
+"DS01": 10,
+"DS02": 9,
+"DS03": 15,
+"DS04": 10,
+"DS05": 10,
+"DS06": 10,
+"DS07": 10,
+"DS08a": 15,
+"DS08c": 10
+},
+"life": [
+48.0,
+65.5,
+75.0,
+85.0,
+100.0
+],
+"onset": [
+15.0,
+18.0,
+22.0,
+29.5,
+38.0
+],
+"gaps": 0,
+"moved_components": {
+"DS01": [
+"HPT"
+],
+"DS02": [
+"HPT",
+"LPT"
+],
+"DS03": [
+"HPT",
+"LPT"
+],
+"DS04": [
+"fan"
+],
+"DS05": [
+"HPC"
+],
+"DS06": [
+"HPC",
+"LPC"
+],
+"DS07": [
+"LPT"
+],
+"DS08a": [
+"HPC",
+"HPT",
+"LPC",
+"LPT",
+"fan"
+],
+"DS08c": [
+"HPC",
+"HPT",
+"LPC",
+"LPT",
+"fan"
+]
+}
+},
+"A": {
+"10|0.1|age": {
+"fail": [
+0.0925,
+0.0433,
+0.1483
+],
+"never": [
+0.0038,
+0.0,
+0.0115
+],
+"late_by_at_most_two": 0.0223,
+"unused": [
+21.14,
+18.62,
+23.64
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|chosen of three": {
+"fail": [
+0.107,
+0.0626,
+0.1562
+],
+"never": [
+0.0153,
+0.0042,
+0.0291
+],
+"late_by_at_most_two": 0.0428,
+"unused": [
+6.11,
+5.41,
+6.84
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|chosen of two": {
+"fail": [
+0.1107,
+0.0741,
+0.1506
+],
+"never": [
+0.0134,
+0.0057,
+0.0234
+],
+"late_by_at_most_two": 0.0467,
+"unused": [
+6.87,
+6.14,
+7.64
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|mean": {
+"fail": [
+0.0961,
+0.0603,
+0.1359
+],
+"never": [
+0.002,
+0.0,
+0.0051
+],
+"late_by_at_most_two": 0.0469,
+"unused": [
+6.91,
+6.08,
+7.78
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|mean at the lead time": {
+"fail": [
+0.7559,
+0.6881,
+0.8199
+],
+"never": [
+0.0765,
+0.0398,
+0.12
+],
+"late_by_at_most_two": 0.221,
+"unused": [
+2.08,
+1.21,
+3.36
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|mean slack": {
+"fail": [
+0.0517,
+0.0265,
+0.0819
+],
+"never": [
+0.0008,
+0.0,
+0.0023
+],
+"late_by_at_most_two": 0.0261,
+"unused": [
+8.47,
+7.58,
+9.39
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|mean small slack": {
+"fail": [
+0.0705,
+0.0389,
+0.1063
+],
+"never": [
+0.0011,
+0.0,
+0.0031
+],
+"late_by_at_most_two": 0.0362,
+"unused": [
+7.67,
+6.8,
+8.55
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|plane": {
+"fail": [
+0.1022,
+0.0694,
+0.1385
+],
+"never": [
+0.0313,
+0.0142,
+0.0554
+],
+"late_by_at_most_two": 0.0258,
+"unused": [
+8.98,
+8.18,
+9.85
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|plane at the lead time": {
+"fail": [
+0.5107,
+0.4569,
+0.5648
+],
+"never": [
+0.0597,
+0.0351,
+0.0899
+],
+"late_by_at_most_two": 0.2377,
+"unused": [
+4.23,
+3.28,
+5.33
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|plane slack": {
+"fail": [
+0.0734,
+0.046,
+0.1052
+],
+"never": [
+0.0259,
+0.011,
+0.0475
+],
+"late_by_at_most_two": 0.0171,
+"unused": [
+10.76,
+9.91,
+11.66
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|plane small slack": {
+"fail": [
+0.0849,
+0.0548,
+0.1198
+],
+"never": [
+0.0285,
+0.0123,
+0.0517
+],
+"late_by_at_most_two": 0.0206,
+"unused": [
+9.86,
+9.03,
+10.74
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|states": {
+"fail": [
+0.0974,
+0.0616,
+0.1369
+],
+"never": [
+0.0036,
+0.0011,
+0.0069
+],
+"late_by_at_most_two": 0.0464,
+"unused": [
+7.01,
+6.21,
+7.87
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|states + check": {
+"fail": [
+0.094,
+0.0588,
+0.1332
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0477,
+"unused": [
+7.0,
+6.19,
+7.85
+],
+"called_by_monitor": [
+0.0055,
+0.0008,
+0.013
+],
+"engines": 99
+},
+"10|0.1|states + check own start": {
+"fail": [
+0.0933,
+0.0583,
+0.1326
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0466,
+"unused": [
+6.99,
+6.19,
+7.85
+],
+"called_by_monitor": [
+0.0063,
+0.0013,
+0.0137
+],
+"engines": 99
+},
+"10|0.1|states + check own start, then age": {
+"fail": [
+0.0937,
+0.0588,
+0.1331
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.047,
+"unused": [
+6.99,
+6.19,
+7.85
+],
+"called_by_monitor": [
+0.0058,
+0.0011,
+0.0132
+],
+"engines": 99
+},
+"10|0.1|states + check, then age": {
+"fail": [
+0.0944,
+0.0594,
+0.1336
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0482,
+"unused": [
+7.0,
+6.2,
+7.86
+],
+"called_by_monitor": [
+0.0051,
+0.0004,
+0.0125
+],
+"engines": 99
+},
+"10|0.1|states + mahalanobis": {
+"fail": [
+0.0948,
+0.0598,
+0.1339
+],
+"never": [
+0.0024,
+0.0003,
+0.0055
+],
+"late_by_at_most_two": 0.0475,
+"unused": [
+7.06,
+6.26,
+7.91
+],
+"called_by_monitor": [
+0.0066,
+0.0011,
+0.0141
+],
+"engines": 99
+},
+"10|0.1|states + mahalanobis own start": {
+"fail": [
+0.0952,
+0.0602,
+0.1341
+],
+"never": [
+0.0024,
+0.0003,
+0.0055
+],
+"late_by_at_most_two": 0.0475,
+"unused": [
+7.12,
+6.3,
+7.98
+],
+"called_by_monitor": [
+0.0062,
+0.0023,
+0.0111
+],
+"engines": 99
+},
+"10|0.1|states + mahalanobis own start, then age": {
+"fail": [
+0.0952,
+0.0602,
+0.1341
+],
+"never": [
+0.0024,
+0.0003,
+0.0055
+],
+"late_by_at_most_two": 0.0475,
+"unused": [
+7.09,
+6.29,
+7.95
+],
+"called_by_monitor": [
+0.0062,
+0.0023,
+0.0111
+],
+"engines": 99
+},
+"10|0.1|states + residual": {
+"fail": [
+0.0929,
+0.0583,
+0.1322
+],
+"never": [
+0.0032,
+0.0008,
+0.0065
+],
+"late_by_at_most_two": 0.0442,
+"unused": [
+8.31,
+7.02,
+9.79
+],
+"called_by_monitor": [
+0.0309,
+0.0102,
+0.0582
+],
+"engines": 99
+},
+"10|0.1|states + residual own start": {
+"fail": [
+0.0932,
+0.0586,
+0.1317
+],
+"never": [
+0.0036,
+0.0011,
+0.0069
+],
+"late_by_at_most_two": 0.0449,
+"unused": [
+7.87,
+6.78,
+9.12
+],
+"called_by_monitor": [
+0.0225,
+0.0066,
+0.0456
+],
+"engines": 99
+},
+"10|0.1|states + residual own start, then age": {
+"fail": [
+0.0932,
+0.0586,
+0.1317
+],
+"never": [
+0.0036,
+0.0011,
+0.0069
+],
+"late_by_at_most_two": 0.0449,
+"unused": [
+7.53,
+6.61,
+8.51
+],
+"called_by_monitor": [
+0.0225,
+0.0066,
+0.0456
+],
+"engines": 99
+},
+"10|0.1|states + scaled": {
+"fail": [
+0.087,
+0.0529,
+0.1255
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0426,
+"unused": [
+7.28,
+6.44,
+8.15
+],
+"called_by_monitor": [
+0.0294,
+0.0085,
+0.0573
+],
+"engines": 99
+},
+"10|0.1|states + scaled own start": {
+"fail": [
+0.0873,
+0.0535,
+0.1253
+],
+"never": [
+0.0008,
+0.0,
+0.002
+],
+"late_by_at_most_two": 0.043,
+"unused": [
+7.43,
+6.49,
+8.47
+],
+"called_by_monitor": [
+0.0334,
+0.0107,
+0.0629
+],
+"engines": 99
+},
+"10|0.1|states + scaled own start, then age": {
+"fail": [
+0.0873,
+0.0535,
+0.1253
+],
+"never": [
+0.0008,
+0.0,
+0.002
+],
+"late_by_at_most_two": 0.043,
+"unused": [
+7.29,
+6.43,
+8.22
+],
+"called_by_monitor": [
+0.0334,
+0.0107,
+0.0629
+],
+"engines": 99
+},
+"10|0.1|states at the lead time": {
+"fail": [
+0.7483,
+0.6815,
+0.8109
+],
+"never": [
+0.0781,
+0.0419,
+0.1213
+],
+"late_by_at_most_two": 0.22,
+"unused": [
+2.19,
+1.31,
+3.45
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|states slack": {
+"fail": [
+0.0548,
+0.0297,
+0.0851
+],
+"never": [
+0.0023,
+0.0004,
+0.0047
+],
+"late_by_at_most_two": 0.0262,
+"unused": [
+8.58,
+7.72,
+9.49
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|states slack + check own start": {
+"fail": [
+0.0519,
+0.0273,
+0.0816
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0266,
+"unused": [
+8.57,
+7.7,
+9.48
+],
+"called_by_monitor": [
+0.0046,
+0.001,
+0.0094
+],
+"engines": 99
+},
+"10|0.1|states slack + mahalanobis own start": {
+"fail": [
+0.0534,
+0.0287,
+0.0832
+],
+"never": [
+0.0015,
+0.0,
+0.0036
+],
+"late_by_at_most_two": 0.0274,
+"unused": [
+8.68,
+7.79,
+9.59
+],
+"called_by_monitor": [
+0.0062,
+0.0023,
+0.0111
+],
+"engines": 99
+},
+"10|0.1|states slack + residual own start": {
+"fail": [
+0.0529,
+0.0281,
+0.0822
+],
+"never": [
+0.0023,
+0.0004,
+0.0047
+],
+"late_by_at_most_two": 0.026,
+"unused": [
+9.38,
+8.26,
+10.62
+],
+"called_by_monitor": [
+0.0221,
+0.0064,
+0.0452
+],
+"engines": 99
+},
+"10|0.1|states slack + scaled own start": {
+"fail": [
+0.0486,
+0.0243,
+0.0776
+],
+"never": [
+0.0008,
+0.0,
+0.002
+],
+"late_by_at_most_two": 0.0236,
+"unused": [
+8.95,
+7.96,
+10.02
+],
+"called_by_monitor": [
+0.0261,
+0.0079,
+0.0495
+],
+"engines": 99
+},
+"10|0.1|states slack with check own start": {
+"fail": [
+0.0532,
+0.0284,
+0.0829
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0275,
+"unused": [
+8.5,
+7.63,
+9.39
+],
+"called_by_monitor": [
+0.0046,
+0.001,
+0.0094
+],
+"engines": 99
+},
+"10|0.1|states slack with mahalanobis own start": {
+"fail": [
+0.0562,
+0.0306,
+0.0867
+],
+"never": [
+0.0015,
+0.0,
+0.0036
+],
+"late_by_at_most_two": 0.0294,
+"unused": [
+8.6,
+7.72,
+9.5
+],
+"called_by_monitor": [
+0.0062,
+0.0023,
+0.0111
+],
+"engines": 99
+},
+"10|0.1|states slack with residual own start": {
+"fail": [
+0.0552,
+0.0296,
+0.0849
+],
+"never": [
+0.0023,
+0.0004,
+0.0047
+],
+"late_by_at_most_two": 0.0274,
+"unused": [
+9.29,
+8.17,
+10.53
+],
+"called_by_monitor": [
+0.0221,
+0.0064,
+0.0452
+],
+"engines": 99
+},
+"10|0.1|states slack with scaled own start": {
+"fail": [
+0.0507,
+0.026,
+0.0801
+],
+"never": [
+0.0008,
+0.0,
+0.002
+],
+"late_by_at_most_two": 0.0253,
+"unused": [
+8.88,
+7.89,
+9.95
+],
+"called_by_monitor": [
+0.0261,
+0.0079,
+0.0495
+],
+"engines": 99
+},
+"10|0.1|states small slack": {
+"fail": [
+0.0723,
+0.0413,
+0.1083
+],
+"never": [
+0.0027,
+0.0007,
+0.0051
+],
+"late_by_at_most_two": 0.035,
+"unused": [
+7.77,
+6.92,
+8.65
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|states with check": {
+"fail": [
+0.0964,
+0.0607,
+0.1357
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0485,
+"unused": [
+6.93,
+6.13,
+7.78
+],
+"called_by_monitor": [
+0.0055,
+0.0008,
+0.013
+],
+"engines": 99
+},
+"10|0.1|states with check own start": {
+"fail": [
+0.0957,
+0.06,
+0.1354
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0473,
+"unused": [
+6.93,
+6.13,
+7.77
+],
+"called_by_monitor": [
+0.0063,
+0.0013,
+0.0137
+],
+"engines": 99
+},
+"10|0.1|states with mahalanobis": {
+"fail": [
+0.0993,
+0.0629,
+0.1391
+],
+"never": [
+0.0024,
+0.0003,
+0.0055
+],
+"late_by_at_most_two": 0.0496,
+"unused": [
+6.97,
+6.17,
+7.81
+],
+"called_by_monitor": [
+0.0066,
+0.0011,
+0.0141
+],
+"engines": 99
+},
+"10|0.1|states with mahalanobis own start": {
+"fail": [
+0.0997,
+0.0636,
+0.1396
+],
+"never": [
+0.0024,
+0.0003,
+0.0055
+],
+"late_by_at_most_two": 0.0496,
+"unused": [
+7.04,
+6.24,
+7.89
+],
+"called_by_monitor": [
+0.0062,
+0.0023,
+0.0111
+],
+"engines": 99
+},
+"10|0.1|states with residual": {
+"fail": [
+0.0967,
+0.0611,
+0.1368
+],
+"never": [
+0.0032,
+0.0008,
+0.0065
+],
+"late_by_at_most_two": 0.0456,
+"unused": [
+8.24,
+6.94,
+9.73
+],
+"called_by_monitor": [
+0.0309,
+0.0102,
+0.0582
+],
+"engines": 99
+},
+"10|0.1|states with residual own start": {
+"fail": [
+0.098,
+0.0623,
+0.1374
+],
+"never": [
+0.0036,
+0.0011,
+0.0069
+],
+"late_by_at_most_two": 0.047,
+"unused": [
+7.8,
+6.71,
+9.04
+],
+"called_by_monitor": [
+0.0225,
+0.0066,
+0.0456
+],
+"engines": 99
+},
+"10|0.1|states with scaled": {
+"fail": [
+0.0902,
+0.0554,
+0.1296
+],
+"never": [
+0.0004,
+0.0,
+0.0013
+],
+"late_by_at_most_two": 0.0437,
+"unused": [
+7.2,
+6.36,
+8.05
+],
+"called_by_monitor": [
+0.0294,
+0.0085,
+0.0573
+],
+"engines": 99
+},
+"10|0.1|states with scaled own start": {
+"fail": [
+0.0905,
+0.0558,
+0.1293
+],
+"never": [
+0.0008,
+0.0,
+0.002
+],
+"late_by_at_most_two": 0.044,
+"unused": [
+7.37,
+6.43,
+8.41
+],
+"called_by_monitor": [
+0.0337,
+0.011,
+0.0634
+],
+"engines": 99
+},
+"10|0.1|trees": {
+"fail": [
+0.0591,
+0.0286,
+0.0944
+],
+"never": [
+0.0143,
+0.0017,
+0.0348
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+7.82,
+7.15,
+8.53
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|trees + check": {
+"fail": [
+0.0575,
+0.0278,
+0.0923
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+7.82,
+7.14,
+8.53
+],
+"called_by_monitor": [
+0.0057,
+0.0,
+0.0135
+],
+"engines": 99
+},
+"10|0.1|trees + check own start": {
+"fail": [
+0.0575,
+0.0278,
+0.0923
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+7.82,
+7.14,
+8.53
+],
+"called_by_monitor": [
+0.0077,
+0.0017,
+0.0162
+],
+"engines": 99
+},
+"10|0.1|trees + mahalanobis": {
+"fail": [
+0.0558,
+0.0265,
+0.09
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+7.81,
+7.13,
+8.52
+],
+"called_by_monitor": [
+0.0074,
+0.0,
+0.0195
+],
+"engines": 99
+},
+"10|0.1|trees + mahalanobis own start": {
+"fail": [
+0.0558,
+0.0265,
+0.09
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.012,
+"unused": [
+7.8,
+7.12,
+8.51
+],
+"called_by_monitor": [
+0.0034,
+0.0,
+0.0101
+],
+"engines": 99
+},
+"10|0.1|trees + residual": {
+"fail": [
+0.0591,
+0.0286,
+0.0944
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+8.85,
+7.6,
+10.3
+],
+"called_by_monitor": [
+0.0242,
+0.004,
+0.0525
+],
+"engines": 99
+},
+"10|0.1|trees + residual own start": {
+"fail": [
+0.0591,
+0.0286,
+0.0944
+],
+"never": [
+0.0143,
+0.0017,
+0.0348
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+8.29,
+7.35,
+9.43
+],
+"called_by_monitor": [
+0.0141,
+0.0,
+0.0384
+],
+"engines": 99
+},
+"10|0.1|trees + scaled": {
+"fail": [
+0.0541,
+0.0248,
+0.0884
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.012,
+"unused": [
+8.02,
+7.27,
+8.81
+],
+"called_by_monitor": [
+0.0273,
+0.0096,
+0.05
+],
+"engines": 99
+},
+"10|0.1|trees + scaled own start": {
+"fail": [
+0.0541,
+0.0248,
+0.0884
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0137,
+"unused": [
+8.12,
+7.32,
+9.03
+],
+"called_by_monitor": [
+0.0283,
+0.0086,
+0.053
+],
+"engines": 99
+},
+"10|0.1|trees at the lead time": {
+"fail": [
+0.6722,
+0.6074,
+0.7357
+],
+"never": [
+0.1038,
+0.0662,
+0.1475
+],
+"late_by_at_most_two": 0.2784,
+"unused": [
+1.95,
+1.3,
+2.8
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|trees slack": {
+"fail": [
+0.0382,
+0.0163,
+0.0646
+],
+"never": [
+0.0077,
+0.0,
+0.0182
+],
+"late_by_at_most_two": 0.0103,
+"unused": [
+9.7,
+8.96,
+10.46
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|trees small slack": {
+"fail": [
+0.0499,
+0.0217,
+0.0839
+],
+"never": [
+0.0098,
+0.0,
+0.0253
+],
+"late_by_at_most_two": 0.0112,
+"unused": [
+8.79,
+8.06,
+9.54
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.1|trees with check": {
+"fail": [
+0.0685,
+0.036,
+0.1054
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0233,
+"unused": [
+7.29,
+6.64,
+7.95
+],
+"called_by_monitor": [
+0.0077,
+0.0,
+0.0192
+],
+"engines": 99
+},
+"10|0.1|trees with check own start": {
+"fail": [
+0.066,
+0.034,
+0.1023
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0208,
+"unused": [
+7.27,
+6.62,
+7.94
+],
+"called_by_monitor": [
+0.0123,
+0.0025,
+0.0253
+],
+"engines": 99
+},
+"10|0.1|trees with mahalanobis": {
+"fail": [
+0.0668,
+0.0347,
+0.1032
+],
+"never": [
+0.0166,
+0.0025,
+0.0378
+],
+"late_by_at_most_two": 0.0188,
+"unused": [
+7.24,
+6.59,
+7.91
+],
+"called_by_monitor": [
+0.0094,
+0.0,
+0.0249
+],
+"engines": 99
+},
+"10|0.1|trees with mahalanobis own start": {
+"fail": [
+0.0668,
+0.0347,
+0.1032
+],
+"never": [
+0.0166,
+0.0025,
+0.0378
+],
+"late_by_at_most_two": 0.0191,
+"unused": [
+7.27,
+6.62,
+7.94
+],
+"called_by_monitor": [
+0.0054,
+0.0,
+0.0141
+],
+"engines": 99
+},
+"10|0.1|trees with residual": {
+"fail": [
+0.0591,
+0.0286,
+0.0944
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0117,
+"unused": [
+8.82,
+7.57,
+10.27
+],
+"called_by_monitor": [
+0.0242,
+0.004,
+0.0525
+],
+"engines": 99
+},
+"10|0.1|trees with residual own start": {
+"fail": [
+0.0651,
+0.0328,
+0.1026
+],
+"never": [
+0.0183,
+0.0035,
+0.0398
+],
+"late_by_at_most_two": 0.0157,
+"unused": [
+7.81,
+6.88,
+8.96
+],
+"called_by_monitor": [
+0.0141,
+0.0,
+0.0384
+],
+"engines": 99
+},
+"10|0.1|trees with scaled": {
+"fail": [
+0.0626,
+0.0306,
+0.0987
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0171,
+"unused": [
+7.46,
+6.75,
+8.22
+],
+"called_by_monitor": [
+0.0293,
+0.0106,
+0.0525
+],
+"engines": 99
+},
+"10|0.1|trees with scaled own start": {
+"fail": [
+0.0626,
+0.0306,
+0.0987
+],
+"never": [
+0.0126,
+0.0,
+0.0333
+],
+"late_by_at_most_two": 0.0208,
+"unused": [
+7.59,
+6.8,
+8.48
+],
+"called_by_monitor": [
+0.0337,
+0.0118,
+0.0609
+],
+"engines": 99
+},
+"10|0.2|age": {
+"fail": [
+0.1896,
+0.1199,
+0.2627
+],
+"never": [
+0.0427,
+0.0139,
+0.0784
+],
+"late_by_at_most_two": 0.0295,
+"unused": [
+17.93,
+15.63,
+20.26
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|chosen of three": {
+"fail": [
+0.2003,
+0.1501,
+0.2566
+],
+"never": [
+0.0388,
+0.0147,
+0.0687
+],
+"late_by_at_most_two": 0.0916,
+"unused": [
+4.23,
+3.67,
+4.85
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|chosen of two": {
+"fail": [
+0.2158,
+0.1672,
+0.2659
+],
+"never": [
+0.0264,
+0.0125,
+0.0451
+],
+"late_by_at_most_two": 0.0944,
+"unused": [
+5.16,
+4.56,
+5.82
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|mean": {
+"fail": [
+0.1976,
+0.1393,
+0.2591
+],
+"never": [
+0.0063,
+0.0017,
+0.0126
+],
+"late_by_at_most_two": 0.1062,
+"unused": [
+5.43,
+4.69,
+6.22
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|mean slack": {
+"fail": [
+0.103,
+0.0644,
+0.1454
+],
+"never": [
+0.0029,
+0.0003,
+0.0064
+],
+"late_by_at_most_two": 0.0533,
+"unused": [
+6.69,
+5.88,
+7.55
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|mean small slack": {
+"fail": [
+0.1428,
+0.0959,
+0.1927
+],
+"never": [
+0.0041,
+0.0007,
+0.0092
+],
+"late_by_at_most_two": 0.0743,
+"unused": [
+6.03,
+5.26,
+6.86
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|plane": {
+"fail": [
+0.2088,
+0.1669,
+0.2531
+],
+"never": [
+0.041,
+0.0208,
+0.0681
+],
+"late_by_at_most_two": 0.0747,
+"unused": [
+5.63,
+4.92,
+6.44
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|plane slack": {
+"fail": [
+0.1321,
+0.095,
+0.1728
+],
+"never": [
+0.0359,
+0.0175,
+0.0621
+],
+"late_by_at_most_two": 0.0376,
+"unused": [
+7.19,
+6.44,
+8.03
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|plane small slack": {
+"fail": [
+0.1711,
+0.1319,
+0.2142
+],
+"never": [
+0.0386,
+0.019,
+0.0653
+],
+"late_by_at_most_two": 0.0598,
+"unused": [
+6.45,
+5.71,
+7.29
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|states": {
+"fail": [
+0.1981,
+0.1407,
+0.2587
+],
+"never": [
+0.0078,
+0.0028,
+0.0144
+],
+"late_by_at_most_two": 0.1047,
+"unused": [
+5.46,
+4.73,
+6.24
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|states + check": {
+"fail": [
+0.1906,
+0.1343,
+0.2501
+],
+"never": [
+0.0025,
+0.0004,
+0.0054
+],
+"late_by_at_most_two": 0.1047,
+"unused": [
+5.44,
+4.72,
+6.21
+],
+"called_by_monitor": [
+0.0113,
+0.0023,
+0.0262
+],
+"engines": 99
+},
+"10|0.2|states + check own start": {
+"fail": [
+0.1895,
+0.1331,
+0.2494
+],
+"never": [
+0.0025,
+0.0004,
+0.0054
+],
+"late_by_at_most_two": 0.1035,
+"unused": [
+5.43,
+4.71,
+6.21
+],
+"called_by_monitor": [
+0.0123,
+0.0026,
+0.0282
+],
+"engines": 99
+},
+"10|0.2|states + mahalanobis": {
+"fail": [
+0.192,
+0.1356,
+0.2514
+],
+"never": [
+0.0061,
+0.0013,
+0.0124
+],
+"late_by_at_most_two": 0.1042,
+"unused": [
+5.51,
+4.78,
+6.29
+],
+"called_by_monitor": [
+0.011,
+0.0013,
+0.0254
+],
+"engines": 99
+},
+"10|0.2|states + mahalanobis own start": {
+"fail": [
+0.1927,
+0.1364,
+0.2521
+],
+"never": [
+0.0061,
+0.0013,
+0.0124
+],
+"late_by_at_most_two": 0.1039,
+"unused": [
+5.58,
+4.85,
+6.36
+],
+"called_by_monitor": [
+0.0102,
+0.0025,
+0.0214
+],
+"engines": 99
+},
+"10|0.2|states + residual": {
+"fail": [
+0.1883,
+0.1322,
+0.2472
+],
+"never": [
+0.0075,
+0.0025,
+0.014
+],
+"late_by_at_most_two": 0.1006,
+"unused": [
+6.97,
+5.6,
+8.56
+],
+"called_by_monitor": [
+0.0332,
+0.0112,
+0.0615
+],
+"engines": 99
+},
+"10|0.2|states + residual own start": {
+"fail": [
+0.1912,
+0.1352,
+0.2503
+],
+"never": [
+0.0078,
+0.0028,
+0.0144
+],
+"late_by_at_most_two": 0.1029,
+"unused": [
+6.48,
+5.36,
+7.84
+],
+"called_by_monitor": [
+0.0249,
+0.0082,
+0.0484
+],
+"engines": 99
+},
+"10|0.2|states + scaled": {
+"fail": [
+0.1801,
+0.1254,
+0.239
+],
+"never": [
+0.0029,
+0.0005,
+0.0059
+],
+"late_by_at_most_two": 0.099,
+"unused": [
+5.79,
+5.02,
+6.59
+],
+"called_by_monitor": [
+0.0342,
+0.0111,
+0.0648
+],
+"engines": 99
+},
+"10|0.2|states + scaled own start": {
+"fail": [
+0.18,
+0.1258,
+0.2385
+],
+"never": [
+0.0023,
+0.0,
+0.0056
+],
+"late_by_at_most_two": 0.0991,
+"unused": [
+5.97,
+5.05,
+7.02
+],
+"called_by_monitor": [
+0.0387,
+0.0137,
+0.0706
+],
+"engines": 99
+},
+"10|0.2|states slack": {
+"fail": [
+0.1052,
+0.0665,
+0.1477
+],
+"never": [
+0.0044,
+0.0013,
+0.0083
+],
+"late_by_at_most_two": 0.0528,
+"unused": [
+6.78,
+5.97,
+7.63
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|states small slack": {
+"fail": [
+0.1438,
+0.0976,
+0.1929
+],
+"never": [
+0.0056,
+0.0016,
+0.0111
+],
+"late_by_at_most_two": 0.0726,
+"unused": [
+6.09,
+5.34,
+6.91
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|states with check": {
+"fail": [
+0.1914,
+0.1347,
+0.2506
+],
+"never": [
+0.0025,
+0.0004,
+0.0054
+],
+"late_by_at_most_two": 0.1042,
+"unused": [
+5.4,
+4.68,
+6.17
+],
+"called_by_monitor": [
+0.0113,
+0.0023,
+0.0262
+],
+"engines": 99
+},
+"10|0.2|states with check own start": {
+"fail": [
+0.1904,
+0.1339,
+0.2496
+],
+"never": [
+0.0025,
+0.0004,
+0.0054
+],
+"late_by_at_most_two": 0.1031,
+"unused": [
+5.4,
+4.68,
+6.17
+],
+"called_by_monitor": [
+0.0123,
+0.0026,
+0.0282
+],
+"engines": 99
+},
+"10|0.2|states with mahalanobis": {
+"fail": [
+0.1966,
+0.1397,
+0.2557
+],
+"never": [
+0.007,
+0.0014,
+0.014
+],
+"late_by_at_most_two": 0.1068,
+"unused": [
+5.47,
+4.75,
+6.24
+],
+"called_by_monitor": [
+0.011,
+0.0013,
+0.0254
+],
+"engines": 99
+},
+"10|0.2|states with mahalanobis own start": {
+"fail": [
+0.1974,
+0.1409,
+0.2565
+],
+"never": [
+0.007,
+0.0014,
+0.014
+],
+"late_by_at_most_two": 0.1065,
+"unused": [
+5.54,
+4.82,
+6.32
+],
+"called_by_monitor": [
+0.0102,
+0.0025,
+0.0214
+],
+"engines": 99
+},
+"10|0.2|states with residual": {
+"fail": [
+0.1904,
+0.1346,
+0.2497
+],
+"never": [
+0.0088,
+0.0028,
+0.0166
+],
+"late_by_at_most_two": 0.1014,
+"unused": [
+6.93,
+5.57,
+8.52
+],
+"called_by_monitor": [
+0.0332,
+0.0112,
+0.0615
+],
+"engines": 99
+},
+"10|0.2|states with residual own start": {
+"fail": [
+0.1945,
+0.1383,
+0.2539
+],
+"never": [
+0.0091,
+0.0032,
+0.0165
+],
+"late_by_at_most_two": 0.1041,
+"unused": [
+6.44,
+5.33,
+7.81
+],
+"called_by_monitor": [
+0.0249,
+0.0082,
+0.0484
+],
+"engines": 99
+},
+"10|0.2|states with scaled": {
+"fail": [
+0.1835,
+0.1279,
+0.2419
+],
+"never": [
+0.0033,
+0.0005,
+0.0071
+],
+"late_by_at_most_two": 0.1007,
+"unused": [
+5.74,
+4.98,
+6.53
+],
+"called_by_monitor": [
+0.0342,
+0.0111,
+0.0648
+],
+"engines": 99
+},
+"10|0.2|states with scaled own start": {
+"fail": [
+0.1821,
+0.1271,
+0.2407
+],
+"never": [
+0.0023,
+0.0,
+0.0056
+],
+"late_by_at_most_two": 0.0995,
+"unused": [
+5.94,
+5.03,
+6.98
+],
+"called_by_monitor": [
+0.039,
+0.014,
+0.0709
+],
+"engines": 99
+},
+"10|0.2|trees": {
+"fail": [
+0.1665,
+0.1158,
+0.2225
+],
+"never": [
+0.0403,
+0.0151,
+0.0723
+],
+"late_by_at_most_two": 0.0747,
+"unused": [
+4.41,
+3.88,
+4.99
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|trees + check": {
+"fail": [
+0.1557,
+0.1064,
+0.2104
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0701,
+"unused": [
+4.41,
+3.88,
+4.98
+],
+"called_by_monitor": [
+0.0168,
+0.0037,
+0.0347
+],
+"engines": 99
+},
+"10|0.2|trees + check own start": {
+"fail": [
+0.1512,
+0.1013,
+0.2058
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0656,
+"unused": [
+4.38,
+3.86,
+4.94
+],
+"called_by_monitor": [
+0.0194,
+0.0074,
+0.0348
+],
+"engines": 99
+},
+"10|0.2|trees + mahalanobis": {
+"fail": [
+0.1574,
+0.1083,
+0.2116
+],
+"never": [
+0.0353,
+0.0109,
+0.0666
+],
+"late_by_at_most_two": 0.071,
+"unused": [
+4.4,
+3.88,
+4.96
+],
+"called_by_monitor": [
+0.0194,
+0.0045,
+0.0389
+],
+"engines": 99
+},
+"10|0.2|trees + mahalanobis own start": {
+"fail": [
+0.1611,
+0.1123,
+0.2162
+],
+"never": [
+0.0353,
+0.0109,
+0.0666
+],
+"late_by_at_most_two": 0.073,
+"unused": [
+4.39,
+3.86,
+4.96
+],
+"called_by_monitor": [
+0.0094,
+0.0,
+0.0222
+],
+"engines": 99
+},
+"10|0.2|trees + residual": {
+"fail": [
+0.1665,
+0.1158,
+0.2225
+],
+"never": [
+0.0386,
+0.0139,
+0.0701
+],
+"late_by_at_most_two": 0.0747,
+"unused": [
+5.65,
+4.32,
+7.32
+],
+"called_by_monitor": [
+0.0242,
+0.004,
+0.0525
+],
+"engines": 99
+},
+"10|0.2|trees + residual own start": {
+"fail": [
+0.1665,
+0.1158,
+0.2225
+],
+"never": [
+0.0366,
+0.0121,
+0.068
+],
+"late_by_at_most_two": 0.0747,
+"unused": [
+5.01,
+4.06,
+6.29
+],
+"called_by_monitor": [
+0.0175,
+0.002,
+0.0424
+],
+"engines": 99
+},
+"10|0.2|trees + scaled": {
+"fail": [
+0.1444,
+0.0954,
+0.1983
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0622,
+"unused": [
+4.69,
+4.09,
+5.38
+],
+"called_by_monitor": [
+0.0419,
+0.0165,
+0.0736
+],
+"engines": 99
+},
+"10|0.2|trees + scaled own start": {
+"fail": [
+0.1444,
+0.0954,
+0.1983
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0639,
+"unused": [
+4.77,
+4.04,
+5.68
+],
+"called_by_monitor": [
+0.0411,
+0.0158,
+0.0721
+],
+"engines": 99
+},
+"10|0.2|trees slack": {
+"fail": [
+0.0872,
+0.0481,
+0.1321
+],
+"never": [
+0.0233,
+0.0077,
+0.0439
+],
+"late_by_at_most_two": 0.0202,
+"unused": [
+6.23,
+5.6,
+6.88
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|trees small slack": {
+"fail": [
+0.115,
+0.0694,
+0.1665
+],
+"never": [
+0.0311,
+0.0099,
+0.0604
+],
+"late_by_at_most_two": 0.037,
+"unused": [
+5.23,
+4.65,
+5.84
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"10|0.2|trees with check": {
+"fail": [
+0.1623,
+0.1118,
+0.2161
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0742,
+"unused": [
+4.33,
+3.83,
+4.88
+],
+"called_by_monitor": [
+0.0168,
+0.0037,
+0.0347
+],
+"engines": 99
+},
+"10|0.2|trees with check own start": {
+"fail": [
+0.1577,
+0.1077,
+0.2125
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0696,
+"unused": [
+4.31,
+3.8,
+4.86
+],
+"called_by_monitor": [
+0.0194,
+0.0074,
+0.0348
+],
+"engines": 99
+},
+"10|0.2|trees with mahalanobis": {
+"fail": [
+0.1657,
+0.1159,
+0.2195
+],
+"never": [
+0.0353,
+0.0109,
+0.0666
+],
+"late_by_at_most_two": 0.075,
+"unused": [
+4.24,
+3.74,
+4.78
+],
+"called_by_monitor": [
+0.0194,
+0.0045,
+0.0389
+],
+"engines": 99
+},
+"10|0.2|trees with mahalanobis own start": {
+"fail": [
+0.1677,
+0.1175,
+0.2218
+],
+"never": [
+0.0353,
+0.0109,
+0.0666
+],
+"late_by_at_most_two": 0.0753,
+"unused": [
+4.31,
+3.8,
+4.87
+],
+"called_by_monitor": [
+0.0094,
+0.0,
+0.0222
+],
+"engines": 99
+},
+"10|0.2|trees with residual": {
+"fail": [
+0.1696,
+0.1188,
+0.2254
+],
+"never": [
+0.0386,
+0.0139,
+0.0701
+],
+"late_by_at_most_two": 0.0778,
+"unused": [
+5.54,
+4.2,
+7.22
+],
+"called_by_monitor": [
+0.0242,
+0.004,
+0.0525
+],
+"engines": 99
+},
+"10|0.2|trees with residual own start": {
+"fail": [
+0.1665,
+0.1158,
+0.2225
+],
+"never": [
+0.0366,
+0.0121,
+0.068
+],
+"late_by_at_most_two": 0.0747,
+"unused": [
+4.98,
+4.04,
+6.26
+],
+"called_by_monitor": [
+0.0175,
+0.002,
+0.0424
+],
+"engines": 99
+},
+"10|0.2|trees with scaled": {
+"fail": [
+0.1527,
+0.1031,
+0.2065
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0679,
+"unused": [
+4.54,
+3.95,
+5.23
+],
+"called_by_monitor": [
+0.0439,
+0.0178,
+0.0756
+],
+"engines": 99
+},
+"10|0.2|trees with scaled own start": {
+"fail": [
+0.151,
+0.102,
+0.2042
+],
+"never": [
+0.0242,
+0.0025,
+0.0545
+],
+"late_by_at_most_two": 0.0679,
+"unused": [
+4.71,
+3.98,
+5.62
+],
+"called_by_monitor": [
+0.0411,
+0.0158,
+0.0721
+],
+"engines": 99
+},
+"5|0.1|age": {
+"fail": [
+0.0925,
+0.0433,
+0.1483
+],
+"never": [
+0.0396,
+0.011,
+0.0744
+],
+"late_by_at_most_two": 0.0223,
+"unused": [
+21.14,
+18.62,
+23.64
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|chosen of three": {
+"fail": [
+0.0987,
+0.0525,
+0.1522
+],
+"never": [
+0.0392,
+0.0165,
+0.0661
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+5.83,
+5.26,
+6.45
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|chosen of two": {
+"fail": [
+0.1218,
+0.0819,
+0.1663
+],
+"never": [
+0.0452,
+0.0223,
+0.0735
+],
+"late_by_at_most_two": 0.0473,
+"unused": [
+6.27,
+5.65,
+6.93
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|mean": {
+"fail": [
+0.099,
+0.0577,
+0.1465
+],
+"never": [
+0.0364,
+0.0147,
+0.0641
+],
+"late_by_at_most_two": 0.0363,
+"unused": [
+6.45,
+5.77,
+7.17
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|mean at the lead time": {
+"fail": [
+0.8443,
+0.7865,
+0.8975
+],
+"never": [
+0.3512,
+0.283,
+0.4208
+],
+"late_by_at_most_two": 0.2425,
+"unused": [
+1.62,
+0.67,
+3.08
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|mean slack": {
+"fail": [
+0.0589,
+0.0285,
+0.0956
+],
+"never": [
+0.0178,
+0.0061,
+0.0326
+],
+"late_by_at_most_two": 0.0215,
+"unused": [
+8.13,
+7.37,
+8.92
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|mean small slack": {
+"fail": [
+0.08,
+0.0436,
+0.1229
+],
+"never": [
+0.0274,
+0.0101,
+0.0496
+],
+"late_by_at_most_two": 0.031,
+"unused": [
+7.32,
+6.6,
+8.07
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|plane": {
+"fail": [
+0.1078,
+0.0754,
+0.1428
+],
+"never": [
+0.0503,
+0.0284,
+0.0782
+],
+"late_by_at_most_two": 0.034,
+"unused": [
+8.3,
+7.64,
+9.06
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|plane at the lead time": {
+"fail": [
+0.5568,
+0.5027,
+0.6088
+],
+"never": [
+0.1023,
+0.0696,
+0.1393
+],
+"late_by_at_most_two": 0.3274,
+"unused": [
+4.52,
+3.57,
+5.58
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|plane slack": {
+"fail": [
+0.0785,
+0.0509,
+0.1108
+],
+"never": [
+0.0429,
+0.0227,
+0.0698
+],
+"late_by_at_most_two": 0.0225,
+"unused": [
+10.09,
+9.38,
+10.87
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|plane small slack": {
+"fail": [
+0.0877,
+0.0589,
+0.1209
+],
+"never": [
+0.0466,
+0.0258,
+0.074
+],
+"late_by_at_most_two": 0.0242,
+"unused": [
+9.17,
+8.49,
+9.95
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|states": {
+"fail": [
+0.1001,
+0.0589,
+0.1472
+],
+"never": [
+0.038,
+0.0165,
+0.0649
+],
+"late_by_at_most_two": 0.035,
+"unused": [
+6.5,
+5.82,
+7.21
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|states + check": {
+"fail": [
+0.0958,
+0.0555,
+0.1425
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.0353,
+"unused": [
+6.48,
+5.8,
+7.19
+],
+"called_by_monitor": [
+0.0075,
+0.0012,
+0.0169
+],
+"engines": 99
+},
+"5|0.1|states + check own start": {
+"fail": [
+0.0958,
+0.0555,
+0.1425
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.0357,
+"unused": [
+6.48,
+5.8,
+7.19
+],
+"called_by_monitor": [
+0.0075,
+0.0012,
+0.0169
+],
+"engines": 99
+},
+"5|0.1|states + check own start, then age": {
+"fail": [
+0.0963,
+0.056,
+0.1428
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.0361,
+"unused": [
+6.48,
+5.8,
+7.19
+],
+"called_by_monitor": [
+0.007,
+0.0008,
+0.0165
+],
+"engines": 99
+},
+"5|0.1|states + check, then age": {
+"fail": [
+0.0963,
+0.056,
+0.1428
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.0357,
+"unused": [
+6.48,
+5.8,
+7.19
+],
+"called_by_monitor": [
+0.007,
+0.0008,
+0.0165
+],
+"engines": 99
+},
+"5|0.1|states + mahalanobis": {
+"fail": [
+0.096,
+0.0562,
+0.142
+],
+"never": [
+0.0343,
+0.0133,
+0.0608
+],
+"late_by_at_most_two": 0.0358,
+"unused": [
+6.5,
+5.82,
+7.21
+],
+"called_by_monitor": [
+0.009,
+0.0,
+0.0228
+],
+"engines": 99
+},
+"5|0.1|states + mahalanobis own start": {
+"fail": [
+0.0967,
+0.0565,
+0.1432
+],
+"never": [
+0.0338,
+0.0128,
+0.0605
+],
+"late_by_at_most_two": 0.0362,
+"unused": [
+6.52,
+5.85,
+7.23
+],
+"called_by_monitor": [
+0.0074,
+0.0007,
+0.0176
+],
+"engines": 99
+},
+"5|0.1|states + mahalanobis own start, then age": {
+"fail": [
+0.0967,
+0.0565,
+0.1432
+],
+"never": [
+0.0338,
+0.0128,
+0.0605
+],
+"late_by_at_most_two": 0.0362,
+"unused": [
+6.51,
+5.84,
+7.22
+],
+"called_by_monitor": [
+0.0074,
+0.0007,
+0.0176
+],
+"engines": 99
+},
+"5|0.1|states + residual": {
+"fail": [
+0.093,
+0.0542,
+0.1379
+],
+"never": [
+0.0349,
+0.0145,
+0.0603
+],
+"late_by_at_most_two": 0.0328,
+"unused": [
+7.67,
+6.52,
+9.0
+],
+"called_by_monitor": [
+0.031,
+0.0112,
+0.0569
+],
+"engines": 99
+},
+"5|0.1|states + residual own start": {
+"fail": [
+0.0938,
+0.055,
+0.1382
+],
+"never": [
+0.034,
+0.0143,
+0.0583
+],
+"late_by_at_most_two": 0.0344,
+"unused": [
+7.4,
+6.38,
+8.63
+],
+"called_by_monitor": [
+0.0232,
+0.0082,
+0.0445
+],
+"engines": 99
+},
+"5|0.1|states + residual own start, then age": {
+"fail": [
+0.0938,
+0.055,
+0.1382
+],
+"never": [
+0.034,
+0.0143,
+0.0583
+],
+"late_by_at_most_two": 0.0344,
+"unused": [
+7.01,
+6.19,
+7.91
+],
+"called_by_monitor": [
+0.0232,
+0.0082,
+0.0445
+],
+"engines": 99
+},
+"5|0.1|states + scaled": {
+"fail": [
+0.0868,
+0.0488,
+0.1326
+],
+"never": [
+0.0283,
+0.0087,
+0.0534
+],
+"late_by_at_most_two": 0.0307,
+"unused": [
+6.59,
+5.92,
+7.29
+],
+"called_by_monitor": [
+0.0296,
+0.0072,
+0.0607
+],
+"engines": 99
+},
+"5|0.1|states + scaled own start": {
+"fail": [
+0.0875,
+0.0491,
+0.133
+],
+"never": [
+0.0276,
+0.008,
+0.053
+],
+"late_by_at_most_two": 0.0322,
+"unused": [
+6.67,
+5.97,
+7.4
+],
+"called_by_monitor": [
+0.0303,
+0.0088,
+0.061
+],
+"engines": 99
+},
+"5|0.1|states + scaled own start, then age": {
+"fail": [
+0.0879,
+0.0493,
+0.1334
+],
+"never": [
+0.0276,
+0.008,
+0.053
+],
+"late_by_at_most_two": 0.0326,
+"unused": [
+6.63,
+5.95,
+7.36
+],
+"called_by_monitor": [
+0.0299,
+0.0084,
+0.0605
+],
+"engines": 99
+},
+"5|0.1|states at the lead time": {
+"fail": [
+0.8378,
+0.7818,
+0.8887
+],
+"never": [
+0.3481,
+0.2813,
+0.416
+],
+"late_by_at_most_two": 0.2458,
+"unused": [
+1.81,
+0.81,
+3.31
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|states slack": {
+"fail": [
+0.0616,
+0.0313,
+0.098
+],
+"never": [
+0.0197,
+0.008,
+0.0341
+],
+"late_by_at_most_two": 0.0219,
+"unused": [
+8.18,
+7.44,
+8.96
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|states slack + check own start": {
+"fail": [
+0.0589,
+0.0295,
+0.0948
+],
+"never": [
+0.0161,
+0.0047,
+0.0302
+],
+"late_by_at_most_two": 0.0227,
+"unused": [
+8.17,
+7.42,
+8.95
+],
+"called_by_monitor": [
+0.0042,
+0.0012,
+0.0084
+],
+"engines": 99
+},
+"5|0.1|states slack + mahalanobis own start": {
+"fail": [
+0.0597,
+0.0305,
+0.0956
+],
+"never": [
+0.0174,
+0.0062,
+0.0316
+],
+"late_by_at_most_two": 0.0227,
+"unused": [
+8.2,
+7.46,
+8.98
+],
+"called_by_monitor": [
+0.0058,
+0.0003,
+0.0138
+],
+"engines": 99
+},
+"5|0.1|states slack + residual own start": {
+"fail": [
+0.0586,
+0.0298,
+0.0931
+],
+"never": [
+0.0185,
+0.0075,
+0.0322
+],
+"late_by_at_most_two": 0.0222,
+"unused": [
+9.03,
+7.99,
+10.21
+],
+"called_by_monitor": [
+0.0217,
+0.0069,
+0.0428
+],
+"engines": 99
+},
+"5|0.1|states slack + scaled own start": {
+"fail": [
+0.0548,
+0.0258,
+0.0906
+],
+"never": [
+0.0148,
+0.0041,
+0.0282
+],
+"late_by_at_most_two": 0.0209,
+"unused": [
+8.33,
+7.58,
+9.13
+],
+"called_by_monitor": [
+0.0237,
+0.0059,
+0.0492
+],
+"engines": 99
+},
+"5|0.1|states slack with check own start": {
+"fail": [
+0.0596,
+0.0299,
+0.0957
+],
+"never": [
+0.0161,
+0.0047,
+0.0302
+],
+"late_by_at_most_two": 0.0234,
+"unused": [
+8.14,
+7.4,
+8.91
+],
+"called_by_monitor": [
+0.0042,
+0.0012,
+0.0084
+],
+"engines": 99
+},
+"5|0.1|states slack with mahalanobis own start": {
+"fail": [
+0.0608,
+0.0309,
+0.0971
+],
+"never": [
+0.0179,
+0.0062,
+0.0328
+],
+"late_by_at_most_two": 0.0235,
+"unused": [
+8.12,
+7.38,
+8.9
+],
+"called_by_monitor": [
+0.0062,
+0.0003,
+0.0151
+],
+"engines": 99
+},
+"5|0.1|states slack with residual own start": {
+"fail": [
+0.0615,
+0.0316,
+0.0971
+],
+"never": [
+0.0194,
+0.0078,
+0.0341
+],
+"late_by_at_most_two": 0.0245,
+"unused": [
+8.89,
+7.86,
+10.08
+],
+"called_by_monitor": [
+0.0217,
+0.0069,
+0.0428
+],
+"engines": 99
+},
+"5|0.1|states slack with scaled own start": {
+"fail": [
+0.0562,
+0.0266,
+0.0929
+],
+"never": [
+0.0152,
+0.0041,
+0.0293
+],
+"late_by_at_most_two": 0.0216,
+"unused": [
+8.22,
+7.47,
+9.0
+],
+"called_by_monitor": [
+0.0244,
+0.0062,
+0.0506
+],
+"engines": 99
+},
+"5|0.1|states small slack": {
+"fail": [
+0.0823,
+0.0463,
+0.1247
+],
+"never": [
+0.0289,
+0.0119,
+0.0504
+],
+"late_by_at_most_two": 0.0313,
+"unused": [
+7.37,
+6.66,
+8.12
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|states with check": {
+"fail": [
+0.0966,
+0.0568,
+0.1434
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.0356,
+"unused": [
+6.44,
+5.77,
+7.15
+],
+"called_by_monitor": [
+0.0075,
+0.0012,
+0.0169
+],
+"engines": 99
+},
+"5|0.1|states with check own start": {
+"fail": [
+0.0966,
+0.0568,
+0.1434
+],
+"never": [
+0.0308,
+0.01,
+0.0571
+],
+"late_by_at_most_two": 0.036,
+"unused": [
+6.44,
+5.76,
+7.15
+],
+"called_by_monitor": [
+0.0075,
+0.0012,
+0.0169
+],
+"engines": 99
+},
+"5|0.1|states with mahalanobis": {
+"fail": [
+0.099,
+0.0592,
+0.1455
+],
+"never": [
+0.035,
+0.0134,
+0.0627
+],
+"late_by_at_most_two": 0.0364,
+"unused": [
+6.35,
+5.68,
+7.06
+],
+"called_by_monitor": [
+0.0094,
+0.0,
+0.0245
+],
+"engines": 99
+},
+"5|0.1|states with mahalanobis own start": {
+"fail": [
+0.0983,
+0.0581,
+0.1452
+],
+"never": [
+0.0342,
+0.0129,
+0.0608
+],
+"late_by_at_most_two": 0.0368,
+"unused": [
+6.43,
+5.76,
+7.14
+],
+"called_by_monitor": [
+0.0078,
+0.0007,
+0.0189
+],
+"engines": 99
+},
+"5|0.1|states with residual": {
+"fail": [
+0.0988,
+0.0586,
+0.1454
+],
+"never": [
+0.0367,
+0.0156,
+0.0628
+],
+"late_by_at_most_two": 0.0342,
+"unused": [
+7.48,
+6.34,
+8.82
+],
+"called_by_monitor": [
+0.031,
+0.0112,
+0.0569
+],
+"engines": 99
+},
+"5|0.1|states with residual own start": {
+"fail": [
+0.0978,
+0.0581,
+0.1431
+],
+"never": [
+0.0346,
+0.0146,
+0.0593
+],
+"late_by_at_most_two": 0.0359,
+"unused": [
+7.25,
+6.22,
+8.49
+],
+"called_by_monitor": [
+0.0232,
+0.0082,
+0.0445
+],
+"engines": 99
+},
+"5|0.1|states with scaled": {
+"fail": [
+0.0898,
+0.0514,
+0.1359
+],
+"never": [
+0.0295,
+0.0088,
+0.0563
+],
+"late_by_at_most_two": 0.0313,
+"unused": [
+6.4,
+5.74,
+7.11
+],
+"called_by_monitor": [
+0.0296,
+0.0072,
+0.0607
+],
+"engines": 99
+},
+"5|0.1|states with scaled own start": {
+"fail": [
+0.089,
+0.0503,
+0.1349
+],
+"never": [
+0.0284,
+0.0081,
+0.0545
+],
+"late_by_at_most_two": 0.0328,
+"unused": [
+6.54,
+5.86,
+7.27
+],
+"called_by_monitor": [
+0.0303,
+0.0088,
+0.061
+],
+"engines": 99
+},
+"5|0.1|trees": {
+"fail": [
+0.099,
+0.0583,
+0.1466
+],
+"never": [
+0.0403,
+0.0171,
+0.0693
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+7.24,
+6.71,
+7.79
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|trees + check": {
+"fail": [
+0.0899,
+0.0503,
+0.1361
+],
+"never": [
+0.031,
+0.0098,
+0.0585
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+7.18,
+6.66,
+7.72
+],
+"called_by_monitor": [
+0.0111,
+0.0017,
+0.0239
+],
+"engines": 99
+},
+"5|0.1|trees + check own start": {
+"fail": [
+0.0899,
+0.0503,
+0.1361
+],
+"never": [
+0.031,
+0.0098,
+0.0585
+],
+"late_by_at_most_two": 0.0328,
+"unused": [
+7.19,
+6.67,
+7.72
+],
+"called_by_monitor": [
+0.0111,
+0.0017,
+0.0239
+],
+"engines": 99
+},
+"5|0.1|trees + mahalanobis": {
+"fail": [
+0.0899,
+0.0494,
+0.1365
+],
+"never": [
+0.0386,
+0.0158,
+0.0676
+],
+"late_by_at_most_two": 0.0274,
+"unused": [
+7.19,
+6.66,
+7.75
+],
+"called_by_monitor": [
+0.0128,
+0.002,
+0.0303
+],
+"engines": 99
+},
+"5|0.1|trees + mahalanobis own start": {
+"fail": [
+0.0916,
+0.0509,
+0.1386
+],
+"never": [
+0.0352,
+0.0131,
+0.0635
+],
+"late_by_at_most_two": 0.0291,
+"unused": [
+7.2,
+6.67,
+7.76
+],
+"called_by_monitor": [
+0.0094,
+0.0,
+0.0222
+],
+"engines": 99
+},
+"5|0.1|trees + residual": {
+"fail": [
+0.099,
+0.0583,
+0.1466
+],
+"never": [
+0.0386,
+0.0158,
+0.0676
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+8.04,
+7.05,
+9.21
+],
+"called_by_monitor": [
+0.0177,
+0.004,
+0.0374
+],
+"engines": 99
+},
+"5|0.1|trees + residual own start": {
+"fail": [
+0.099,
+0.0583,
+0.1466
+],
+"never": [
+0.0382,
+0.0152,
+0.0675
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+7.71,
+6.83,
+8.88
+],
+"called_by_monitor": [
+0.0135,
+0.0,
+0.037
+],
+"engines": 99
+},
+"5|0.1|trees + scaled": {
+"fail": [
+0.082,
+0.0427,
+0.128
+],
+"never": [
+0.0285,
+0.0081,
+0.0555
+],
+"late_by_at_most_two": 0.0291,
+"unused": [
+7.27,
+6.75,
+7.82
+],
+"called_by_monitor": [
+0.0364,
+0.0155,
+0.0631
+],
+"engines": 99
+},
+"5|0.1|trees + scaled own start": {
+"fail": [
+0.082,
+0.0427,
+0.128
+],
+"never": [
+0.0285,
+0.0081,
+0.0555
+],
+"late_by_at_most_two": 0.0316,
+"unused": [
+7.35,
+6.8,
+7.94
+],
+"called_by_monitor": [
+0.0347,
+0.014,
+0.0613
+],
+"engines": 99
+},
+"5|0.1|trees at the lead time": {
+"fail": [
+0.7892,
+0.7432,
+0.8343
+],
+"never": [
+0.5028,
+0.4543,
+0.554
+],
+"late_by_at_most_two": 0.1565,
+"unused": [
+1.5,
+0.99,
+2.15
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|trees slack": {
+"fail": [
+0.0595,
+0.0314,
+0.0936
+],
+"never": [
+0.0301,
+0.0104,
+0.0556
+],
+"late_by_at_most_two": 0.0169,
+"unused": [
+9.14,
+8.54,
+9.76
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|trees small slack": {
+"fail": [
+0.0698,
+0.0388,
+0.1072
+],
+"never": [
+0.034,
+0.013,
+0.0603
+],
+"late_by_at_most_two": 0.0142,
+"unused": [
+8.15,
+7.57,
+8.73
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.1|trees with check": {
+"fail": [
+0.0899,
+0.0503,
+0.1361
+],
+"never": [
+0.031,
+0.0098,
+0.0585
+],
+"late_by_at_most_two": 0.0308,
+"unused": [
+7.16,
+6.64,
+7.7
+],
+"called_by_monitor": [
+0.0111,
+0.0017,
+0.0239
+],
+"engines": 99
+},
+"5|0.1|trees with check own start": {
+"fail": [
+0.0899,
+0.0503,
+0.1361
+],
+"never": [
+0.031,
+0.0098,
+0.0585
+],
+"late_by_at_most_two": 0.0328,
+"unused": [
+7.16,
+6.64,
+7.69
+],
+"called_by_monitor": [
+0.0111,
+0.0017,
+0.0239
+],
+"engines": 99
+},
+"5|0.1|trees with mahalanobis": {
+"fail": [
+0.0899,
+0.0494,
+0.1365
+],
+"never": [
+0.0386,
+0.0158,
+0.0676
+],
+"late_by_at_most_two": 0.0254,
+"unused": [
+7.08,
+6.56,
+7.62
+],
+"called_by_monitor": [
+0.0128,
+0.002,
+0.0303
+],
+"engines": 99
+},
+"5|0.1|trees with mahalanobis own start": {
+"fail": [
+0.0916,
+0.0509,
+0.1386
+],
+"never": [
+0.0352,
+0.0131,
+0.0635
+],
+"late_by_at_most_two": 0.0271,
+"unused": [
+7.09,
+6.57,
+7.63
+],
+"called_by_monitor": [
+0.0114,
+0.002,
+0.0249
+],
+"engines": 99
+},
+"5|0.1|trees with residual": {
+"fail": [
+0.099,
+0.0583,
+0.1466
+],
+"never": [
+0.0386,
+0.0158,
+0.0676
+],
+"late_by_at_most_two": 0.0287,
+"unused": [
+7.93,
+6.94,
+9.1
+],
+"called_by_monitor": [
+0.0177,
+0.004,
+0.0374
+],
+"engines": 99
+},
+"5|0.1|trees with residual own start": {
+"fail": [
+0.099,
+0.0583,
+0.1466
+],
+"never": [
+0.0382,
+0.0152,
+0.0675
+],
+"late_by_at_most_two": 0.0287,
+"unused": [
+7.6,
+6.72,
+8.77
+],
+"called_by_monitor": [
+0.0135,
+0.0,
+0.037
+],
+"engines": 99
+},
+"5|0.1|trees with scaled": {
+"fail": [
+0.082,
+0.0427,
+0.128
+],
+"never": [
+0.0285,
+0.0081,
+0.0555
+],
+"late_by_at_most_two": 0.0271,
+"unused": [
+7.17,
+6.66,
+7.7
+],
+"called_by_monitor": [
+0.0364,
+0.0155,
+0.0631
+],
+"engines": 99
+},
+"5|0.1|trees with scaled own start": {
+"fail": [
+0.082,
+0.0427,
+0.128
+],
+"never": [
+0.0285,
+0.0081,
+0.0555
+],
+"late_by_at_most_two": 0.0316,
+"unused": [
+7.25,
+6.7,
+7.83
+],
+"called_by_monitor": [
+0.0347,
+0.014,
+0.0613
+],
+"engines": 99
+},
+"5|0.2|age": {
+"fail": [
+0.1896,
+0.1199,
+0.2627
+],
+"never": [
+0.1106,
+0.0597,
+0.1665
+],
+"late_by_at_most_two": 0.0295,
+"unused": [
+17.93,
+15.63,
+20.26
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|chosen of three": {
+"fail": [
+0.1911,
+0.135,
+0.2519
+],
+"never": [
+0.0705,
+0.034,
+0.1139
+],
+"late_by_at_most_two": 0.0691,
+"unused": [
+3.73,
+3.21,
+4.32
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|chosen of two": {
+"fail": [
+0.2114,
+0.1615,
+0.2649
+],
+"never": [
+0.0698,
+0.0382,
+0.1084
+],
+"late_by_at_most_two": 0.0869,
+"unused": [
+4.32,
+3.78,
+4.94
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|mean": {
+"fail": [
+0.1919,
+0.137,
+0.2502
+],
+"never": [
+0.0599,
+0.0267,
+0.1009
+],
+"late_by_at_most_two": 0.084,
+"unused": [
+4.3,
+3.71,
+4.95
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|mean slack": {
+"fail": [
+0.1058,
+0.0628,
+0.155
+],
+"never": [
+0.0391,
+0.0152,
+0.0695
+],
+"late_by_at_most_two": 0.0368,
+"unused": [
+5.89,
+5.22,
+6.61
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|mean small slack": {
+"fail": [
+0.1416,
+0.092,
+0.1968
+],
+"never": [
+0.0523,
+0.0222,
+0.09
+],
+"late_by_at_most_two": 0.0555,
+"unused": [
+5.07,
+4.43,
+5.75
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|plane": {
+"fail": [
+0.2111,
+0.1671,
+0.2583
+],
+"never": [
+0.0742,
+0.0471,
+0.1059
+],
+"late_by_at_most_two": 0.08,
+"unused": [
+4.99,
+4.27,
+5.81
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|plane slack": {
+"fail": [
+0.145,
+0.107,
+0.1866
+],
+"never": [
+0.0582,
+0.0344,
+0.0879
+],
+"late_by_at_most_two": 0.0498,
+"unused": [
+6.46,
+5.77,
+7.24
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|plane small slack": {
+"fail": [
+0.1689,
+0.1283,
+0.2134
+],
+"never": [
+0.0667,
+0.0413,
+0.0971
+],
+"late_by_at_most_two": 0.0555,
+"unused": [
+5.67,
+4.98,
+6.44
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|states": {
+"fail": [
+0.1935,
+0.1396,
+0.2518
+],
+"never": [
+0.0623,
+0.0291,
+0.1028
+],
+"late_by_at_most_two": 0.0826,
+"unused": [
+4.28,
+3.7,
+4.93
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|states + check": {
+"fail": [
+0.1842,
+0.1314,
+0.2414
+],
+"never": [
+0.0496,
+0.0187,
+0.0887
+],
+"late_by_at_most_two": 0.0816,
+"unused": [
+4.27,
+3.69,
+4.91
+],
+"called_by_monitor": [
+0.0135,
+0.0024,
+0.0329
+],
+"engines": 99
+},
+"5|0.2|states + check own start": {
+"fail": [
+0.1842,
+0.1314,
+0.2414
+],
+"never": [
+0.0496,
+0.0187,
+0.0887
+],
+"late_by_at_most_two": 0.0816,
+"unused": [
+4.27,
+3.69,
+4.91
+],
+"called_by_monitor": [
+0.0135,
+0.0024,
+0.0329
+],
+"engines": 99
+},
+"5|0.2|states + mahalanobis": {
+"fail": [
+0.1846,
+0.1326,
+0.2411
+],
+"never": [
+0.0568,
+0.0244,
+0.0973
+],
+"late_by_at_most_two": 0.083,
+"unused": [
+4.29,
+3.71,
+4.93
+],
+"called_by_monitor": [
+0.0121,
+0.0003,
+0.0295
+],
+"engines": 99
+},
+"5|0.2|states + mahalanobis own start": {
+"fail": [
+0.1857,
+0.1333,
+0.2426
+],
+"never": [
+0.0563,
+0.0241,
+0.0971
+],
+"late_by_at_most_two": 0.0829,
+"unused": [
+4.31,
+3.73,
+4.95
+],
+"called_by_monitor": [
+0.0107,
+0.0007,
+0.0269
+],
+"engines": 99
+},
+"5|0.2|states + residual": {
+"fail": [
+0.1778,
+0.1266,
+0.2328
+],
+"never": [
+0.0565,
+0.0265,
+0.0943
+],
+"late_by_at_most_two": 0.0777,
+"unused": [
+5.65,
+4.44,
+7.08
+],
+"called_by_monitor": [
+0.0318,
+0.0117,
+0.058
+],
+"engines": 99
+},
+"5|0.2|states + residual own start": {
+"fail": [
+0.1817,
+0.1304,
+0.2369
+],
+"never": [
+0.0551,
+0.0258,
+0.0918
+],
+"late_by_at_most_two": 0.081,
+"unused": [
+5.35,
+4.3,
+6.69
+],
+"called_by_monitor": [
+0.0252,
+0.0093,
+0.0472
+],
+"engines": 99
+},
+"5|0.2|states + scaled": {
+"fail": [
+0.1701,
+0.1197,
+0.2261
+],
+"never": [
+0.0478,
+0.0182,
+0.0856
+],
+"late_by_at_most_two": 0.0762,
+"unused": [
+4.43,
+3.85,
+5.06
+],
+"called_by_monitor": [
+0.0414,
+0.0151,
+0.076
+],
+"engines": 99
+},
+"5|0.2|states + scaled own start": {
+"fail": [
+0.1704,
+0.1196,
+0.2265
+],
+"never": [
+0.0458,
+0.0163,
+0.0835
+],
+"late_by_at_most_two": 0.077,
+"unused": [
+4.53,
+3.91,
+5.19
+],
+"called_by_monitor": [
+0.0398,
+0.0144,
+0.0745
+],
+"engines": 99
+},
+"5|0.2|states slack": {
+"fail": [
+0.1091,
+0.0663,
+0.1577
+],
+"never": [
+0.041,
+0.0174,
+0.0709
+],
+"late_by_at_most_two": 0.0368,
+"unused": [
+5.87,
+5.21,
+6.58
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|states small slack": {
+"fail": [
+0.1433,
+0.0943,
+0.1975
+],
+"never": [
+0.0543,
+0.0247,
+0.0915
+],
+"late_by_at_most_two": 0.0543,
+"unused": [
+5.05,
+4.42,
+5.71
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|states with check": {
+"fail": [
+0.1861,
+0.1332,
+0.2436
+],
+"never": [
+0.0509,
+0.0198,
+0.09
+],
+"late_by_at_most_two": 0.0831,
+"unused": [
+4.24,
+3.67,
+4.87
+],
+"called_by_monitor": [
+0.0135,
+0.0024,
+0.0329
+],
+"engines": 99
+},
+"5|0.2|states with check own start": {
+"fail": [
+0.1861,
+0.1332,
+0.2436
+],
+"never": [
+0.0509,
+0.0198,
+0.09
+],
+"late_by_at_most_two": 0.0832,
+"unused": [
+4.24,
+3.66,
+4.87
+],
+"called_by_monitor": [
+0.0135,
+0.0024,
+0.0329
+],
+"engines": 99
+},
+"5|0.2|states with mahalanobis": {
+"fail": [
+0.1914,
+0.1387,
+0.2487
+],
+"never": [
+0.0592,
+0.0268,
+0.1001
+],
+"late_by_at_most_two": 0.0874,
+"unused": [
+4.22,
+3.66,
+4.86
+],
+"called_by_monitor": [
+0.0121,
+0.0003,
+0.0295
+],
+"engines": 99
+},
+"5|0.2|states with mahalanobis own start": {
+"fail": [
+0.1918,
+0.1388,
+0.2488
+],
+"never": [
+0.0584,
+0.0258,
+0.0994
+],
+"late_by_at_most_two": 0.0867,
+"unused": [
+4.25,
+3.68,
+4.89
+],
+"called_by_monitor": [
+0.0107,
+0.0007,
+0.0269
+],
+"engines": 99
+},
+"5|0.2|states with residual": {
+"fail": [
+0.1874,
+0.1358,
+0.2436
+],
+"never": [
+0.0586,
+0.0281,
+0.0964
+],
+"late_by_at_most_two": 0.0862,
+"unused": [
+5.62,
+4.4,
+7.07
+],
+"called_by_monitor": [
+0.0318,
+0.0117,
+0.058
+],
+"engines": 99
+},
+"5|0.2|states with residual own start": {
+"fail": [
+0.1896,
+0.1375,
+0.2453
+],
+"never": [
+0.0567,
+0.0272,
+0.0935
+],
+"late_by_at_most_two": 0.0863,
+"unused": [
+5.29,
+4.23,
+6.64
+],
+"called_by_monitor": [
+0.0256,
+0.0096,
+0.0477
+],
+"engines": 99
+},
+"5|0.2|states with scaled": {
+"fail": [
+0.1789,
+0.1281,
+0.2351
+],
+"never": [
+0.05,
+0.0202,
+0.0881
+],
+"late_by_at_most_two": 0.0816,
+"unused": [
+4.32,
+3.75,
+4.96
+],
+"called_by_monitor": [
+0.0421,
+0.0155,
+0.0768
+],
+"engines": 99
+},
+"5|0.2|states with scaled own start": {
+"fail": [
+0.1788,
+0.1275,
+0.2356
+],
+"never": [
+0.0475,
+0.0176,
+0.0856
+],
+"late_by_at_most_two": 0.0827,
+"unused": [
+4.44,
+3.83,
+5.11
+],
+"called_by_monitor": [
+0.041,
+0.0152,
+0.0759
+],
+"engines": 99
+},
+"5|0.2|trees": {
+"fail": [
+0.1603,
+0.1082,
+0.2163
+],
+"never": [
+0.0813,
+0.05,
+0.1184
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+4.72,
+4.26,
+5.22
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|trees + check": {
+"fail": [
+0.1455,
+0.0955,
+0.199
+],
+"never": [
+0.0573,
+0.0294,
+0.0921
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+4.68,
+4.23,
+5.16
+],
+"called_by_monitor": [
+0.0209,
+0.0057,
+0.0411
+],
+"engines": 99
+},
+"5|0.2|trees + check own start": {
+"fail": [
+0.1455,
+0.0955,
+0.199
+],
+"never": [
+0.0573,
+0.0294,
+0.0921
+],
+"late_by_at_most_two": 0.0543,
+"unused": [
+4.68,
+4.23,
+5.16
+],
+"called_by_monitor": [
+0.0209,
+0.0057,
+0.0411
+],
+"engines": 99
+},
+"5|0.2|trees + mahalanobis": {
+"fail": [
+0.1455,
+0.0955,
+0.1996
+],
+"never": [
+0.0686,
+0.0392,
+0.1044
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+4.69,
+4.24,
+5.17
+],
+"called_by_monitor": [
+0.0226,
+0.004,
+0.0465
+],
+"engines": 99
+},
+"5|0.2|trees + mahalanobis own start": {
+"fail": [
+0.1472,
+0.0975,
+0.2011
+],
+"never": [
+0.0652,
+0.0365,
+0.1004
+],
+"late_by_at_most_two": 0.0539,
+"unused": [
+4.69,
+4.23,
+5.17
+],
+"called_by_monitor": [
+0.0192,
+0.004,
+0.0394
+],
+"engines": 99
+},
+"5|0.2|trees + residual": {
+"fail": [
+0.1583,
+0.1066,
+0.214
+],
+"never": [
+0.0797,
+0.049,
+0.116
+],
+"late_by_at_most_two": 0.0502,
+"unused": [
+5.65,
+4.64,
+6.92
+],
+"called_by_monitor": [
+0.0197,
+0.004,
+0.0409
+],
+"engines": 99
+},
+"5|0.2|trees + residual own start": {
+"fail": [
+0.1603,
+0.1082,
+0.2163
+],
+"never": [
+0.0776,
+0.0479,
+0.1124
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+5.29,
+4.37,
+6.57
+],
+"called_by_monitor": [
+0.0135,
+0.0,
+0.037
+],
+"engines": 99
+},
+"5|0.2|trees + scaled": {
+"fail": [
+0.1342,
+0.0854,
+0.1882
+],
+"never": [
+0.051,
+0.0244,
+0.084
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+4.82,
+4.37,
+5.32
+],
+"called_by_monitor": [
+0.0451,
+0.0195,
+0.0771
+],
+"engines": 99
+},
+"5|0.2|trees + scaled own start": {
+"fail": [
+0.1342,
+0.0854,
+0.1882
+],
+"never": [
+0.051,
+0.0244,
+0.084
+],
+"late_by_at_most_two": 0.0568,
+"unused": [
+4.9,
+4.4,
+5.45
+],
+"called_by_monitor": [
+0.0451,
+0.0195,
+0.0771
+],
+"engines": 99
+},
+"5|0.2|trees slack": {
+"fail": [
+0.1055,
+0.0635,
+0.1533
+],
+"never": [
+0.0514,
+0.0234,
+0.0861
+],
+"late_by_at_most_two": 0.0252,
+"unused": [
+6.42,
+5.9,
+6.96
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|trees small slack": {
+"fail": [
+0.1263,
+0.0783,
+0.1793
+],
+"never": [
+0.0691,
+0.0402,
+0.104
+],
+"late_by_at_most_two": 0.0298,
+"unused": [
+5.58,
+5.08,
+6.11
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 99
+},
+"5|0.2|trees with check": {
+"fail": [
+0.1492,
+0.0988,
+0.2029
+],
+"never": [
+0.0598,
+0.0307,
+0.0952
+],
+"late_by_at_most_two": 0.0522,
+"unused": [
+4.57,
+4.15,
+5.02
+],
+"called_by_monitor": [
+0.0209,
+0.0057,
+0.0411
+],
+"engines": 99
+},
+"5|0.2|trees with check own start": {
+"fail": [
+0.1492,
+0.0988,
+0.2029
+],
+"never": [
+0.0598,
+0.0307,
+0.0952
+],
+"late_by_at_most_two": 0.0543,
+"unused": [
+4.57,
+4.15,
+5.03
+],
+"called_by_monitor": [
+0.0209,
+0.0057,
+0.0411
+],
+"engines": 99
+},
+"5|0.2|trees with mahalanobis": {
+"fail": [
+0.1534,
+0.1023,
+0.2082
+],
+"never": [
+0.0702,
+0.04,
+0.107
+],
+"late_by_at_most_two": 0.0559,
+"unused": [
+4.45,
+4.01,
+4.92
+],
+"called_by_monitor": [
+0.0226,
+0.004,
+0.0465
+],
+"engines": 99
+},
+"5|0.2|trees with mahalanobis own start": {
+"fail": [
+0.1551,
+0.1037,
+0.2092
+],
+"never": [
+0.0669,
+0.0374,
+0.1022
+],
+"late_by_at_most_two": 0.0576,
+"unused": [
+4.45,
+4.01,
+4.93
+],
+"called_by_monitor": [
+0.0192,
+0.004,
+0.0394
+],
+"engines": 99
+},
+"5|0.2|trees with residual": {
+"fail": [
+0.1642,
+0.1116,
+0.2201
+],
+"never": [
+0.0813,
+0.05,
+0.1186
+],
+"late_by_at_most_two": 0.0519,
+"unused": [
+5.43,
+4.41,
+6.71
+],
+"called_by_monitor": [
+0.0217,
+0.0061,
+0.0429
+],
+"engines": 99
+},
+"5|0.2|trees with residual own start": {
+"fail": [
+0.1682,
+0.1151,
+0.2247
+],
+"never": [
+0.0793,
+0.0489,
+0.1152
+],
+"late_by_at_most_two": 0.0534,
+"unused": [
+5.01,
+4.09,
+6.3
+],
+"called_by_monitor": [
+0.0155,
+0.0,
+0.0397
+],
+"engines": 99
+},
+"5|0.2|trees with scaled": {
+"fail": [
+0.1421,
+0.0926,
+0.1969
+],
+"never": [
+0.0527,
+0.0253,
+0.0866
+],
+"late_by_at_most_two": 0.0559,
+"unused": [
+4.6,
+4.16,
+5.09
+],
+"called_by_monitor": [
+0.0451,
+0.0195,
+0.0771
+],
+"engines": 99
+},
+"5|0.2|trees with scaled own start": {
+"fail": [
+0.1421,
+0.0926,
+0.1969
+],
+"never": [
+0.0527,
+0.0253,
+0.0866
+],
+"late_by_at_most_two": 0.0605,
+"unused": [
+4.69,
+4.19,
+5.23
+],
+"called_by_monitor": [
+0.0471,
+0.0209,
+0.0795
+],
+"engines": 99
+}
+},
+"B": {
+"10|0.1|age": {
+"fail": [
+0.1081,
+0.0405,
+0.1892
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+16.55,
+14.12,
+19.01
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|chosen of three": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.2703,
+0.1757,
+0.3649
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+32.13,
+26.42,
+37.81
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|chosen of two": {
+"fail": [
+0.2703,
+0.1757,
+0.3784
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.43,
+27.92,
+36.96
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|mean": {
+"fail": [
+0.3919,
+0.2838,
+0.5
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+16.89,
+14.04,
+19.88
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|mean at the lead time": {
+"fail": [
+0.5676,
+0.4595,
+0.6757
+],
+"never": [
+0.2838,
+0.1892,
+0.3919
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+5.03,
+4.06,
+6.03
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|mean slack": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.1892,
+0.1081,
+0.2838
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+18.88,
+15.46,
+22.38
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|mean small slack": {
+"fail": [
+0.3784,
+0.2703,
+0.4865
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+18.07,
+14.95,
+21.33
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|plane": {
+"fail": [
+0.2838,
+0.1892,
+0.3919
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.47,
+26.57,
+36.33
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|plane at the lead time": {
+"fail": [
+0.527,
+0.4189,
+0.6351
+],
+"never": [
+0.1216,
+0.0541,
+0.2027
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+18.86,
+13.59,
+24.38
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|plane slack": {
+"fail": [
+0.2432,
+0.1486,
+0.3378
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.23,
+27.56,
+36.83
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|plane small slack": {
+"fail": [
+0.2703,
+0.1757,
+0.3649
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.26,
+27.48,
+36.98
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|states": {
+"fail": [
+0.3378,
+0.2297,
+0.4459
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+21.27,
+18.21,
+24.54
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|states + check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+27.87,
+23.9,
+31.91
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"10|0.1|states + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+18.94,
+16.57,
+21.5
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"10|0.1|states + check own start, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+18.49,
+16.1,
+21.1
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"10|0.1|states + check, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+19.19,
+16.78,
+21.76
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"10|0.1|states + mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+43.84,
+38.86,
+48.68
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states + mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.07,
+27.75,
+36.56
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states + mahalanobis own start, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+20.37,
+17.87,
+23.05
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states + residual": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.83,
+39.01,
+48.42
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.1|states + residual own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.18,
+26.0,
+34.65
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states + residual own start, then age": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+19.43,
+16.92,
+22.11
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states + scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.71,
+39.72,
+49.55
+],
+"called_by_monitor": [
+0.8378,
+0.7432,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states + scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.22,
+29.86,
+38.59
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states + scaled own start, then age": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+20.17,
+17.62,
+22.83
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states at the lead time": {
+"fail": [
+0.3784,
+0.2703,
+0.4865
+],
+"never": [
+0.2432,
+0.1486,
+0.3378
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+10.37,
+6.83,
+14.32
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|states slack": {
+"fail": [
+0.2973,
+0.2024,
+0.4054
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+23.44,
+20.15,
+26.94
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|states slack + check own start": {
+"fail": [
+0.0405,
+0.0,
+0.0946
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+20.87,
+18.25,
+23.67
+],
+"called_by_monitor": [
+0.2973,
+0.2027,
+0.3919
+],
+"engines": 74
+},
+"10|0.1|states slack + mahalanobis own start": {
+"fail": [
+0.0405,
+0.0,
+0.0946
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.25,
+28.07,
+36.57
+],
+"called_by_monitor": [
+0.7432,
+0.6351,
+0.8378
+],
+"engines": 74
+},
+"10|0.1|states slack + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.25,
+26.15,
+34.55
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|states slack + scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.26,
+29.99,
+38.58
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|states slack with check own start": {
+"fail": [
+0.0405,
+0.0,
+0.0946
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+20.52,
+17.93,
+23.33
+],
+"called_by_monitor": [
+0.2973,
+0.2027,
+0.3919
+],
+"engines": 74
+},
+"10|0.1|states slack with mahalanobis own start": {
+"fail": [
+0.0405,
+0.0,
+0.0946
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.97,
+27.69,
+36.36
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states slack with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.25,
+26.15,
+34.55
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|states slack with scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.26,
+29.99,
+38.58
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|states small slack": {
+"fail": [
+0.3243,
+0.2162,
+0.4324
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+23.0,
+19.91,
+26.21
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|states with check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+27.86,
+23.88,
+31.89
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"10|0.1|states with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+18.93,
+16.55,
+21.5
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"10|0.1|states with mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+43.83,
+38.84,
+48.66
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states with mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+32.06,
+27.74,
+36.53
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.1|states with residual": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.83,
+39.01,
+48.42
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.1|states with residual own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.18,
+26.0,
+34.65
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states with scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.71,
+39.72,
+49.55
+],
+"called_by_monitor": [
+0.8378,
+0.7432,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|states with scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.22,
+29.86,
+38.59
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees": {
+"fail": [
+0.4054,
+0.2973,
+0.5135
+],
+"never": [
+0.3378,
+0.2297,
+0.4459
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+12.45,
+10.52,
+14.39
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|trees + check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+24.26,
+20.12,
+28.56
+],
+"called_by_monitor": [
+0.7432,
+0.6486,
+0.8378
+],
+"engines": 74
+},
+"10|0.1|trees + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+14.59,
+12.9,
+16.3
+],
+"called_by_monitor": [
+0.7027,
+0.5946,
+0.8108
+],
+"engines": 74
+},
+"10|0.1|trees + mahalanobis": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+42.72,
+37.69,
+47.63
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|trees + mahalanobis own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.22,
+26.9,
+35.74
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.1|trees + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.47,
+38.71,
+48.07
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"10|0.1|trees + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.03,
+25.89,
+34.44
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees + scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.37,
+39.38,
+49.28
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees + scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.0,
+29.7,
+38.41
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees at the lead time": {
+"fail": [
+0.5405,
+0.4324,
+0.6486
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.1216,
+"unused": [
+5.68,
+4.19,
+7.41
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|trees slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.2838,
+0.1892,
+0.3919
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+13.11,
+10.89,
+15.33
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|trees small slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.2973,
+0.2027,
+0.4054
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+12.36,
+10.2,
+14.54
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.1|trees with check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+24.26,
+20.12,
+28.56
+],
+"called_by_monitor": [
+0.7432,
+0.6486,
+0.8378
+],
+"engines": 74
+},
+"10|0.1|trees with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+14.59,
+12.9,
+16.3
+],
+"called_by_monitor": [
+0.7027,
+0.5946,
+0.8108
+],
+"engines": 74
+},
+"10|0.1|trees with mahalanobis": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+42.72,
+37.69,
+47.63
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"10|0.1|trees with mahalanobis own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.22,
+26.9,
+35.74
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.1|trees with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.47,
+38.71,
+48.07
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"10|0.1|trees with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.03,
+25.89,
+34.44
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees with scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.37,
+39.38,
+49.28
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.1|trees with scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.0,
+29.7,
+38.41
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.2|age": {
+"fail": [
+0.1757,
+0.0946,
+0.2703
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+14.8,
+12.43,
+17.25
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|chosen of three": {
+"fail": [
+0.4459,
+0.3243,
+0.5541
+],
+"never": [
+0.1216,
+0.0541,
+0.2027
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+24.32,
+18.53,
+30.41
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|chosen of two": {
+"fail": [
+0.4324,
+0.3243,
+0.5405
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+26.93,
+21.85,
+32.21
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|mean": {
+"fail": [
+0.4865,
+0.3784,
+0.5946
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.1081,
+"unused": [
+15.08,
+12.95,
+17.16
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|mean slack": {
+"fail": [
+0.4054,
+0.2838,
+0.5135
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+15.84,
+13.11,
+18.6
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|mean small slack": {
+"fail": [
+0.4324,
+0.3108,
+0.5405
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+15.05,
+12.5,
+17.56
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|plane": {
+"fail": [
+0.4459,
+0.3378,
+0.5541
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+26.1,
+20.68,
+31.71
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|plane slack": {
+"fail": [
+0.2973,
+0.1892,
+0.4054
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+30.63,
+25.57,
+35.67
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|plane small slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+29.28,
+23.93,
+34.63
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|states": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+18.52,
+15.5,
+21.7
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|states + check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+27.5,
+23.42,
+31.63
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"10|0.2|states + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+17.87,
+15.52,
+20.42
+],
+"called_by_monitor": [
+0.5946,
+0.4865,
+0.7027
+],
+"engines": 74
+},
+"10|0.2|states + mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+43.51,
+38.39,
+48.45
+],
+"called_by_monitor": [
+0.7703,
+0.6757,
+0.8649
+],
+"engines": 74
+},
+"10|0.2|states + mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.73,
+27.34,
+36.29
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"10|0.2|states + residual": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.6,
+38.67,
+48.28
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|states + residual own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+29.92,
+25.66,
+34.43
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9193
+],
+"engines": 74
+},
+"10|0.2|states + scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.43,
+39.34,
+49.38
+],
+"called_by_monitor": [
+0.8378,
+0.7432,
+0.9189
+],
+"engines": 74
+},
+"10|0.2|states + scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.99,
+29.53,
+38.42
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9193
+],
+"engines": 74
+},
+"10|0.2|states slack": {
+"fail": [
+0.3243,
+0.2162,
+0.4324
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+20.22,
+17.23,
+23.42
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|states small slack": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+19.54,
+16.49,
+22.76
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|states with check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+27.19,
+23.03,
+31.33
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"10|0.2|states with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+17.56,
+15.17,
+20.15
+],
+"called_by_monitor": [
+0.5946,
+0.4865,
+0.7027
+],
+"engines": 74
+},
+"10|0.2|states with mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+43.3,
+38.07,
+48.31
+],
+"called_by_monitor": [
+0.7838,
+0.6892,
+0.8784
+],
+"engines": 74
+},
+"10|0.2|states with mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+31.51,
+27.01,
+36.1
+],
+"called_by_monitor": [
+0.7703,
+0.6757,
+0.8649
+],
+"engines": 74
+},
+"10|0.2|states with residual": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.6,
+38.67,
+48.28
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|states with residual own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+29.92,
+25.66,
+34.43
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9193
+],
+"engines": 74
+},
+"10|0.2|states with scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+44.24,
+39.12,
+49.26
+],
+"called_by_monitor": [
+0.8378,
+0.7432,
+0.9189
+],
+"engines": 74
+},
+"10|0.2|states with scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.99,
+29.53,
+38.42
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9193
+],
+"engines": 74
+},
+"10|0.2|trees": {
+"fail": [
+0.4189,
+0.3108,
+0.527
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+9.05,
+7.36,
+10.77
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|trees + check": {
+"fail": [
+0.0676,
+0.0135,
+0.1351
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+23.9,
+19.6,
+28.24
+],
+"called_by_monitor": [
+0.7432,
+0.6486,
+0.8378
+],
+"engines": 74
+},
+"10|0.2|trees + check own start": {
+"fail": [
+0.0676,
+0.0135,
+0.1351
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+14.07,
+12.29,
+15.89
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"10|0.2|trees + mahalanobis": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+42.14,
+36.89,
+47.24
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.2|trees + mahalanobis own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+30.64,
+26.18,
+35.31
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.2|trees + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.97,
+38.03,
+47.77
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|trees + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+29.48,
+25.22,
+34.03
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|trees + scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.79,
+38.58,
+48.86
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.2|trees + scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.48,
+29.04,
+38.05
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|trees slack": {
+"fail": [
+0.4054,
+0.2973,
+0.5135
+],
+"never": [
+0.2973,
+0.2027,
+0.4054
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+11.61,
+9.83,
+13.44
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|trees small slack": {
+"fail": [
+0.4054,
+0.2973,
+0.5135
+],
+"never": [
+0.3378,
+0.2297,
+0.4459
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+10.0,
+8.35,
+11.67
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"10|0.2|trees with check": {
+"fail": [
+0.0676,
+0.0135,
+0.1351
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+23.9,
+19.6,
+28.24
+],
+"called_by_monitor": [
+0.7432,
+0.6486,
+0.8378
+],
+"engines": 74
+},
+"10|0.2|trees with check own start": {
+"fail": [
+0.0676,
+0.0135,
+0.1351
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+14.07,
+12.29,
+15.89
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"10|0.2|trees with mahalanobis": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+42.14,
+36.89,
+47.24
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.2|trees with mahalanobis own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+30.64,
+26.18,
+35.31
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"10|0.2|trees with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.97,
+38.03,
+47.77
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|trees with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+29.48,
+25.22,
+34.03
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"10|0.2|trees with scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.79,
+38.58,
+48.86
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"10|0.2|trees with scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.48,
+29.04,
+38.05
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|age": {
+"fail": [
+0.1081,
+0.0405,
+0.1892
+],
+"never": [
+0.0405,
+0.0,
+0.0946
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+16.55,
+14.12,
+19.01
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|chosen of three": {
+"fail": [
+0.2297,
+0.1351,
+0.3243
+],
+"never": [
+0.1351,
+0.0676,
+0.2162
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+16.98,
+14.31,
+19.94
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|chosen of two": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.1351,
+0.0676,
+0.2162
+],
+"late_by_at_most_two": 0.1486,
+"unused": [
+23.98,
+18.72,
+29.7
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|mean": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.2568,
+0.1622,
+0.3514
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+13.34,
+11.08,
+15.64
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|mean at the lead time": {
+"fail": [
+0.8514,
+0.7703,
+0.9189
+],
+"never": [
+0.7432,
+0.6483,
+0.8378
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+5.27,
+3.7,
+6.7
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|mean slack": {
+"fail": [
+0.3378,
+0.2297,
+0.4459
+],
+"never": [
+0.2162,
+0.1348,
+0.3108
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+15.37,
+12.82,
+17.84
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|mean small slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.2432,
+0.1486,
+0.3378
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+14.62,
+12.24,
+17.07
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|plane": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.1486,
+0.0676,
+0.2297
+],
+"late_by_at_most_two": 0.1486,
+"unused": [
+23.68,
+18.2,
+29.55
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|plane at the lead time": {
+"fail": [
+0.527,
+0.4189,
+0.6351
+],
+"never": [
+0.2162,
+0.1216,
+0.3108
+],
+"late_by_at_most_two": 0.1757,
+"unused": [
+15.17,
+10.47,
+20.11
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|plane slack": {
+"fail": [
+0.2162,
+0.1216,
+0.3108
+],
+"never": [
+0.1081,
+0.0405,
+0.1892
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+29.53,
+24.12,
+35.15
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|plane small slack": {
+"fail": [
+0.2703,
+0.1757,
+0.3784
+],
+"never": [
+0.1351,
+0.0676,
+0.2162
+],
+"late_by_at_most_two": 0.0946,
+"unused": [
+28.48,
+22.95,
+34.28
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|states": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2432,
+0.1486,
+0.3378
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+20.02,
+17.14,
+23.12
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|states + check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+22.46,
+19.74,
+25.34
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.1|states + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+17.83,
+15.66,
+20.21
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"5|0.1|states + check own start, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+17.31,
+15.06,
+19.78
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"5|0.1|states + check, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+17.83,
+15.58,
+20.25
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.1|states + mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+44.74,
+39.3,
+50.03
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"5|0.1|states + mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+32.67,
+28.28,
+37.36
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.1|states + mahalanobis own start, then age": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+19.06,
+16.7,
+21.53
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.1|states + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+47.11,
+41.96,
+52.08
+],
+"called_by_monitor": [
+0.8784,
+0.7973,
+0.9459
+],
+"engines": 74
+},
+"5|0.1|states + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.79,
+28.37,
+37.43
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|states + residual own start, then age": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+18.19,
+15.92,
+20.68
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|states + scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.35,
+39.07,
+49.57
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|states + scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+34.82,
+30.19,
+39.61
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"5|0.1|states + scaled own start, then age": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+18.82,
+16.44,
+21.33
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"5|0.1|states at the lead time": {
+"fail": [
+0.6757,
+0.5676,
+0.7838
+],
+"never": [
+0.6216,
+0.5135,
+0.7297
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+17.58,
+11.36,
+24.22
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|states slack": {
+"fail": [
+0.3378,
+0.2297,
+0.4459
+],
+"never": [
+0.2027,
+0.1216,
+0.2973
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+22.16,
+19.09,
+25.4
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|states slack + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+19.46,
+17.09,
+22.01
+],
+"called_by_monitor": [
+0.2973,
+0.2027,
+0.3919
+],
+"engines": 74
+},
+"5|0.1|states slack + mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+32.99,
+28.67,
+37.58
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.1|states slack + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.01,
+28.64,
+37.62
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|states slack + scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+35.06,
+30.51,
+39.82
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|states slack with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+19.41,
+17.03,
+21.99
+],
+"called_by_monitor": [
+0.2973,
+0.2027,
+0.3919
+],
+"engines": 74
+},
+"5|0.1|states slack with mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+32.94,
+28.62,
+37.54
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.1|states slack with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.01,
+28.64,
+37.62
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|states slack with scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0,
+0.0,
+0.0
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+35.06,
+30.51,
+39.82
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|states small slack": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2297,
+0.1351,
+0.3243
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+21.25,
+18.38,
+24.32
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|states with check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+22.36,
+19.65,
+25.23
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.1|states with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+17.73,
+15.58,
+20.11
+],
+"called_by_monitor": [
+0.3919,
+0.2838,
+0.5
+],
+"engines": 74
+},
+"5|0.1|states with mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+44.7,
+39.24,
+50.0
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"5|0.1|states with mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0405,
+"unused": [
+32.61,
+28.19,
+37.31
+],
+"called_by_monitor": [
+0.7432,
+0.6351,
+0.8378
+],
+"engines": 74
+},
+"5|0.1|states with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+47.11,
+41.96,
+52.08
+],
+"called_by_monitor": [
+0.8784,
+0.7973,
+0.9459
+],
+"engines": 74
+},
+"5|0.1|states with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.79,
+28.37,
+37.43
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|states with scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.35,
+39.07,
+49.57
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|states with scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+34.82,
+30.19,
+39.61
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"5|0.1|trees": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+10.06,
+8.48,
+11.75
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|trees + check": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+17.94,
+15.39,
+20.61
+],
+"called_by_monitor": [
+0.7162,
+0.6081,
+0.8108
+],
+"engines": 74
+},
+"5|0.1|trees + check own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+13.04,
+11.7,
+14.39
+],
+"called_by_monitor": [
+0.6892,
+0.5811,
+0.7973
+],
+"engines": 74
+},
+"5|0.1|trees + mahalanobis": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.62,
+37.07,
+48.16
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|trees + mahalanobis own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.97,
+26.4,
+35.78
+],
+"called_by_monitor": [
+0.7973,
+0.7027,
+0.8784
+],
+"engines": 74
+},
+"5|0.1|trees + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+47.19,
+42.05,
+52.12
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|trees + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.85,
+28.46,
+37.47
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|trees + scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.78,
+38.48,
+49.03
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.1|trees + scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.32,
+29.68,
+39.12
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.1|trees at the lead time": {
+"fail": [
+0.6351,
+0.527,
+0.7432
+],
+"never": [
+0.4324,
+0.3243,
+0.5405
+],
+"late_by_at_most_two": 0.1081,
+"unused": [
+5.85,
+4.36,
+7.65
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|trees slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+12.15,
+10.56,
+13.81
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|trees small slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+10.85,
+9.3,
+12.54
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.1|trees with check": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+17.94,
+15.39,
+20.61
+],
+"called_by_monitor": [
+0.7162,
+0.6081,
+0.8108
+],
+"engines": 74
+},
+"5|0.1|trees with check own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+13.04,
+11.7,
+14.39
+],
+"called_by_monitor": [
+0.6892,
+0.5811,
+0.7973
+],
+"engines": 74
+},
+"5|0.1|trees with mahalanobis": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.62,
+37.07,
+48.16
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.1|trees with mahalanobis own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.97,
+26.4,
+35.78
+],
+"called_by_monitor": [
+0.7973,
+0.7027,
+0.8784
+],
+"engines": 74
+},
+"5|0.1|trees with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+47.19,
+42.05,
+52.12
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|trees with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.85,
+28.46,
+37.47
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.1|trees with scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.6,
+38.23,
+48.9
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.1|trees with scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.14,
+29.43,
+39.01
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.2|age": {
+"fail": [
+0.1757,
+0.0946,
+0.2703
+],
+"never": [
+0.0811,
+0.027,
+0.1486
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+14.8,
+12.43,
+17.25
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|chosen of three": {
+"fail": [
+0.2568,
+0.1622,
+0.3514
+],
+"never": [
+0.1892,
+0.1081,
+0.2838
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+13.65,
+10.76,
+16.93
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|chosen of two": {
+"fail": [
+0.2432,
+0.1486,
+0.3378
+],
+"never": [
+0.1757,
+0.0946,
+0.2568
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+14.0,
+11.17,
+17.21
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|mean": {
+"fail": [
+0.5,
+0.3784,
+0.6081
+],
+"never": [
+0.3243,
+0.2162,
+0.4324
+],
+"late_by_at_most_two": 0.0541,
+"unused": [
+7.43,
+6.24,
+8.63
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|mean slack": {
+"fail": [
+0.4459,
+0.3243,
+0.5541
+],
+"never": [
+0.2838,
+0.1892,
+0.3919
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+11.56,
+9.81,
+13.26
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|mean small slack": {
+"fail": [
+0.473,
+0.3514,
+0.5811
+],
+"never": [
+0.2973,
+0.2027,
+0.4054
+],
+"late_by_at_most_two": 0.0676,
+"unused": [
+9.56,
+8.15,
+10.9
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|plane": {
+"fail": [
+0.4595,
+0.3514,
+0.5676
+],
+"never": [
+0.1892,
+0.1081,
+0.2838
+],
+"late_by_at_most_two": 0.1622,
+"unused": [
+19.68,
+14.93,
+25.03
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|plane slack": {
+"fail": [
+0.4324,
+0.3243,
+0.5405
+],
+"never": [
+0.1622,
+0.0811,
+0.2432
+],
+"late_by_at_most_two": 0.1892,
+"unused": [
+21.05,
+15.95,
+26.74
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|plane small slack": {
+"fail": [
+0.4459,
+0.3378,
+0.5541
+],
+"never": [
+0.1757,
+0.0946,
+0.2568
+],
+"late_by_at_most_two": 0.1757,
+"unused": [
+19.56,
+14.85,
+24.83
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|states": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2973,
+0.2027,
+0.4054
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+13.33,
+10.07,
+16.98
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|states + check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0405,
+0.0,
+0.0946
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+22.1,
+19.32,
+25.0
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.2|states + check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0405,
+0.0,
+0.0946
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+17.11,
+14.94,
+19.51
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.2|states + mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.46,
+38.84,
+49.85
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"5|0.2|states + mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+32.37,
+27.88,
+37.12
+],
+"called_by_monitor": [
+0.7432,
+0.6351,
+0.8378
+],
+"engines": 74
+},
+"5|0.2|states + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+46.89,
+41.65,
+51.95
+],
+"called_by_monitor": [
+0.8784,
+0.7973,
+0.9459
+],
+"engines": 74
+},
+"5|0.2|states + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.58,
+28.1,
+37.26
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|states + scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.07,
+38.69,
+49.42
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|states + scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+34.56,
+29.83,
+39.39
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"5|0.2|states slack": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2568,
+0.1622,
+0.3514
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+17.31,
+14.37,
+20.63
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|states small slack": {
+"fail": [
+0.3514,
+0.2432,
+0.4595
+],
+"never": [
+0.2703,
+0.1757,
+0.3649
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+15.33,
+12.27,
+18.73
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|states with check": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0405,
+0.0,
+0.0946
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+22.06,
+19.26,
+24.97
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.2|states with check own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0405,
+0.0,
+0.0946
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+17.07,
+14.88,
+19.47
+],
+"called_by_monitor": [
+0.6216,
+0.5135,
+0.7297
+],
+"engines": 74
+},
+"5|0.2|states with mahalanobis": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.43,
+38.82,
+49.83
+],
+"called_by_monitor": [
+0.7568,
+0.6622,
+0.8514
+],
+"engines": 74
+},
+"5|0.2|states with mahalanobis own start": {
+"fail": [
+0.0541,
+0.0135,
+0.1081
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.027,
+"unused": [
+32.34,
+27.84,
+37.09
+],
+"called_by_monitor": [
+0.7432,
+0.6351,
+0.8378
+],
+"engines": 74
+},
+"5|0.2|states with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+46.89,
+41.65,
+51.95
+],
+"called_by_monitor": [
+0.8784,
+0.7973,
+0.9459
+],
+"engines": 74
+},
+"5|0.2|states with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.58,
+28.1,
+37.26
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|states with scaled": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+44.07,
+38.69,
+49.42
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|states with scaled own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+34.56,
+29.83,
+39.39
+],
+"called_by_monitor": [
+0.8243,
+0.7297,
+0.9054
+],
+"engines": 74
+},
+"5|0.2|trees": {
+"fail": [
+0.3784,
+0.2703,
+0.4865
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+7.3,
+5.86,
+8.89
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|trees + check": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+17.39,
+14.7,
+20.17
+],
+"called_by_monitor": [
+0.7162,
+0.6081,
+0.8108
+],
+"engines": 74
+},
+"5|0.2|trees + check own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+12.47,
+11.01,
+13.93
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.2|trees + mahalanobis": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.29,
+36.65,
+47.92
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|trees + mahalanobis own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.64,
+25.96,
+35.54
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|trees + residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+46.92,
+41.65,
+51.93
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|trees + residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.58,
+28.11,
+37.24
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|trees + scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.48,
+38.07,
+48.84
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.2|trees + scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+34.01,
+29.27,
+38.92
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.2|trees slack": {
+"fail": [
+0.3649,
+0.2568,
+0.473
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+9.72,
+8.15,
+11.42
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|trees small slack": {
+"fail": [
+0.3784,
+0.2703,
+0.4865
+],
+"never": [
+0.3514,
+0.2432,
+0.4595
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+8.37,
+6.88,
+10.0
+],
+"called_by_monitor": [
+0.0,
+0.0,
+0.0
+],
+"engines": 74
+},
+"5|0.2|trees with check": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+17.39,
+14.7,
+20.17
+],
+"called_by_monitor": [
+0.7162,
+0.6081,
+0.8108
+],
+"engines": 74
+},
+"5|0.2|trees with check own start": {
+"fail": [
+0.027,
+0.0,
+0.0676
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0135,
+"unused": [
+12.47,
+11.01,
+13.93
+],
+"called_by_monitor": [
+0.7297,
+0.6216,
+0.8243
+],
+"engines": 74
+},
+"5|0.2|trees with mahalanobis": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+42.29,
+36.65,
+47.92
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|trees with mahalanobis own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+30.64,
+25.96,
+35.54
+],
+"called_by_monitor": [
+0.8108,
+0.7162,
+0.8919
+],
+"engines": 74
+},
+"5|0.2|trees with residual": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+46.92,
+41.65,
+51.93
+],
+"called_by_monitor": [
+0.8514,
+0.7703,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|trees with residual own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+32.58,
+28.11,
+37.24
+],
+"called_by_monitor": [
+0.8649,
+0.7838,
+0.9324
+],
+"engines": 74
+},
+"5|0.2|trees with scaled": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+43.45,
+38.04,
+48.82
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+},
+"5|0.2|trees with scaled own start": {
+"fail": [
+0.0135,
+0.0,
+0.0405
+],
+"never": [
+0.0135,
+0.0,
+0.0405
+],
+"late_by_at_most_two": 0.0,
+"unused": [
+33.99,
+29.24,
+38.89
+],
+"called_by_monitor": [
+0.8378,
+0.7568,
+0.9189
+],
+"engines": 74
+}
+},
+"A_error": {
+"plane": 11.022,
+"mean": 9.252,
+"states": 9.328,
+"trees": 8.383
+},
+"B_error": {
+"plane": 35.993,
+"mean": 23.866,
+"states": 25.432,
+"trees": 13.514
+},
+"A_own": {
+"plane": 2,
+"mean": 48
+},
+"B_own": [
+"mean",
+"mean",
+"plane",
+"mean",
+"mean",
+"plane",
+"plane"
+],
+"splits_A": 50,
+"B_by_file": {
+"DS06": {
+"5|0.1|plane": {
+"fail": 0.5,
+"never": 0.3,
+"unused": 14.4,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|mean": {
+"fail": 1.0,
+"never": 0.8,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states": {
+"fail": 1.0,
+"never": 0.8,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states slack": {
+"fail": 1.0,
+"never": 0.7,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|age": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 16.7,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + check own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 12.6,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 24.3,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 24.3,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|trees": {
+"fail": 1.0,
+"never": 0.9,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+}
+},
+"DS02": {
+"5|0.1|plane": {
+"fail": 0.3333,
+"never": 0.0,
+"unused": 27.5,
+"flagged": 0.0,
+"judged": 9
+},
+"5|0.1|mean": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 19.56,
+"flagged": 0.0,
+"judged": 9
+},
+"5|0.1|states": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 19.56,
+"flagged": 0.0,
+"judged": 9
+},
+"5|0.1|states slack": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 22.89,
+"flagged": 0.0,
+"judged": 9
+},
+"5|0.1|age": {
+"fail": 0.3333,
+"never": 0.1111,
+"unused": 9.67,
+"flagged": 0.0,
+"judged": 9
+},
+"5|0.1|states + check own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 20.0,
+"flagged": 0.3333,
+"judged": 9
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 42.44,
+"flagged": 1.0,
+"judged": 9
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 42.44,
+"flagged": 1.0,
+"judged": 9
+},
+"5|0.1|trees": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 12.89,
+"flagged": 0.0,
+"judged": 9
+}
+},
+"DS01": {
+"5|0.1|plane": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states slack": {
+"fail": 0.1,
+"never": 0.0,
+"unused": 11.89,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|age": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 22.4,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + check own start": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|mean": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 12.8,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|trees": {
+"fail": 0.1,
+"never": 0.1,
+"unused": 10.0,
+"flagged": 0.0,
+"judged": 10
+}
+},
+"DS03": {
+"5|0.1|plane": {
+"fail": 0.4,
+"never": 0.0,
+"unused": 36.67,
+"flagged": 0.0,
+"judged": 15
+},
+"5|0.1|mean": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 19.0,
+"flagged": 0.0,
+"judged": 15
+},
+"5|0.1|states": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 19.0,
+"flagged": 0.0,
+"judged": 15
+},
+"5|0.1|states slack": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 22.33,
+"flagged": 0.0,
+"judged": 15
+},
+"5|0.1|age": {
+"fail": 0.2667,
+"never": 0.1333,
+"unused": 10.55,
+"flagged": 0.0,
+"judged": 15
+},
+"5|0.1|states + check own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 19.47,
+"flagged": 0.2667,
+"judged": 15
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 45.07,
+"flagged": 1.0,
+"judged": 15
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 45.07,
+"flagged": 1.0,
+"judged": 15
+},
+"5|0.1|trees": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 13.07,
+"flagged": 0.0,
+"judged": 15
+}
+},
+"DS05": {
+"5|0.1|plane": {
+"fail": 0.7,
+"never": 0.6,
+"unused": 15.33,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|mean": {
+"fail": 1.0,
+"never": 0.8,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states": {
+"fail": 1.0,
+"never": 0.8,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states slack": {
+"fail": 0.9,
+"never": 0.7,
+"unused": 0.0,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|age": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 18.8,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + check own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 13.0,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 26.4,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 26.4,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|trees": {
+"fail": 1.0,
+"never": 1.0,
+"unused": null,
+"flagged": 0.0,
+"judged": 10
+}
+},
+"DS04": {
+"5|0.1|plane": {
+"fail": 0.2,
+"never": 0.1,
+"unused": 36.5,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states": {
+"fail": 0.2,
+"never": 0.1,
+"unused": 36.5,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states slack": {
+"fail": 0.2,
+"never": 0.1,
+"unused": 39.38,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|age": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 20.6,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + check own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 31.2,
+"flagged": 0.2,
+"judged": 10
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 69.6,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 69.6,
+"flagged": 1.0,
+"judged": 10
+},
+"5|0.1|mean": {
+"fail": 0.5,
+"never": 0.3,
+"unused": 3.2,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|trees": {
+"fail": 0.6,
+"never": 0.6,
+"unused": 2.75,
+"flagged": 0.0,
+"judged": 10
+}
+},
+"DS07": {
+"5|0.1|plane": {
+"fail": 0.3,
+"never": 0.0,
+"unused": 16.86,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states": {
+"fail": 0.3,
+"never": 0.0,
+"unused": 16.86,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states slack": {
+"fail": 0.3,
+"never": 0.0,
+"unused": 17.57,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|age": {
+"fail": 0.1,
+"never": 0.0,
+"unused": 14.78,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + check own start": {
+"fail": 0.3,
+"never": 0.0,
+"unused": 16.86,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|states + scaled own start": {
+"fail": 0.1,
+"never": 0.0,
+"unused": 17.33,
+"flagged": 0.7,
+"judged": 10
+},
+"5|0.1|states with scaled own start": {
+"fail": 0.1,
+"never": 0.0,
+"unused": 17.33,
+"flagged": 0.7,
+"judged": 10
+},
+"5|0.1|mean": {
+"fail": 0.2,
+"never": 0.0,
+"unused": 2.75,
+"flagged": 0.0,
+"judged": 10
+},
+"5|0.1|trees": {
+"fail": 0.0,
+"never": 0.0,
+"unused": 6.0,
+"flagged": 0.0,
+"judged": 10
+}
+}
+},
+"A_monitor_calls": {
+"check": {
+"before_onset": 0.0,
+"called_in_time": 0.044
+},
+"check own start": {
+"before_onset": 0.0,
+"called_in_time": 0.044
+},
+"scaled": {
+"before_onset": 0.0004,
+"called_in_time": 0.0759
+},
+"scaled own start": {
+"before_onset": 0.0,
+"called_in_time": 0.0752
+},
+"mahalanobis": {
+"before_onset": 0.0,
+"called_in_time": 0.0309
+},
+"mahalanobis own start": {
+"before_onset": 0.0,
+"called_in_time": 0.0278
+},
+"residual": {
+"before_onset": 0.0082,
+"called_in_time": 0.0357
+},
+"residual own start": {
+"before_onset": 0.0026,
+"called_in_time": 0.0295
+}
+},
+"A_first_calls_by_flight_class": {
+"1": {
+"check own start": 0.0079,
+"scaled own start": 0.044
+},
+"2": {
+"check own start": 0.0133,
+"scaled own start": 0.0422
+},
+"3": {
+"check own start": 0.0022,
+"scaled own start": 0.0109
+}
+},
+"B_calls": {
+"check own start": {
+"engines": 74,
+"called_before_onset": 0,
+"not_in_time": 17,
+"flights_from_onset_to_call": [
+27.0,
+36.0,
+40.0
+]
+},
+"scaled own start": {
+"engines": 74,
+"called_before_onset": 20,
+"not_in_time": 10,
+"flights_from_onset_to_call": [
+8.0,
+23.0,
+28.0
+]
+},
+"check": {
+"engines": 74,
+"called_before_onset": 2,
+"not_in_time": 16,
+"flights_from_onset_to_call": [
+18.8,
+31.5,
+38.0
+]
+},
+"mahalanobis own start": {
+"engines": 74,
+"called_before_onset": 16,
+"not_in_time": 14,
+"flights_from_onset_to_call": [
+11.8,
+23.0,
+27.2
+]
+},
+"residual own start": {
+"engines": 74,
+"called_before_onset": 15,
+"not_in_time": 9,
+"flights_from_onset_to_call": [
+7.2,
+23.0,
+29.0
+]
+}
+},
+"replayed_loss_and_loss": {
+"states": [
+[
+6.3,
+6.5
+],
+[
+4.2,
+4.2
+],
+[
+6.8,
+7.0
+],
+[
+5.3,
+5.4
+]
+],
+"plane": [
+[
+8.0,
+8.3
+],
+[
+4.7,
+5.0
+],
+[
+8.5,
+8.9
+],
+[
+5.4,
+5.6
+]
+],
+"mean": [
+[
+6.2,
+6.4
+],
+[
+4.2,
+4.3
+],
+[
+6.8,
+6.9
+],
+[
+5.3,
+5.4
+]
+],
+"trees": [
+[
+7.1,
+7.2
+],
+[
+4.9,
+4.7
+],
+[
+7.8,
+7.8
+],
+[
+4.7,
+4.4
+]
+],
+"age": []
+},
+"S6": [
+{
+"predictor": "plane",
+"lead": 5,
+"level": 0.1,
+"replayed": 7.99,
+"measured": 8.29,
+"near": true
+},
+{
+"predictor": "plane",
+"lead": 5,
+"level": 0.2,
+"replayed": 4.75,
+"measured": 5.0,
+"near": true
+},
+{
+"predictor": "plane",
+"lead": 10,
+"level": 0.1,
+"replayed": 8.45,
+"measured": 8.95,
+"near": true
+},
+{
+"predictor": "plane",
+"lead": 10,
+"level": 0.2,
+"replayed": 5.39,
+"measured": 5.6,
+"near": true
+},
+{
+"predictor": "mean",
+"lead": 5,
+"level": 0.1,
+"replayed": 6.24,
+"measured": 6.42,
+"near": true
+},
+{
+"predictor": "mean",
+"lead": 5,
+"level": 0.2,
+"replayed": 4.21,
+"measured": 4.27,
+"near": true
+},
+{
+"predictor": "mean",
+"lead": 10,
+"level": 0.1,
+"replayed": 6.78,
+"measured": 6.86,
+"near": true
+},
+{
+"predictor": "mean",
+"lead": 10,
+"level": 0.2,
+"replayed": 5.32,
+"measured": 5.38,
+"near": true
+},
+{
+"predictor": "trees",
+"lead": 5,
+"level": 0.1,
+"replayed": 7.1,
+"measured": 7.24,
+"near": true
+},
+{
+"predictor": "trees",
+"lead": 5,
+"level": 0.2,
+"replayed": 4.91,
+"measured": 4.69,
+"near": true
+},
+{
+"predictor": "trees",
+"lead": 10,
+"level": 0.1,
+"replayed": 7.82,
+"measured": 7.78,
+"near": true
+},
+{
+"predictor": "trees",
+"lead": 10,
+"level": 0.2,
+"replayed": 4.68,
+"measured": 4.41,
+"near": true
+}
+],
+"S7": {
+"splits": 10,
+"unused_and_failed": {
+"5|0.1": {
+"plane": [
+9.09,
+0.094
+],
+"mean": [
+6.49,
+0.086
+],
+"trees": [
+7.24,
+0.098
+],
+"chosen of three": [
+5.73,
+0.098
+]
+},
+"5|0.2": {
+"plane": [
+4.6,
+0.214
+],
+"mean": [
+3.86,
+0.182
+],
+"trees": [
+4.69,
+0.156
+],
+"chosen of three": [
+3.62,
+0.194
+]
+},
+"10|0.1": {
+"plane": [
+8.97,
+0.09
+],
+"mean": [
+6.76,
+0.092
+],
+"trees": [
+7.78,
+0.06
+],
+"chosen of three": [
+6.04,
+0.108
+]
+},
+"10|0.2": {
+"plane": [
+5.32,
+0.192
+],
+"mean": [
+5.06,
+0.216
+],
+"trees": [
+4.41,
+0.166
+],
+"chosen of three": [
+4.11,
+0.2
+]
+}
+}
+}
+},
+"verdicts": {
+"A level": {
+"verdict": "PASS",
+"text": "random halves, share not replaced in time: L 5, level 0.1: [0.1001, 0.0589, 0.1472], unused [6.5, 5.82, 7.21], L 5, level 0.2: [0.1935, 0.1396, 0.2518], unused [4.28, 3.7, 4.93], L 10, level 0.1: [0.0974, 0.0616, 0.1369], unused [7.01, 6.21, 7.87], L 10, level 0.2: [0.1981, 0.1407, 0.2587], unused [5.46, 4.73, 6.24]"
+},
+"A needless": {
+"verdict": "PASS",
+"text": "relative distance calls {'before_onset': 0.0, 'called_in_time': 0.044}; first called by it in the rule [0.0075, 0.0012, 0.0169]; all monitors {'check': {'before_onset': 0.0, 'called_in_time': 0.044}, 'check own start': {'before_onset': 0.0, 'called_in_time': 0.044}, 'scaled': {'before_onset': 0.0004, 'called_in_time': 0.0759}, 'scaled own start': {'before_onset': 0.0, 'called_in_time': 0.0752}, 'mahalanobis': {'before_onset': 0.0, 'called_in_time': 0.0309}, 'mahalanobis own start': {'before_onset': 0.0, 'called_in_time': 0.0278}, 'residual': {'before_onset': 0.0082, 'called_in_time': 0.0357}, 'residual own start': {'before_onset': 0.0026, 'called_in_time': 0.0295}}"
+},
+"B criterion": {
+"verdict": "PASS",
+"text": "unknown component, 74 engines, lead time 5, level 0.1: without a monitor [0.3514, 0.2432, 0.4595], with check own start [0.0541, 0.0135, 0.1081]; lead time 10: [0.3378, 0.2297, 0.4459], [0.0541, 0.0135, 0.1081]"
+},
+"B selected": {
+"verdict": "PASS",
+"text": "unknown component, 74 engines, lead time 5, level 0.1: without a monitor [0.3514, 0.2432, 0.4595], with scaled own start [0.027, 0.0, 0.0676]; lead time 10: [0.3378, 0.2297, 0.4459], [0.027, 0.0, 0.0676]"
+},
+"S4": {
+"verdict": "FAIL",
+"text": "unknown component: not in time 0.3514, never called 0.2432; slack of 2 flights leaves 0.3378"
+},
+"S5": {
+"verdict": "PASS",
+"text": "known components, calibrated together with scaled own start: level 0.1: [0.089, 0.0503, 0.1349], unused [6.54, 5.86, 7.27], level 0.2: [0.1788, 0.1275, 0.2356], unused [4.44, 3.83, 5.11]"
+},
+"replay": {
+"verdict": "INFO",
+"text": "loss of the past engines in the replay within 30 percent or 2 flights of the loss on new ones in 16 of 16 settings: {'states': [(6.3, 6.5), (4.2, 4.2), (6.8, 7.0), (5.3, 5.4)], 'plane': [(8.0, 8.3), (4.7, 5.0), (8.5, 8.9), (5.4, 5.6)], 'mean': [(6.2, 6.4), (4.2, 4.3), (6.8, 6.9), (5.3, 5.4)], 'trees': [(7.1, 7.2), (4.9, 4.7), (7.8, 7.8), (4.7, 4.4)], 'age': []}"
+},
+"S6": {
+"verdict": "PASS",
+"text": "replayed loss near the loss on new engines in 12 of 12 settings: plane L 5 0.1: 8.0 8.3, plane L 5 0.2: 4.7 5.0, plane L 10 0.1: 8.5 8.9, plane L 10 0.2: 5.4 5.6, mean L 5 0.1: 6.2 6.4, mean L 5 0.2: 4.2 4.3, mean L 10 0.1: 6.8 6.9, mean L 10 0.2: 5.3 5.4, trees L 5 0.1: 7.1 7.2, trees L 5 0.2: 4.9 4.7, trees L 10 0.1: 7.8 7.8, trees L 10 0.2: 4.7 4.4"
+},
+"S7": {
+"verdict": "PASS",
+"text": "predictor chosen by the replayed loss within 10 percent or 1 flight of the best in 4 of 4 settings, 10 splits: {'5|0.1': {'plane': (9.09, 0.094), 'mean': (6.49, 0.086), 'trees': (7.24, 0.098), 'chosen of three': (5.73, 0.098)}, '5|0.2': {'plane': (4.6, 0.214), 'mean': (3.86, 0.182), 'trees': (4.69, 0.156), 'chosen of three': (3.62, 0.194)}, '10|0.1': {'plane': (8.97, 0.09), 'mean': (6.76, 0.092), 'trees': (7.78, 0.06), 'chosen of three': (6.04, 0.108)}, '10|0.2': {'plane': (5.32, 0.192), 'mean': (5.06, 0.216), 'trees': (4.41, 0.166), 'chosen of three': (4.11, 0.2)}}"
+},
+"price of monitor": {
+"verdict": "INFO",
+"text": "unused flights in experiment A at lead time 5, level 0.1: states [6.5, 5.82, 7.21], states + check own start [6.48, 5.8, 7.19], states with check own start [6.44, 5.76, 7.15], states + scaled own start [6.67, 5.97, 7.4], states with scaled own start [6.54, 5.86, 7.27]"
+}
+}
+}

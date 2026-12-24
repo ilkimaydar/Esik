@@ -1,0 +1,31 @@
+fleet,share,engines,rule,unused,fail,fail_rare
+FD001+FD003,5.0,7,nearest states,4.68,11.28,55.56
+FD001+FD003,5.0,7,local linear fit (plane),4.56,11.28,66.67
+FD001+FD003,5.0,7,mean of the nearest states,5.73,7.01,33.33
+FD001+FD003,5.0,7,average of similar machines,14.12,8.54,0.0
+FD001+FD003,5.0,7,"whole machines, learned distance",6.97,6.1,100.0
+FD001+FD003,5.0,7,boosted trees,5.56,6.1,0.0
+FD001+FD003,10.0,20,nearest states,5.78,10.06,55.56
+FD001+FD003,10.0,20,local linear fit (plane),5.52,8.91,38.89
+FD001+FD003,10.0,20,mean of the nearest states,6.2,10.06,52.78
+FD001+FD003,10.0,20,average of similar machines,15.69,4.6,0.0
+FD001+FD003,10.0,20,"whole machines, learned distance",6.66,9.2,16.67
+FD001+FD003,10.0,20,boosted trees,7.67,9.2,16.67
+FD001+FD003,20.0,38,nearest states,6.37,5.87,22.37
+FD001+FD003,20.0,38,local linear fit (plane),6.37,5.87,22.37
+FD001+FD003,20.0,38,mean of the nearest states,6.05,10.97,23.68
+FD001+FD003,20.0,38,average of similar machines,12.23,17.35,5.56
+FD001+FD003,20.0,38,"whole machines, learned distance",5.72,12.24,11.11
+FD001+FD003,20.0,38,boosted trees,8.48,5.1,11.11
+FD002+FD004,5.0,30,nearest states,6.57,9.42,45.45
+FD002+FD004,5.0,30,local linear fit (plane),6.44,8.6,38.64
+FD002+FD004,5.0,30,mean of the nearest states,6.89,11.4,68.18
+FD002+FD004,5.0,30,average of similar machines,14.2,10.23,11.11
+FD002+FD004,5.0,30,"whole machines, learned distance",6.49,11.16,22.22
+FD002+FD004,5.0,30,boosted trees,6.76,8.84,22.22
+FD002+FD004,10.0,60,nearest states,7.2,10.24,37.11
+FD002+FD004,10.0,60,local linear fit (plane),7.22,9.69,37.11
+FD002+FD004,10.0,60,mean of the nearest states,7.26,10.35,30.93
+FD002+FD004,10.0,60,average of similar machines,14.99,11.01,8.33
+FD002+FD004,10.0,60,"whole machines, learned distance",6.8,9.69,16.67
+FD002+FD004,10.0,60,boosted trees,8.5,6.17,12.5

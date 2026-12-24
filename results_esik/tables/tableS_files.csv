@@ -1,0 +1,10 @@
+file,engines,components,none,monitor
+DS01,10,high-pressure turbine,10.0,10.0
+DS02,9,"high-pressure turbine, low-pressure turbine",0.0,0.0
+DS03,15,"high-pressure turbine, low-pressure turbine",0.0,0.0
+DS04,10,fan,20.0,0.0
+DS05,10,high-pressure compressor,100.0,0.0
+DS06,10,"high-pressure compressor, low-pressure compressor",100.0,0.0
+DS07,10,low-pressure turbine,30.0,10.0
+DS08a,15,all five,,
+DS08c,10,all five,,

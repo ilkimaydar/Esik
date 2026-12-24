@@ -1,0 +1,10 @@
+"""bboxx_files.py: the archives of the solar batteries (Aitio and Howey 2021), from the Oxford server only, sizes and SHA-256 as recorded when the files were first read"""
+import os, zipfile, loaders as L
+W = os.path.join(os.path.dirname(os.path.abspath(__file__)), "big"); ORA = "https://ora.ox.ac.uk/objects/uuid:e41d3d4c-f74e-4d76-81fd-0caa77ec6cec/files/"
+SETS = {"set_0.zip": ("d3b591882v", 292802485, "dc96006e960663f46a6b7dfe331eb8467d067cd3c57f1b041caaca37f60c3fa7"), "set_1.zip": ("d7d278t433", 287351389, "a08ac13f23789ef9d262f5760ebd4021c878b164bda3317679a088f73fbc162b"), "set_2.zip": ("dqj72p736b", 284543563, "2b479e45853358c0f9b1ede5a54b20f3780c8bed7cfc978577d185266e27a5eb"), "set_3.zip": ("d8049g533x", 288562736, "e95beb1cd12d57d1655d3675410e452dbbd029f12795a38c3cb69c14a165fa4c"), "set_4.zip": ("df7623c86j", 291836884, "b7d80036afef0df71ddbbaa63b7d09045013cd35e55c8a8cbeb3ccbc2018e905"), "set_5.zip": ("dcz30ps94w", 280380830, "2502d02227cb2268cb0b83764d3a1121c796a8bf9ce22f4d9996dc5e3d341615"), "set_6.zip": ("dgt54kn28c", 300798725, "f480305949a13a86575b017e7446258b08650114b8b83b6144f5b4625692da38"), "set_7.zip": ("drx913q19w", 264814532, "541227e780cc47652bfa1292025b4e5fbf61cf52234cb6b61d58d83128cb80cd"), "set_8.zip": ("dp8418n53w", 283778513, "abc241c3b6b31dc4afb8580c1441916fb8c5f7bf50aff80f53634979c1914eef"), "set_9.zip": ("dfq977v07k", 300694522, "39805140844500eb203d64c4166c4b583a3bfb7a0f6a1ba0cce6c3da05feaae2"), "set_10.zip": ("d9g54xh85t", 81975272, "3466d4ecfadab3754432afae518a9abb8384b5b1da780147fb318bd267f849e9")}
+META = {"meta_data.csv": ("dtd96k277p", 30337, "3561d90a99b3b07dc8b256bae873cae55ce1183fdcf9538cd46466ebd5025490")}
+def fetch(name):
+    k, size, sha = {**SETS, **META}[name]; os.makedirs(W, exist_ok=True); r = L.download([dict(url=ORA + k, size=size, sha256=sha)], os.path.join(W, name), max_seconds=900); assert r["ok"] and not r["differs"], (name, r["tries"]); print(name, "sha256 equal", flush=True); return r["path"]
+def read(arg):
+    z, meta = arg
+    with zipfile.ZipFile(z) as f: return L.load_bboxx(f, meta, log=lambda *x: None, study_end="2020-09-15")
