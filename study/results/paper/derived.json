@@ -1751,6 +1751,30 @@
    "unit": "engines",
    "how": "1/beta - 1 at beta = 0.05: smallest number of machines for a limit of the monitor"
   },
+  "halves.same.fail": {
+   "value": 0.08905895799398422,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "RUL-S10: used_FD001_to_FD003 and used_FD002_to_FD004.npz, 30|0.1|states split with scaled own start, kind 0: share that fails, every engine once"
+  },
+  "halves.same.unused": {
+   "value": 7.579936981201172,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "RUL-S10: the same, unused"
+  },
+  "halves.known.fail": {
+   "value": 0.09252450615167618,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "RUL-S10: used_FD001_to_FD003 and used_FD002_to_FD004.npz, 30|0.1|states split with scaled own start, kind 1: share that fails, every engine once"
+  },
+  "halves.known.unused": {
+   "value": 7.063470840454102,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "RUL-S10: the same, unused"
+  },
   "halves.monitor.price": {
    "value": 2.2700101425959645,
    "round": ".1f",
