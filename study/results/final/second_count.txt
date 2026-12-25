@@ -17,25 +17,25 @@ ok       the shortest life among them                                           
 ok    N-CMAPSS, recorded: at most missed, percent                                                       2.298      2.298
 ok       at least unused flights                                                                       20.099     20.099
 ok    C-MAPSS, FD003mode1_to_mode2: both miss, percent                                                  0.000      0.000
-ok    C-MAPSS, FD003mode2_to_mode1: both miss, percent                                                 62.500     62.500
+ok    C-MAPSS, FD003mode2_to_mode1: both miss, percent                                                 61.905     61.905
 ok    C-MAPSS, FD004mode1_to_mode2: both miss, percent                                                  0.000      0.000
-ok    C-MAPSS, FD004mode2_to_mode1: both miss, percent                                                 49.550     49.550
-ok    C-MAPSS, 349 engines, unrecorded mode: threshold or age limit misses, percent                    31.041     31.041
-ok       excess cost, states                                                                          755.999    755.999
-ok       excess cost, age                                                                             443.884    443.884
-ok       excess cost, states + scaled own start                                                        91.310     91.310
-ok    Table IV, same set: at most missed, percent                                                       2.874      2.874
-ok       at least unused cycles                                                                        53.517     53.517
-ok    Table IV, other set, recorded mode: at most missed, percent                                       1.716      1.716
-ok       at least unused cycles                                                                        59.260     59.260
+ok    C-MAPSS, FD004mode2_to_mode1: both miss, percent                                                 49.932     49.932
+ok    C-MAPSS, 349 engines, unrecorded mode: threshold or age limit misses, percent                    31.108     31.108
+ok       excess cost, states                                                                          758.102    758.102
+ok       excess cost, age                                                                             444.413    444.413
+ok       excess cost, states + scaled own start                                                        90.840     90.840
+ok    Table IV, same set: at most missed, percent                                                       2.617      2.617
+ok       at least unused cycles                                                                        55.932     55.932
+ok    Table IV, other set, recorded mode: at most missed, percent                                       1.765      1.765
+ok       at least unused cycles                                                                        59.372     59.372
 ok    Table IV, unrecorded mode: at most missed, percent                                                0.000      0.000
-ok       at least unused cycles                                                                       144.209    144.209
-ok    four sets, separate limits: fail, percent                                                         8.856      8.856
-ok       called by the monitor before the threshold, percent                                            5.370      5.370
-ok       unused cycles                                                                                 12.642     12.642
-ok    four sets, joint limits: fail, percent                                                            9.261      9.261
-ok       called by the monitor before the threshold, percent                                            5.387      5.387
-ok       unused cycles                                                                                 12.477     12.477
+ok       at least unused cycles                                                                       144.259    144.259
+ok    four sets, separate limits: fail, percent                                                         8.836      8.836
+ok       called by the monitor before the threshold, percent                                            5.437      5.437
+ok       unused cycles                                                                                 12.851     12.851
+ok    four sets, joint limits: fail, percent                                                            9.099      9.099
+ok       called by the monitor before the threshold, percent                                            5.446      5.446
+ok       unused cycles                                                                                 12.746     12.746
 ok    BBOXX, 28 days: repaired before day 428                                                          68.000     68.000
 ok       share that fails, percent, all batteries                                                      15.044     15.044
 ok    BBOXX, 56 days: repaired before day 456                                                         146.000    146.000

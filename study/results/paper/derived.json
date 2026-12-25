@@ -1,30 +1,30 @@
 {
  "inputs_sha256": {
-  "RUL-S1_main_engines/out/used_FD001.npz": "64e4cd9dcee331f8cfcec3adadc4c5c8d5a1ece78089d23771bb477213632381",
-  "RUL-S1_main_engines/out/used_FD002.npz": "90e63ebb4b590a737253d8a349b8c2bf464770faf5567016d7b48cf0d53e50d7",
-  "RUL-S1_main_engines/out/used_FD003.npz": "c7b05e4dff7864790b4268b5b2b5e834e5b2de400ba71882739fd0ab8a83b4a6",
-  "RUL-S1_main_engines/out/used_FD004.npz": "a81e366b09891b5292603dd1fb3034bb44020b21a376cdf71b0dbd9e56f436cc",
+  "RUL-S1_main_engines/out/used_FD001.npz": "7590e4cf7eb3f64e9de9b08d7476777d55a4322221a37b7e00211325fa2d000b",
+  "RUL-S1_main_engines/out/used_FD002.npz": "7354f6ee975211965052033e7265dffb3e5845e60c9aaf1b01cf3b14de365cbe",
+  "RUL-S1_main_engines/out/used_FD003.npz": "b0e883f3d4ab623c831584db350aebea80bcfa809796d67f16671d875794bad1",
+  "RUL-S1_main_engines/out/used_FD004.npz": "dfbf476e23995a66914406b004c286ea87eee8726ac95be9aaa2d51270ab84b8",
   "RUL-S3c_cells_cut/out/used_MATR.npz": "30e83ee01673752d6127f286622b41fbccfa2a33b4e426c755102f8710c5a4e0",
   "RUL-S3c_cells_cut/out/used_HUST.npz": "6e91970caebc500e627865fb1aec73d31cbebc6e58647d5596c2c275e3a97c4e",
   "RUL-S5a_networks_main/out/used_FD001.npz": "419d6cf5188be39e019f7a9e97c72e6881a0c6cb17c9f6fa5528e24c90133c5c",
   "RUL-S5a_networks_main/out/used_FD002.npz": "f0ac79ad81f8a5086bca2511507b9f0e3d3fda91d879ab051e2f1e3c45d1dd94",
   "RUL-S5a_networks_main/out/used_FD003.npz": "507d7f5b08977bba6965db9c551c54a5a385f31f357315d19de034b03a86bd17",
   "RUL-S5a_networks_main/out/used_FD004.npz": "dec49a24bca365dae8dd4ec2e146676b0fddc70da596479da5d302d3e263976e",
-  "RUL-S1_main_engines/out/err_FD001.npz": "2a9f59b81c11783fa33146ad852a49e1a21fb20f71d36125461ddd6c44a38e21",
-  "RUL-S1_main_engines/out/err_FD002.npz": "fdf7f362e46c2abcb3cf6370a130199891fc9bf609f859cb59883f066a7287fd",
-  "RUL-S1_main_engines/out/err_FD003.npz": "7f8495e31bbd01be4f57d3adc2f86b9b6bd26e6359a09b521b6ef0fcaa171fba",
-  "RUL-S1_main_engines/out/err_FD004.npz": "7dc09f2fff3c15964f4252c1ac8fe16a1b8e494a867437ca31681c0975307553",
+  "RUL-S1_main_engines/out/err_FD001.npz": "ec84865545932d6ae9b812039553c4a60bf41259d2b577a50b19c19748fe35c3",
+  "RUL-S1_main_engines/out/err_FD002.npz": "d908d18e5e820a414f7921717338c547229a2e5ca7ab0360fecfa3b6baf4dd32",
+  "RUL-S1_main_engines/out/err_FD003.npz": "ee10f06af526a561a2bfd9301ad51981a12909d1f6b798212a0e1b6bfe92c2e3",
+  "RUL-S1_main_engines/out/err_FD004.npz": "529a989be0d5387f271a75fd379746ea98316dddffc5ed2770d9e6c6885d2ee3",
   "RUL-S3c_cells_cut/out/err_MATR.npz": "39ff9fc205ac6d73e999f962fe9b79eaf4db0a4732de33c36d05786b7e907d94",
   "RUL-S3c_cells_cut/out/err_HUST.npz": "347305ff49a829a3d9e923db43f1bd78de2115042c1bdfd452aeb82c2d51eb0a",
-  "RUL-S1_main_engines/out/all.json": "04b58eb551eccbba375e2440ec178323108cab9ac455b713a18a72fcd29b6461",
+  "RUL-S1_main_engines/out/all.json": "dfba2182e72d2d6d7e0993711679088ded1b012336e6bb5da10de4419ff8e49e",
   "RUL-S5a_networks_main/out/all.json": "a66d1d10e6cce3e5b5fe163a9006c7bc5f0301fe7378e83cb3962ffc24bc3851",
   "RUL-S3c_cells_cut/out/all.json": "de383da990d83480d4d46e4a4c79ad4cac454bc559cf9ce94f5ac223b87deadc",
-  "final.json": "ab091b7dfae1d2066ae952b8571ce9c215fca7155dae4b4fabea63d4d17f491b",
-  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.05.npz": "4c1cbc0d385eaad8ba949a22c8447e4e7a5df1c8236a4e42bd450f6a0b148fce",
-  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.1.npz": "d8ce1ffc2845b9f2e421bd98f1664f3667ceccdadbb49344f014c1360f7c4b05",
-  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.2.npz": "3deaa987f6b7240fec47ab790ab988d6ea6fefd05c407f09679391c6ba26d44b",
-  "RUL-S2_unknown_mode/out/used_FD002+FD004rare0.05.npz": "774d0ab9631c220db818c4b95d973bd7ba10847df14208cadf201a6b8f030aa1",
-  "RUL-S2_unknown_mode/out/used_FD002+FD004rare0.1.npz": "5875de7d12f1229dd816da0724ac49e8d26da9012756e40ef40ea79088250d25",
+  "final.json": "f966e5334bdb2017bd8dd1ba1d0a85edc1103e8c8c9f0a51220fe121b32e04c0",
+  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.05.npz": "90d59c087b26ab0ec869374ad80ee909de01bba76d480c6018b61364ae2c2d53",
+  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.1.npz": "a7ce608b08baaa192667bd198183f9a401534786b8fc0a51bb8465b6c1dc58d6",
+  "RUL-S2_unknown_mode/out/used_FD001+FD003rare0.2.npz": "e573fefd275a5db1f5eb9f6104c18acb36e890bc9a00dc92c7a936953563e181",
+  "RUL-S2_unknown_mode/out/used_FD002+FD004rare0.05.npz": "90c72f8d75c5688490112c57e1f1c2d4de24eb7ad870f200136c43ec7dbc7c6a",
+  "RUL-S2_unknown_mode/out/used_FD002+FD004rare0.1.npz": "edb9b58132e11f9cf81de23bba6a2acc8d05c8f3ad9a4a6a0aff77b75d33b25f",
   "RUL-S6/result.json": "ceb0e04c66867d0db2c17a8c33e9fb2e8fb0da150aa6f7565c8785402e0d15c4",
   "final_networks.json": "95757989761b0276b8900000f7add6399d85a60be39ad68c7fe71d2f851f2041",
   "RUL-S5a_networks_main/out/err_FD001.npz": "6fd35d7a13ff0ada88bb4d011ea9debe8128479308dbcef0598de9025b907368",
@@ -36,58 +36,78 @@
   "exact_RUL_closed.json": "2ff8096dffc53b562e17b7a172823209fa4093b16fca88e91f2619f18b8737dc",
   "sealed_bboxx.json": "5f0af318758a1b1ac56dd8fcbedf452fd0e64390234941107c369997441d7927",
   "replay_by_division.json": "93b9c2e4b5a204cf71c00dace1047627e78f78b1b52db5a9f0dbcbae2995277d",
-  "RUL-S2_unknown_mode/out/used_FD001_to_FD003.npz": "fc986c15f91cbc4495c0226f9c28db18809817b9fd48f9f757dcc6c5df9677da",
-  "RUL-S2_unknown_mode/out/used_FD002_to_FD004.npz": "33347b415fa73615b2e4185942e8493726ed457a37965b8f3f01051a4bb357b0",
-  "RUL-S2_unknown_mode/out/used_FD003mode1_to_mode2.npz": "3c06caab89d0f8adbeca48ec4466f9b6304a6d619ca47c14b587c6e98dbb1612",
-  "RUL-S2_unknown_mode/out/used_FD003mode2_to_mode1.npz": "2aab7788f3d99567533985e4e92e3f71c4fca64e7c48f97d888ce111311138fa",
-  "RUL-S2_unknown_mode/out/used_FD004mode1_to_mode2.npz": "40cd45e2242e0d993a28c24d96c74a5e064b9cde3605b48ce16e26f5cf401b55",
-  "RUL-S2_unknown_mode/out/used_FD004mode2_to_mode1.npz": "b2f9d62646ddd9bb2b3d72b83ba5bb2a71631278f445eca29bcdc97dc3956ab4",
-  "RUL-S10_two_checks/out/used_FD001.npz": "3cb069bdcb6b8580c7a9461ed0c0a0e2367df35be6db4f6315e215e26de8f5dd",
-  "RUL-S10_two_checks/out/used_FD002.npz": "5cd7385e86a8ec73620ba27baf1fbf2f1ce917ce158f4fced5982a0efb249d47",
-  "RUL-S10_two_checks/out/used_FD003.npz": "e931d3a1ccea1498d9d37a40481c3255ed3b98f1dd9b43f4fe0a91905cbb786d",
-  "RUL-S10_two_checks/out/used_FD004.npz": "e7629f8990a0da5aa93cc58de87692b5e4f9a39c25a4ba924fd51429b72bb5f3",
-  "RUL-S10_two_checks/out/all.json": "ad0ab23c2233e9c5438820b07de98e632d1789ae03edd80cfe1edbf8e70e9f4c",
-  "RUL-S10_two_checks/out/used_FD003mode1_to_mode2.npz": "323a1b41ab6c82402a2c79b892354f525489228f85b251cd9cf13ce18bd1a2c0",
-  "RUL-S10_two_checks/out/used_FD003mode2_to_mode1.npz": "9ec07edfacd3537a7d1237a2790202cb9f22233f12f4b865a1b93e5362859125",
-  "RUL-S10_two_checks/out/used_FD004mode1_to_mode2.npz": "96ba4be33dd6d0c1c490021a81b0d9fe574e0f42f0aec892a534b3a0331f7d4b",
-  "RUL-S10_two_checks/out/used_FD004mode2_to_mode1.npz": "6a3a3e3a744c9b529fc08f8f6e012b679409d8e065314f218c9a8fb43d175487",
-  "RUL-S10_two_checks/out/used_FD001_to_FD003.npz": "479069e924cd31e64ed56ac0919fb4ad7827b79025320026f21138fb4383100d",
-  "RUL-S10_two_checks/out/used_FD002_to_FD004.npz": "18d7628c9c3be6649560882ca976c6288f5747b62e6bf00362a5ce4a28fe5e8b",
+  "RUL-S2_unknown_mode/out/used_FD001_to_FD003.npz": "84e8b4f53ebc2d7558ead159be77589fe54bd7b75dd78a9305ecb35886c00db7",
+  "RUL-S2_unknown_mode/out/used_FD002_to_FD004.npz": "fbb3d3391c51363b9cc4794feeb0c6747276295dce9690f14ae0eab090dff70c",
+  "RUL-S2_unknown_mode/out/used_FD003mode1_to_mode2.npz": "363dae9a74cb92ec621d993b44902956739983210f92e43cb035f4886ce53d43",
+  "RUL-S2_unknown_mode/out/used_FD003mode2_to_mode1.npz": "0815d9abfff531b1743c48766056ba2272e5fe7fb6a9cd206105cb51faf4ae36",
+  "RUL-S2_unknown_mode/out/used_FD004mode1_to_mode2.npz": "b10d1d7416eaa54a7c2945f17bc5703fca9ba9d4a68890c79f8d6df198b748a9",
+  "RUL-S2_unknown_mode/out/used_FD004mode2_to_mode1.npz": "8b9e6d1b758aee86ab8ef3c9990e0faf89d9fda521ec5db31d72be8656671d50",
+  "RUL-S10_two_checks/out/used_FD001.npz": "2cdfaf52a85e4b77a983d1e55d4d07b17f5af1c39f81d7f6e54ec6ed408bc37b",
+  "RUL-S10_two_checks/out/used_FD002.npz": "7f8266f13b7db2cb9326d3de27a3f47783df910166e08d2d487b176a746f1d85",
+  "RUL-S10_two_checks/out/used_FD003.npz": "1d7671de81c355d83a412b3780894d5b4ac6a37234532c2b4fdbd4ad44dee552",
+  "RUL-S10_two_checks/out/used_FD004.npz": "1c3fed364d3300106a4f074d59e85fd7587d76d82c8f941694427671d6a05d47",
+  "short/RUL-S1_main_engines/out/used_FD001.npz": "64e4cd9dcee331f8cfcec3adadc4c5c8d5a1ece78089d23771bb477213632381",
+  "short/RUL-S1_main_engines/out/used_FD002.npz": "90e63ebb4b590a737253d8a349b8c2bf464770faf5567016d7b48cf0d53e50d7",
+  "short/RUL-S1_main_engines/out/used_FD003.npz": "c7b05e4dff7864790b4268b5b2b5e834e5b2de400ba71882739fd0ab8a83b4a6",
+  "short/RUL-S1_main_engines/out/used_FD004.npz": "a81e366b09891b5292603dd1fb3034bb44020b21a376cdf71b0dbd9e56f436cc",
+  "RUL-S10_two_checks/out/all.json": "be98ea4dd63eac777c0c7f188124906772edeef31a7f6fb11692c79e820cb865",
+  "RUL-S10_two_checks/out/used_FD003mode1_to_mode2.npz": "6ff80ddccd2abc51c0c3de52f90d258e642079ed33c70d93bc8641e48db3beb0",
+  "RUL-S10_two_checks/out/used_FD003mode2_to_mode1.npz": "f89147ef914a76cf16d5567891323efafbcf0a6122f0379c19beee921e2a8bd3",
+  "RUL-S10_two_checks/out/used_FD004mode1_to_mode2.npz": "09923a59ac81c3f4adb4738d566704b61f483216755bc080f7c2fecf76d7947f",
+  "RUL-S10_two_checks/out/used_FD004mode2_to_mode1.npz": "38b8baaa2839600ac958ac38e3f5e78d2a7a42ad0beaf3be9b107b49114f0805",
+  "RUL-S10_two_checks/out/used_FD001_to_FD003.npz": "0942674fb01a3924e0086fa88c2247eed1d032e565e705df7f4a66bfeea48376",
+  "RUL-S10_two_checks/out/used_FD002_to_FD004.npz": "c0fdf24f127ab3552d2b03856aae19ad6a3d4047cddef4e21ee27a19d5a00da8",
   "RUL-S4c_bboxx/out/bboxx_calls.npz": "ef14ca6a033e6656dddd2a8970559f13ebce4db4398952f2d64e47099ff97c97",
-  "RUL-S3b_running_engines/out/running_FD001_study_2.5.npz": "d77d2f47f975fe3e49dd996d7d9442fd3406439dd7e6f9d1dbcc38fa44a740d4",
-  "RUL-S3b_running_engines/out/running_FD002_study_2.5.npz": "5c13054e6f919dabd43f88469bc5088378fab27ced9a2f2f965d5c225816408a",
-  "RUL-S3b_running_engines/out/running_FD003_study_2.5.npz": "c1acbf9d143e7c299e756ecc1c03d78b304afc921a583f6c6abf526d62b5d201",
-  "RUL-S3b_running_engines/out/running_FD004_study_2.5.npz": "b56526a839efd4461262c0635ece700a9e110740f2f4c454ac629670da7773ba",
-  "RUL-S10_two_checks/out/running_FD001_study_2.5.npz": "617a65702cded8ff24111c9607ac2bfa4274753da62a12a9970e760d84342fc9",
-  "RUL-S10_two_checks/out/running_FD002_study_2.5.npz": "a16c112ccfcc79a97d7de197899ee2c7d16c399b5cfecd53c423c5f5a4a8f249",
-  "RUL-S10_two_checks/out/running_FD003_study_2.5.npz": "0b18471eedb79e4dbbe2e9c0c2ba4329d4a3e201c842ca7802ab0ae833296d3a",
-  "RUL-S10_two_checks/out/running_FD004_study_2.5.npz": "5cdd50480013ee33d4face5e268f8896d2041d081c6dffa2a064c573f8237779",
-  "RUL-S3b_running_engines/out/running_FD001_study_1.75.npz": "da31a0ffc975a12224959528ab0983485d601b6c7040ed18c8d2bae902eae41d",
-  "RUL-S3b_running_engines/out/running_FD002_study_1.75.npz": "30ff75586667a60fc909e15b9d47ac68b008317d061e26d0227e158b9e4adf60",
-  "RUL-S3b_running_engines/out/running_FD003_study_1.75.npz": "677d65c6802674f62989af536e9f1736805d29c32028b00fff27a576284399a6",
-  "RUL-S3b_running_engines/out/running_FD004_study_1.75.npz": "7f1dc5096c11d96e4000ab89eda443c1dae2896ee69522c50fa8c8ece1003d2f",
-  "RUL-S10_two_checks/out/running_FD001_study_1.75.npz": "590c5af26e461753f8f38c3a3b54fc825f9a21d17e3949def432ff821ef24cfe",
-  "RUL-S10_two_checks/out/running_FD002_study_1.75.npz": "bd3c244ac307316bba4c7f8198300604660e6429e24d69ad6b53e9cfd3b55fb4",
-  "RUL-S10_two_checks/out/running_FD003_study_1.75.npz": "a6f4d5b05828640dc7a19cf05d96f0a30a56135d84d6da68568620a480d9dab0",
-  "RUL-S10_two_checks/out/running_FD004_study_1.75.npz": "913fa06003537042f2757a0341e1f3bd6ccb115a6a944de95ffa67dbeaa09ee4",
-  "RUL-S3b_running_engines/out/running_FD001_old_age_rule_2.5.npz": "4e23343952b257a100ddac749c1522ba07463a6347923772607ae943cdb7d90a",
-  "RUL-S3b_running_engines/out/running_FD002_old_age_rule_2.5.npz": "f7e16006c76f63a99b5ecc90e3752359bdbdd5eafa3c9d7af46346170dce1183",
-  "RUL-S3b_running_engines/out/running_FD003_old_age_rule_2.5.npz": "84012f50762b22166d8d5c861b8c83b1cc2f883482211a738e12c6b0352cb272",
-  "RUL-S3b_running_engines/out/running_FD004_old_age_rule_2.5.npz": "a29f513a362043cc443d8c56aea7ec803d874a7d921fb41756cdf79e26712e0a",
-  "RUL-S10_two_checks/out/running_FD001_old_age_rule_2.5.npz": "1896bc03eaa03da1410fb3cf4fcc34dc51b332192f3e46656edba67cd242e11e",
-  "RUL-S10_two_checks/out/running_FD002_old_age_rule_2.5.npz": "12279b809567388e26a5befb8ba2032b9b9867ef0eaa7c5d872ca049c194aae0",
-  "RUL-S10_two_checks/out/running_FD003_old_age_rule_2.5.npz": "0af975f2f60d2d9744f6a369e33232a1a647e9cb5a359caee0e865eee12d80dd",
-  "RUL-S10_two_checks/out/running_FD004_old_age_rule_2.5.npz": "b81e9855b7e327485a4584493e9ed23b854abe350be058a4727b740850e3f0dd",
-  "RUL-S3b_running_engines/out/running_FD001_old_alarm_2.5.npz": "73cf8f018597c4ed8b6fdd20262f18faca2f3e92b7c7e595cc3c3d8ef74f5025",
-  "RUL-S3b_running_engines/out/running_FD002_old_alarm_2.5.npz": "a2fe9bd1eb9a5cb5c14916605b8e9dc147a7501ddadcc5ef91e02f1594ccf1fb",
-  "RUL-S3b_running_engines/out/running_FD003_old_alarm_2.5.npz": "89220c5b16e7ee82979133e06f4c0838be983d3ae3df3abc9cff3c1943f00a9c",
-  "RUL-S3b_running_engines/out/running_FD004_old_alarm_2.5.npz": "75d199a6d6ab0db4f414b15c3b1eb4a384caeac0e28a9a13334a90931ca27d2d",
-  "RUL-S10_two_checks/out/running_FD001_old_alarm_2.5.npz": "28f9dc79dd77412128328769ed2fc52e5d9c90e7cff6fb991315f2c1ae2065d2",
-  "RUL-S10_two_checks/out/running_FD002_old_alarm_2.5.npz": "3b9312b4c649f392d12509bbbb89ea3adf37b0f999895bcb641e7f26ab28582e",
-  "RUL-S10_two_checks/out/running_FD003_old_alarm_2.5.npz": "80ee27f6473ccdea5929ae217b0acc696a95e72221c98956283385c85dd557b2",
-  "RUL-S10_two_checks/out/running_FD004_old_alarm_2.5.npz": "23d00c0cd6a809022305e7a86e8ace44a479a31ab45561fcc0a24cb7fc589978",
+  "RUL-S3b_running_engines/out/running_FD001_study_2.5.npz": "7e51606688995b373e60cd7f918d8258069fdf270056d0d23eb755c480173962",
+  "RUL-S3b_running_engines/out/running_FD002_study_2.5.npz": "4bc8a49dd1f8105f08e716123c1ea2e5463135d6390af0c666367279451d7eb8",
+  "RUL-S3b_running_engines/out/running_FD003_study_2.5.npz": "6d55f8a4edf2776b85347fb0fe30fcb7ca922093239b7534bd2b8bde600ccc5a",
+  "RUL-S3b_running_engines/out/running_FD004_study_2.5.npz": "334b8d4abdd6ae8be936c0fe662a052954dfdfa32b6da4cb7056928038c19aa8",
+  "RUL-S10_two_checks/out/running_FD001_study_2.5.npz": "f54f0417726203eaff9621cdfc3b26b954bc60e4b738fd6c7ef6cec8151bdbcc",
+  "RUL-S10_two_checks/out/running_FD002_study_2.5.npz": "adfa29007fb60c77bd257df645b9161879b2525c6cdea3bc29a82ae2e95e8244",
+  "RUL-S10_two_checks/out/running_FD003_study_2.5.npz": "94c1856bf4e8cc3ebed463d7c66302c6c0b354bf0e2b4955845fe28d8e1efafd",
+  "RUL-S10_two_checks/out/running_FD004_study_2.5.npz": "cfd9840f4a3633bd3b1ffb9634c6b494b55b8ab4cf4f558520fc8ca3af268735",
+  "RUL-S3b_running_engines/out/running_FD001_study_1.75.npz": "d5fe6fb5f796ef0e1acc13b4dbda0505b99c37d85482a6f2cdc9b59417785714",
+  "RUL-S3b_running_engines/out/running_FD002_study_1.75.npz": "6f616ce078f3b1c5a3c50e629afe505cd8001a2a40816b22fd23e095548669f7",
+  "RUL-S3b_running_engines/out/running_FD003_study_1.75.npz": "8223dfbf7dbb003aa45e31fdf27d106e715c3b9ef8ab809990414b7614016aeb",
+  "RUL-S3b_running_engines/out/running_FD004_study_1.75.npz": "c844865097ce55ba4aa8dbf7ac15199950918f12423d8e43310e39448fd51640",
+  "RUL-S10_two_checks/out/running_FD001_study_1.75.npz": "dc8f6e057809e4079756d5c3def14e7d8c5c8959a93de88c55aec90475c049e5",
+  "RUL-S10_two_checks/out/running_FD002_study_1.75.npz": "e4dd3ad4b0c34f3856e001cc816746647bd94b0e1af826ba1650b550d1e9fbf5",
+  "RUL-S10_two_checks/out/running_FD003_study_1.75.npz": "eb1c061fd428b442a4bb32815b67df1b5733ab5bd6e691f6fbc17caa0a512bbb",
+  "RUL-S10_two_checks/out/running_FD004_study_1.75.npz": "fa69b1433b9cd467ec233fc4465f49b5d61f649d8bf56be06753ac4807392244",
+  "RUL-S3b_running_engines/out/running_FD001_old_age_rule_2.5.npz": "7a07217b8dca1cfdba6017cc3490442391336aeee069558ba8385d3eec3464f6",
+  "RUL-S3b_running_engines/out/running_FD002_old_age_rule_2.5.npz": "1419a50b19e7846a7110324a2fe8b6dd701e06c9d343ba1a44b11a3796858040",
+  "RUL-S3b_running_engines/out/running_FD003_old_age_rule_2.5.npz": "b189dc27a2b04ede4bb91f9c388aae7394abfd3a0b4537fc56765639d919750d",
+  "RUL-S3b_running_engines/out/running_FD004_old_age_rule_2.5.npz": "28649ec69ddbd1b657307dd54c9588a872b1eaa1312320ab28085b6195c34725",
+  "RUL-S10_two_checks/out/running_FD001_old_age_rule_2.5.npz": "f0ffa9c2ad2dedad2fbcf7a412046b0b86d765cc3c5df33d43b0239cdb7a9b61",
+  "RUL-S10_two_checks/out/running_FD002_old_age_rule_2.5.npz": "488a40080ac9c15dc4be17939fc5e3df0543c4bbc55ea0742e7438cd8f3930ff",
+  "RUL-S10_two_checks/out/running_FD003_old_age_rule_2.5.npz": "6344e2eadca470918e310f0c36c8050267a1468c2dc361982c88320155142a51",
+  "RUL-S10_two_checks/out/running_FD004_old_age_rule_2.5.npz": "171704d064dc9ca457733b1fbc53bf1c409f76e0ea95f51d2d69177fdd77e7c7",
+  "RUL-S3b_running_engines/out/running_FD001_old_alarm_2.5.npz": "c5204f408965568080df8e61673983add13d6803d8b1e3ab28f99a5e3b3e4548",
+  "RUL-S3b_running_engines/out/running_FD002_old_alarm_2.5.npz": "83c8c3f9694b213e3560fba99d2475c972bf35d09cc5806e843fdb5163ded7ed",
+  "RUL-S3b_running_engines/out/running_FD003_old_alarm_2.5.npz": "e38d4d5644563865dfb01ecbda5785498208e89355acffc92d6b99393a0cc8fc",
+  "RUL-S3b_running_engines/out/running_FD004_old_alarm_2.5.npz": "4835a516b86ba845407826001ef043afb398104b0aec8963dfef1ee8daa9d705",
+  "RUL-S10_two_checks/out/running_FD001_old_alarm_2.5.npz": "9a8e1b0679fa0c2ce99e392e741efd778b4a342f72faa74d1a0d65714b036c1e",
+  "RUL-S10_two_checks/out/running_FD002_old_alarm_2.5.npz": "5bfc0879e8b6488adacddd001215594ae3d4fa6cb85d7756222ce06f86ab20e3",
+  "RUL-S10_two_checks/out/running_FD003_old_alarm_2.5.npz": "c09f8ecaac5177f5e254f66ca04bff1cf327dbaa9a557550d35c2d19b8fc7384",
+  "RUL-S10_two_checks/out/running_FD004_old_alarm_2.5.npz": "10e362f09b446c1bf94b06ebe855f1b6d78772a9c881d8c9d2ba65f52973d2ff",
   "RUL-S4a_ncmapss/out/ncmapss_B.npz": "2f0f3ea0031fc727f78701a556d58ce5d6e1dd99e110b161fa62473860e848af",
-  "referee2_numbers.json": "0b2a2db213db3774cf13048024110ef478b6ec10c09ec133284ae2c9bef1dc60",
+  "referee2_numbers.json": "9ef752faf4df4d6d8e4086b13546a5da8737d0c510fc1e6007d07c7df80a69a2",
+  "delta_numbers.json": "9ec80fe35d28328195381da85ef879555856a785b5f81096f3717d014bafd908",
+  "extra_numbers.json": "4acc9ad72cec4da825ae9867bde932ee3fa52db9770822c1933dbda616076bfc",
+  "nets/accuracy.csv": "d838e9b66eab1464d916f2b55694458c6bc04ddc463157543001f7e4d31bd7e6",
+  "nets/decision.csv": "ae878fceeb339577a440ed98e647af524d59b16e2c38dd632cb0d5af3c49074f",
+  "nets/comparisons.csv": "8611f3df49f824925f71bea43f15a0c7bc2fe1c1bbe6ad3437016cc5579e407f",
+  "nets/rank_agreement_exploratory.csv": "e46442422ac0bc2c99fd627e2a2769ca68b8f80af9d5d6872a4ae6464e8db8cf",
+  "nets/rmse_last_true_life_not_capped_exploratory.csv": "75ea8bc27126ef157a9688253f52bd40e199cbdbe63b38d9d9c72f56bdc1370d",
+  "nets/same_halves.csv": "d480b349cc45a5a6bfda5d5ba54835b4d637f1907ec9f3be2b4fdd9898ff3fa5",
+  "nets/same_halves.json": "cf6d4b9d3f92f7c9b3f47f7c21062be9b501b2ddbf5d525abc284e1aa97944a4",
+  "RUL-22c_cells/RUN_LOG.md": "4bcc75dc711cf297cd9a39c50ce3cedb711b4cc7b1346b942eacad4e7ae95631",
+  "RUL-22d_edge_caps/RUN_LOG.md": "7f1b517cf62b298ecd7bf82443c70509715407158199b2d281abf58f01fc31f5",
+  "RUL-23c_rule_engines/RUN_LOG.md": "0376f0dc8920cc006e05c703febad7b4853e2e7777fed42ec212409ebab4ffd0",
+  "RUL-23d_rule_cells/RUN_LOG.md": "109a31f966381a76060c43a9de84dda30e9bccf5c7043813031b2d0e7fd332b6",
+  "RUL-24b_still_running/RUN_LOG.md": "c02c7de31af8ed2605d3d75e8d04e48362046afb9266eeeb5614eca0ef9d17c6",
+  "RUL-25c_unknown_mode/RUN_LOG.md": "bfeb940aeb18bdf48ade7661f287caac2fe4ecfe20a7db4677d9ee891cf7fe66",
+  "RUL-25d_first_failures/RUN_LOG.md": "0d879b78b75a5e1a3f2ef2ede20d56a3119442b7b8903394a7e22a541674b3dc",
   "RUL-S1_main_engines/RUN_LOG.md": "861101af268c7b146b821c8ef1a9230948d30923f4925950c4978f56039b0795",
   "RUL-S2_unknown_mode/RUN_LOG.md": "5dffc9c68978cc9e00bb90a4266db21067fe4430abf804f238fa35ddc4832813",
   "RUL-S3a_cells/RUN_LOG.md": "0a212a2ac05b150be039e9c455691e753c0f38631ac87b0693badb22d5ced96b",
@@ -100,35 +120,36 @@
   "RUL-S9a_engines_by_division/RUN_LOG.md": "7d52f88043b5d2c9b7f272f29e5d7d82243233ba7463a634a30eaf228e10149a",
   "RUL-S9b_cells_by_division/RUN_LOG.md": "69894349e1839990b04b2de8746c9c72dbcf88eea00e4fd67e41a4b997b63ace",
   "RUL-S10_two_checks/RUN_LOG.md": "eacba2b56680d52c0bd4bc5736261029e107b44ecb116381bfde7dc41effa3f3",
-  "RUL-S11_uncut_lives/RUN_LOG.md": "9ff45694549c76327f189f09f6922eb0b6b46e910681e30fd8f695b968e91194"
+  "RUL-S11_uncut_lives/RUN_LOG.md": "9ff45694549c76327f189f09f6922eb0b6b46e910681e30fd8f695b968e91194",
+  "RUL-S12_same_halves/RUN_LOG.md": "a263f4f232449825fb23dfb316221abd1f88fc2747fd7db9921493916f9c3273"
  },
  "keys": {
   "remedy.known.none": {
-   "value": 0.098,
+   "value": 0.1034,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / known_mode_new_fleet / fail / 0"
   },
   "remedy.known.slack": {
-   "value": 0.009,
+   "value": 0.0088,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / slack / known_mode_new_fleet / fail / 0"
   },
   "remedy.like.none": {
-   "value": 0.091,
+   "value": 0.0915,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / like_past / fail / 0"
   },
   "remedy.like.slack": {
-   "value": 0.0105,
+   "value": 0.0158,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / slack / like_past / fail / 0"
   },
   "remedy.unknown.slack": {
-   "value": 0.9816,
+   "value": 0.9828,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: remedies / slack / unknown_mode / fail / 0"
@@ -140,61 +161,61 @@
    "how": "final.json: pooled_unknown_mode / states + scaled / life_at_call"
   },
   "newmode.level05": {
-   "value": 0.9616,
+   "value": 0.9622,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode_levels / 0.05 / states / 0"
   },
   "sister.failed.plane.low": {
-   "value": 0.1021,
+   "value": 0.0971,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: known_mode_new_fleet / plane / fail / 1"
   },
   "sister.failed.plane.high": {
-   "value": 0.183,
+   "value": 0.1755,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: known_mode_new_fleet / plane / fail / 2"
   },
   "first.states.5": {
-   "value": 0.3993,
+   "value": 0.455,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / states / unknown_mode / 5 / fail"
   },
   "first.states.20": {
-   "value": 0.2478,
+   "value": 0.2244,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / states / unknown_mode / 20 / fail"
   },
   "first.trees.5": {
-   "value": 0.2405,
+   "value": 0.213,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / trees / unknown_mode / 5 / fail"
   },
   "first.trees.20": {
-   "value": 0.1317,
+   "value": 0.1395,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / trees / unknown_mode / 20 / fail"
   },
   "first.monitor.5": {
-   "value": 0.2566,
+   "value": 0.2586,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / states with scaled own start / unknown_mode / 5 / fail"
   },
   "first.monitor.10": {
-   "value": 0.276,
+   "value": 0.2394,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: first_failures_mean_of_cases / states with scaled own start / unknown_mode / 10 / fail"
   },
   "remedy.known.cost": {
-   "value": 4.4633,
+   "value": 4.411,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: remedies / slack minus none / known_mode_new_fleet / unused"
@@ -206,7 +227,7 @@
    "how": "largest number of first records in the plan (PLAN_JOBS_ADDENDUM5.md, section 4)"
   },
   "sister.late2.states": {
-   "value": 0.6837,
+   "value": 0.7302,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: known_mode_new_fleet / states: late_by_at_most_two over fail"
@@ -218,7 +239,7 @@
    "how": "final.json: price, 648 settings of nine predictors (engines): replayed unused life within 30 percent or 2 cycles (cells 10) of the measured one"
   },
   "formula.share.engines": {
-   "value": 0.8997,
+   "value": 0.8935,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: price, 648 settings of nine predictors (engines): closed form within the same band"
@@ -254,7 +275,7 @@
    "how": "final.json: price, 864 settings of nine predictors (all): replayed unused life within 30 percent or 2 cycles (cells 10) of the measured one"
   },
   "formula.share.all": {
-   "value": 0.8021,
+   "value": 0.7975,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: price, 864 settings of nine predictors (all): closed form within the same band"
@@ -272,91 +293,91 @@
    "how": "used_FD001+FD003rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save05.a.low": {
-   "value": 0.1268,
+   "value": 0.1292,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save05.a.high": {
-   "value": 0.2836,
+   "value": 0.2672,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.a": {
-   "value": 0.1088,
+   "value": 0.146,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.a.low": {
-   "value": -0.0585,
+   "value": 0.0637,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.a.high": {
-   "value": 0.2978,
+   "value": 0.2361,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save20.a": {
-   "value": -0.0538,
+   "value": 0.0237,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.2.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save20.a.low": {
-   "value": -0.1594,
+   "value": -0.0451,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.2.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save20.a.high": {
-   "value": 0.0466,
+   "value": 0.0935,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001+FD003rare0.2.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save05.b": {
-   "value": 0.0649,
+   "value": 0.1368,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save05.b.low": {
-   "value": 0.011,
+   "value": 0.0895,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save05.b.high": {
-   "value": 0.1218,
+   "value": 0.1974,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.05.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.b": {
-   "value": 0.0051,
+   "value": 0.0401,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.b.low": {
-   "value": -0.0588,
+   "value": 0.0,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "rare.save10.b.high": {
-   "value": 0.0871,
+   "value": 0.0897,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD002+FD004rare0.1.npz: 1 - unused(plane) / unused(mean), lead 30, level 0.1; paired bootstrap over engines"
   },
   "late5.engines.mean": {
-   "value": 3.6596,
+   "value": 3.588,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: derived / error_last_5_percent / mean / by_set, mean of the four engine sets"
@@ -374,7 +395,7 @@
    "how": "final.json: derived / error_last_5_percent / mean / by_set / HUST"
   },
   "late5.engines.plane": {
-   "value": 0.9591,
+   "value": 0.9462,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: derived / error_last_5_percent / plane / by_set, mean of the four engine sets"
@@ -392,7 +413,7 @@
    "how": "final.json: derived / error_last_5_percent / plane / by_set / HUST"
   },
   "late5.engines.vote": {
-   "value": 1.7722,
+   "value": 1.8859,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: derived / error_last_5_percent / vote / by_set, mean of the four engine sets"
@@ -410,7 +431,7 @@
    "how": "final.json: derived / error_last_5_percent / vote / by_set / HUST"
   },
   "late5.engines.vote_learned": {
-   "value": 1.4026,
+   "value": 1.3897,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: derived / error_last_5_percent / vote learned / by_set, mean of the four engine sets"
@@ -428,7 +449,7 @@
    "how": "final.json: derived / error_last_5_percent / vote learned / by_set / HUST"
   },
   "late5.engines.trees": {
-   "value": 3.0168,
+   "value": 2.9506,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: derived / error_last_5_percent / trees / by_set, mean of the four engine sets"
@@ -446,73 +467,73 @@
    "how": "final.json: derived / error_last_5_percent / trees / by_set / HUST"
   },
   "uncal.states": {
-   "value": 0.603,
+   "value": 0.6027,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule_main / states at the lead time / fail_engines"
   },
   "uncal.mean": {
-   "value": 0.6555,
+   "value": 0.646,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule_main / mean at the lead time / fail_engines"
   },
   "uncal.trees": {
-   "value": 0.521,
+   "value": 0.5114,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule_main / trees at the lead time / fail_engines"
   },
   "uncal.vote": {
-   "value": 0.5957,
+   "value": 0.6111,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule_main / vote at the lead time / fail_engines"
   },
   "check.same": {
-   "value": 0.0584,
+   "value": 0.0507,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / like_past / called_by_monitor"
   },
   "check.same.low": {
-   "value": 0.0332,
+   "value": 0.0286,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / like_past / called_by_monitor"
   },
   "check.same.high": {
-   "value": 0.0875,
+   "value": 0.0749,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / like_past / called_by_monitor"
   },
   "check.other": {
-   "value": 0.0384,
+   "value": 0.0368,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / known_mode_new_fleet / called_by_monitor"
   },
   "check.other.low": {
-   "value": 0.018,
+   "value": 0.0162,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / known_mode_new_fleet / called_by_monitor"
   },
   "check.other.high": {
-   "value": 0.0629,
+   "value": 0.0613,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / scaled own start, together / known_mode_new_fleet / called_by_monitor"
   },
   "newmode.then_age": {
-   "value": 0.3104,
+   "value": 0.3111,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states + scaled own start, then age / fail"
   },
   "run.largest_pooled": {
-   "value": 0.1194,
+   "value": 0.1058,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: derived / running_engines: largest failure rate of the age limit over the kinds of fleets and lead times (study 2.5, lead 10)"
@@ -548,13 +569,13 @@
    "how": "RUL-S6 result.json: summary / battery_random|k0|SRC_CAL / never"
   },
   "monitor.price.scaled": {
-   "value": 4.382,
+   "value": 4.59,
    "round": ".1f",
    "unit": "cycles",
    "how": "monitor_price.csv: scaled own start"
   },
   "monitor.price.plain": {
-   "value": 0.553,
+   "value": 0.551,
    "round": ".1f",
    "unit": "cycles",
    "how": "monitor_price.csv: check own start"
@@ -578,7 +599,7 @@
    "how": "final_networks.json: pooled_unknown_mode / states + spread readings / fail"
   },
   "newmode.monitor.long": {
-   "value": 0.042,
+   "value": 0.0395,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode_by_lead / 60 / states with scaled own start / fail"
@@ -590,157 +611,157 @@
    "how": "main_table.csv: engines / states / unused"
   },
   "main.e.f.states": {
-   "value": 0.09613,
+   "value": 0.09568,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / states / fail"
   },
   "main.e.k.states": {
-   "value": 0.18557,
+   "value": 0.2096,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / states / cost"
   },
   "main.e.u.plane": {
-   "value": 8.215,
+   "value": 8.094,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / plane / unused"
   },
   "main.e.f.plane": {
-   "value": 0.09313,
+   "value": 0.09108,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / plane / fail"
   },
   "main.e.k.plane": {
-   "value": 0.21587,
+   "value": 0.20815,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / plane / cost"
   },
   "main.e.u.mean": {
-   "value": 8.31,
+   "value": 8.317,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / mean / unused"
   },
   "main.e.f.mean": {
-   "value": 0.09401,
+   "value": 0.09765,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / mean / fail"
   },
   "main.e.k.mean": {
-   "value": 0.17985,
+   "value": 0.2141,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / mean / cost"
   },
   "main.e.u.vote_learned": {
-   "value": 7.956,
+   "value": 8.088,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / vote learned / unused"
   },
   "main.e.f.vote_learned": {
-   "value": 0.09657,
+   "value": 0.10543,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote learned / fail"
   },
   "main.e.k.vote_learned": {
-   "value": 0.202,
+   "value": 0.25448,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote learned / cost"
   },
   "main.e.u.mean_plain": {
-   "value": 20.589,
+   "value": 20.816,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / mean plain / unused"
   },
   "main.e.f.mean_plain": {
-   "value": 0.09356,
+   "value": 0.10198,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / mean plain / fail"
   },
   "main.e.k.mean_plain": {
-   "value": 0.38995,
+   "value": 0.50287,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / mean plain / cost"
   },
   "main.e.u.vote_states": {
-   "value": 21.196,
+   "value": 21.408,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / vote states / unused"
   },
   "main.e.f.vote_states": {
-   "value": 0.08455,
+   "value": 0.09235,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote states / fail"
   },
   "main.e.k.vote_states": {
-   "value": 0.4371,
+   "value": 0.5057,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote states / cost"
   },
   "main.e.u.vote": {
-   "value": 17.042,
+   "value": 17.031,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / vote / unused"
   },
   "main.e.f.vote": {
-   "value": 0.09871,
+   "value": 0.10469,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote / fail"
   },
   "main.e.k.vote": {
-   "value": 0.39435,
+   "value": 0.37285,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / vote / cost"
   },
   "main.e.u.units": {
-   "value": 18.39,
+   "value": 18.823,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / units / unused"
   },
   "main.e.f.units": {
-   "value": 0.08369,
+   "value": 0.09136,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / units / fail"
   },
   "main.e.k.units": {
-   "value": 0.29582,
+   "value": 0.31227,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / units / cost"
   },
   "main.e.u.trees": {
-   "value": 9.645,
+   "value": 9.5,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / trees / unused"
   },
   "main.e.f.trees": {
-   "value": 0.07554,
+   "value": 0.07951,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / trees / fail"
   },
   "main.e.k.trees": {
-   "value": 0.17462,
+   "value": 0.1919,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / trees / cost"
@@ -764,19 +785,19 @@
    "how": "main_table.csv: engines / network / cost"
   },
   "main.e.u.age": {
-   "value": 75.682,
+   "value": 75.718,
    "round": ".1f",
    "unit": "cycles",
    "how": "main_table.csv: engines / age / unused"
   },
   "main.e.f.age": {
-   "value": 0.09771,
+   "value": 0.09408,
    "round": "pct1",
    "unit": "fraction",
    "how": "main_table.csv: engines / age / fail"
   },
   "main.e.k.age": {
-   "value": 1.08658,
+   "value": 1.11198,
    "round": "pct0",
    "unit": "fraction",
    "how": "main_table.csv: engines / age / cost"
@@ -1010,91 +1031,91 @@
    "how": "sets times lead times"
   },
   "form.shortcut.largest": {
-   "value": 0.1135,
+   "value": 0.118,
    "round": "pct0",
    "unit": "fraction",
-   "how": "used_*.npz: nearest states, level 0.1, largest share of failures over the engine sets and lead times (FD004, lead 60)"
+   "how": "used_*.npz: nearest states, level 0.1, largest share of failures over the engine sets and lead times (FD003, lead 60)"
   },
   "form.joint.unused": {
-   "value": 12.4769,
+   "value": 12.7462,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_*.npz, mean of the four engine sets: 30|0.1|states with scaled own start"
   },
   "form.joint.fail": {
-   "value": 0.09261,
+   "value": 0.09099,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz, all engines: 30|0.1|states with scaled own start"
   },
   "form.joint.called": {
-   "value": 0.05387,
+   "value": 0.05446,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz, all engines, first called by the monitor: 30|0.1|states with scaled own start"
   },
   "form.separate.unused": {
-   "value": 12.6422,
+   "value": 12.8513,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_*.npz, mean of the four engine sets: 30|0.1|states + scaled own start"
   },
   "form.separate.fail": {
-   "value": 0.08856,
+   "value": 0.08836,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz, all engines: 30|0.1|states + scaled own start"
   },
   "form.separate.called": {
-   "value": 0.0537,
+   "value": 0.05437,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz, all engines, first called by the monitor: 30|0.1|states + scaled own start"
   },
   "form.twice.fail.fd001": {
-   "value": 0.15333,
+   "value": 0.12,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD001.npz: 30|0.1|plane twice"
   },
   "form.twice.unused.fd001": {
-   "value": 4.2756,
+   "value": 4.4227,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_FD001.npz: 30|0.1|plane twice"
   },
   "form.twice.fail.fd003": {
-   "value": 0.09333,
+   "value": 0.064,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_FD003.npz: 30|0.1|plane twice"
   },
   "form.twice.unused.fd003": {
-   "value": 11.1765,
+   "value": 13.1282,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_FD003.npz: 30|0.1|plane twice"
   },
   "form.split.fail": {
-   "value": 0.0843,
+   "value": 0.0837,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: rule_main / states split / fail_engines"
   },
   "form.sure.fail": {
-   "value": 0.0542,
+   "value": 0.0525,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: rule_main / states 95 / fail_engines"
   },
   "bound.short": {
-   "value": 0.05,
+   "value": 0.058,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule / states bound / FD003 / 10 / fail"
   },
   "bound.long": {
-   "value": 0.21,
+   "value": 0.2227,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: rule / states bound / FD003 / 60 / fail"
@@ -1250,7 +1271,7 @@
    "how": "accuracy_all.csv: network, labels cut, max over the four sets"
   },
   "setup.splits": {
-   "value": 16,
+   "value": 30,
    "round": "int",
    "unit": "divisions",
    "how": "final.json: splits / FD001"
@@ -1262,13 +1283,13 @@
    "how": "final.json: splits / MATR"
   },
   "setup.splits_slow": {
-   "value": 6,
+   "value": 10,
    "round": "int",
    "unit": "divisions",
    "how": "used_*.npz: judged engines of the boosted trees over half of the engines, smallest of the four sets"
   },
   "bound.unused": {
-   "value": 8.1437,
+   "value": 8.0684,
    "round": ".1f",
    "unit": "cycles",
    "how": "final.json: rule_main / states bound / unused_mean_of_engine_sets"
@@ -1670,25 +1691,25 @@
    "how": "replay_by_division.json: chosen / engines / measured_mean minus replayed_mean"
   },
   "age.tab.unused": {
-   "value": 144.2091827392578,
+   "value": 144.25863647460938,
    "round": "int",
    "unit": "cycles",
    "how": "used_*.npz of RUL-S2: FD001_to_FD003 and FD002_to_FD004, engines of the unrecorded mode, 30|0.1|age, unused"
   },
   "monitor.tab.unused": {
-   "value": 144.6482696533203,
+   "value": 144.6337890625,
    "round": "int",
    "unit": "cycles",
    "how": "used_*.npz of RUL-S2: the same engines, 30|0.1|states with scaled own start, unused"
   },
   "age.second.fd003": {
-   "value": 0.625,
+   "value": 0.6190475821495056,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: FD003mode2_to_mode1, 30|0.1|age, share that fails"
   },
   "age.second.fd004": {
-   "value": 0.5067567825317383,
+   "value": 0.5094594359397888,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: FD004mode2_to_mode1, 30|0.1|age, share that fails"
@@ -1784,97 +1805,109 @@
    "how": "RUL-S10: 30|0.1|states split with scaled own start minus 30|0.1|states split, unused, mean of the four sets"
   },
   "level5.fail": {
-   "value": 0.04419014084507042,
+   "value": 0.04366197183098591,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S1: 30|0.05|states, four engine sets, share that fails"
   },
   "level5.unused": {
-   "value": 11.275035496814766,
+   "value": 11.46768781448705,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_*.npz of RUL-S1: 30|0.05|states, mean of the four engine sets, unused"
   },
   "slack5.fail": {
-   "value": 0.027288732394366196,
+   "value": 0.027417840375586856,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S1: 30|0.1|states slack, four engine sets, share that fails"
   },
   "slack5.unused": {
-   "value": 12.390992015087189,
+   "value": 12.354844852003922,
    "round": ".1f",
    "unit": "cycles",
    "how": "used_*.npz of RUL-S1: 30|0.1|states slack, mean of the four engine sets, unused"
   },
   "least.fail": {
-   "value": 0.008288434414668547,
+   "value": 0.009959802538787024,
    "round": "pct1",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|cost0.1|states / fail, weighted by engines"
   },
   "least.unused": {
-   "value": 16.605,
+   "value": 17.4825,
    "round": ".1f",
    "unit": "cycles",
    "how": "all.json of RUL-S1, rows / 30|cost0.1|states / excess, mean of the four engine sets"
   },
   "cost.ratio20": {
-   "value": 0.292525,
+   "value": 0.336825,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|cost0.05|states / M / 0: excess cost, mean of the four engine sets"
   },
   "cost.ratio10": {
-   "value": 0.185575,
+   "value": 0.2096,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|cost0.1|states / M / 1: excess cost, mean of the four engine sets"
   },
   "cost.ratio5": {
-   "value": 0.132125,
+   "value": 0.145875,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|cost0.1|states / M / 2: excess cost, mean of the four engine sets"
   },
   "cost.level10": {
-   "value": 0.8797250000000001,
+   "value": 0.8995749999999999,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|0.1|states / M / 1: excess cost, mean of the four engine sets"
   },
   "cost.slack": {
-   "value": 0.312775,
+   "value": 0.31115,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|0.1|states slack / M / 1: excess cost, mean of the four engine sets"
   },
   "cost.both": {
-   "value": 0.320325,
+   "value": 0.312075,
    "round": "pct0",
    "unit": "fraction",
    "how": "all.json of RUL-S1, rows / 30|0.1|states slack with scaled own start / M / 1: excess cost, mean of the four engine sets"
   },
-  "rare.slow.min": {
+  "cost.off": {
    "value": 2,
+   "round": "word",
+   "unit": "divisions",
+   "how": "referee_numbers.json: 8 level of the cheapest threshold / most divisions that can lie off the strictest at 10:1, sum of the four engine sets"
+  },
+  "cost.divisions": {
+   "value": 120,
+   "round": "int",
+   "unit": "divisions",
+   "how": "the same / divisions, sum"
+  },
+  "rare.slow.min": {
+   "value": 8,
    "round": "int",
    "unit": "engines",
    "how": "used_*.npz of RUL-S2: rare fleets, 30|0.1|trees, engines of the rare mode, smallest"
   },
   "rare.slow.max": {
-   "value": 24,
+   "value": 52,
    "round": "int",
    "unit": "engines",
    "how": "used_*.npz of RUL-S2: the same, largest"
   },
   "rare.fail.states.min": {
-   "value": 0.2236842105263158,
+   "value": 0.2358974358974359,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: rare fleets, 30|0.1|states, share of the rare mode that fails, smallest"
   },
   "rare.fail.states.max": {
-   "value": 0.5555555555555556,
+   "value": 0.5333333333333333,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: rare fleets, 30|0.1|states, share of the rare mode that fails, largest"
@@ -1886,25 +1919,25 @@
    "how": "used_*.npz of RUL-S2: rare fleets, 30|0.1|trees, share of the rare mode that fails, smallest"
   },
   "rare.fail.trees.max": {
-   "value": 0.2222222222222222,
+   "value": 0.2972972972972973,
    "round": "pct0",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: rare fleets, 30|0.1|trees, share of the rare mode that fails, largest"
   },
   "rare.all.plane": {
-   "value": 0.11280487804878049,
+   "value": 0.11341463414634147,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: FD001+FD003rare0.05, 30|0.1|plane, share of all engines that fails"
   },
   "rare.all.mean": {
-   "value": 0.0701219512195122,
+   "value": 0.07317073170731707,
    "round": "pct1",
    "unit": "fraction",
    "how": "used_*.npz of RUL-S2: FD001+FD003rare0.05, 30|0.1|mean, share of all engines that fails"
   },
   "monitor.abs.plain.life": {
-   "value": 0.146,
+   "value": 0.153,
    "round": "pct0",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states + check / life_at_call"
@@ -1988,7 +2021,7 @@
    "how": "sealed.other.fail / sealed.other.n"
   },
   "either.unknown": {
-   "value": 0.31041,
+   "value": 0.31108,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / threshold or age limit / fail"
@@ -2030,37 +2063,37 @@
    "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / states with scaled own start / unused"
   },
   "then_age.second.fd003": {
-   "value": 0.625,
+   "value": 0.61905,
    "round": "pct1",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / then age by case / FD003mode2_to_mode1"
   },
   "then_age.second.fd004": {
-   "value": 0.4955,
+   "value": 0.49932000000000004,
    "round": "pct1",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / then age by case / FD004mode2_to_mode1"
   },
   "cost.unknown.none": {
-   "value": 7.55999,
+   "value": 7.58102,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / states / excess_cost"
   },
   "cost.unknown.monitor": {
-   "value": 0.9131,
+   "value": 0.9084,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / states + scaled own start / excess_cost"
   },
   "cost.unknown.age": {
-   "value": 4.43884,
+   "value": 4.44413,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, one mode left out / unrecorded mode / age / excess_cost"
   },
   "cost.unknown.either": {
-   "value": 4.38377,
+   "value": 4.3946,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: the same / threshold or age limit / excess_cost_between / 0"
@@ -2078,10 +2111,88 @@
    "how": "referee2_numbers.json: the same / states + scaled own start / excess_cost"
   },
   "cost.monitor": {
-   "value": 0.8327,
+   "value": 0.8576999999999999,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: C-MAPSS, four engine sets, excess cost in percent / monitor, separate limits / ratio 10"
+  },
+  "cost.sealed.recorded.either": {
+   "value": 0.8,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: N-CMAPSS, recorded components / 5 flights / threshold or age limit / excess_cost_between / 1: at most, rounded up"
+  },
+  "cost.sealed.recorded.monitor": {
+   "value": 0.9537399999999999,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: the same / states with scaled own start / excess_cost"
+  },
+  "cost.same.either": {
+   "value": 0.78,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / same set / threshold or age limit / excess_cost_between / 1: at most, rounded up"
+  },
+  "cost.same.monitor": {
+   "value": 0.8106300000000001,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / same set / states with scaled own start / excess_cost"
+  },
+  "cost.known.either": {
+   "value": 0.73,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / other set, recorded mode / threshold or age limit / excess_cost_between / 1: at most, rounded up"
+  },
+  "cost.known.monitor": {
+   "value": 0.93621,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / other set, recorded mode / states with scaled own start / excess_cost"
+  },
+  "cost.four.either.low": {
+   "value": 0.90634,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, four engine sets, threshold or age limit / excess_cost_between / 0"
+  },
+  "cost.four.either.high": {
+   "value": 1.05856,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, four engine sets, threshold or age limit / excess_cost_between / 1"
+  },
+  "cost.four.joint": {
+   "value": 0.8795000000000001,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: C-MAPSS, four engine sets, excess cost in percent / monitor, joint calibration / ratio 10"
+  },
+  "either.tab.points": {
+   "value": 0.2,
+   "round": ".1f",
+   "unit": "points",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / threshold or age limit / fail_between: largest width, rounded up"
+  },
+  "either.tab.cycles": {
+   "value": 2,
+   "round": "word",
+   "unit": "cycles",
+   "how": "referee2_numbers.json: C-MAPSS, another set (Table IV) / threshold or age limit / unused_between: largest width, rounded up"
+  },
+  "bb.fail10.halves": {
+   "value": 0.125,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "referee2_numbers.json: BBOXX / 28 days / separate_halves_percent / 0.1"
+  },
+  "main.c.learned.costs": {
+   "value": 13.591999999999999,
+   "round": "int",
+   "unit": "cycles",
+   "how": "main_table.csv: cells, nearest states minus nearest states with the plain distance, unused cycles"
   },
   "check.matr": {
    "value": 0.03617,
@@ -2150,7 +2261,7 @@
    "how": "referee2_numbers.json: replay / engines / single_median_deviation"
   },
   "formula.tight.engines": {
-   "value": 0.89969,
+   "value": 0.8935200000000001,
    "round": "pct0",
    "unit": "fraction",
    "how": "referee2_numbers.json: replay / engines / closed_form_share"
@@ -2192,10 +2303,10 @@
    "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / states or age / fail"
   },
   "uncut.least": {
-   "value": 0.85578,
+   "value": 0.85,
    "round": "pct0",
    "unit": "fraction",
-   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / smallest share of the other six predictors"
+   "how": "referee2_numbers.json: uncut lives, one mode left out, 349 engines (RUL-S11_uncut_lives/out/uncut) / unrecorded mode / smallest share of the other six predictors: at least, rounded down"
   },
   "uncut.unused": {
    "value": 10.689,
@@ -2239,26 +2350,524 @@
    "unit": "fraction",
    "how": "1/(n + 1) at n = 50"
   },
+  "cost.same.either.slack": {
+   "value": 0.52,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / Table IV, same set / either_low: at least, rounded down"
+  },
+  "cost.same.monitor.slack": {
+   "value": 0.21939,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / Table IV, same set / monitor"
+  },
+  "cost.same.slack.more": {
+   "value": 30,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, same set / low_minus_monitor / 0: rounded outward"
+  },
+  "cost.same.slack.more.low": {
+   "value": 19,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, same set / low_minus_monitor / 1: rounded outward"
+  },
+  "cost.same.slack.more.high": {
+   "value": 40,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, same set / low_minus_monitor / 2: rounded outward"
+  },
+  "cost.known.either.slack": {
+   "value": 0.52,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / Table IV, other set, recorded mode / either_low: at least, rounded down"
+  },
+  "cost.known.monitor.slack": {
+   "value": 0.09702999999999999,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / Table IV, other set, recorded mode / monitor"
+  },
+  "cost.known.slack.more": {
+   "value": 42,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, other set, recorded mode / low_minus_monitor / 0: rounded outward"
+  },
+  "cost.known.slack.more.low": {
+   "value": 36,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, other set, recorded mode / low_minus_monitor / 1: rounded outward"
+  },
+  "cost.known.slack.more.high": {
+   "value": 49,
+   "round": "int",
+   "unit": "points",
+   "how": "delta_numbers.json: with a slack / Table IV, other set, recorded mode / low_minus_monitor / 2: rounded outward"
+  },
+  "cost.sealed.recorded.slack.low": {
+   "value": 0.51,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / N-CMAPSS, recorded components / either_low: rounded down"
+  },
+  "cost.sealed.recorded.slack.high": {
+   "value": 0.8,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / N-CMAPSS, recorded components / either_high: rounded up"
+  },
+  "cost.sealed.recorded.slack.monitor": {
+   "value": 0.68482,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "delta_numbers.json: with a slack / N-CMAPSS, recorded components / monitor"
+  },
+  "bb.lone.28.0.1": {
+   "value": 0.12316,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "delta_numbers.json: BBOXX, age limit, share that fails in percent / repaired batteries alone / 28 days, 10 percent"
+  },
+  "bb.lone.28.0.2": {
+   "value": 0.21989,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "delta_numbers.json: BBOXX, age limit, share that fails in percent / repaired batteries alone / 28 days, 20 percent"
+  },
+  "bb.lone.56.0.1": {
+   "value": 0.09478999999999999,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "delta_numbers.json: BBOXX, age limit, share that fails in percent / repaired batteries alone / 56 days, 10 percent"
+  },
+  "bb.lone.56.0.2": {
+   "value": 0.18512,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "delta_numbers.json: BBOXX, age limit, share that fails in percent / repaired batteries alone / 56 days, 20 percent"
+  },
+  "cut.trees.min": {
+   "value": 10.045852918424865,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / trees: min"
+  },
+  "cut.trees.max": {
+   "value": 10.775298434744695,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / trees: max"
+  },
+  "cut.plane.min": {
+   "value": 10.66477779792695,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / plane: min"
+  },
+  "cut.plane.max": {
+   "value": 11.066908003672827,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / plane: max"
+  },
+  "cut.mean.min": {
+   "value": 10.921890384697763,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / mean: min"
+  },
+  "cut.mean.max": {
+   "value": 11.769902717987282,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / mean: max"
+  },
+  "cut.vote.min": {
+   "value": 14.929547267246843,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / vote: min"
+  },
+  "cut.vote.max": {
+   "value": 15.322146983184714,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: cut / 120, 125, 130 / vote: max"
+  },
+  "edge.ratio.fd001": {
+   "value": 0.7072014364650046,
+   "round": ".2f",
+   "unit": "ratio",
+   "how": "extra_numbers.json: edge / FD001 / ratio"
+  },
+  "edge.ratio.fd002": {
+   "value": 0.8390334483786978,
+   "round": ".2f",
+   "unit": "ratio",
+   "how": "extra_numbers.json: edge / FD002 / ratio"
+  },
+  "edge.ratio.fd003": {
+   "value": 0.3724402476341998,
+   "round": ".2f",
+   "unit": "ratio",
+   "how": "extra_numbers.json: edge / FD003 / ratio"
+  },
+  "edge.ratio.fd004": {
+   "value": 0.35861000034309304,
+   "round": ".2f",
+   "unit": "ratio",
+   "how": "extra_numbers.json: edge / FD004 / ratio"
+  },
+  "edge.ratio.matr": {
+   "value": 0.019579830245830616,
+   "round": ".2f",
+   "unit": "ratio",
+   "how": "extra_numbers.json: edge / MATR / ratio"
+  },
+  "rivals.n": {
+   "value": 9,
+   "round": "word",
+   "unit": "methods",
+   "how": "extra_numbers.json: rivals / n"
+  },
+  "rivals.unused_min": {
+   "value": 11.62,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / unused_min"
+  },
+  "rivals.unused_max": {
+   "value": 21.34,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / unused_max"
+  },
+  "rivals.wang": {
+   "value": 15.7,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / wang"
+  },
+  "rivals.plane": {
+   "value": 4.97,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / plane"
+  },
+  "rivals.trees_low": {
+   "value": 6.07,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / trees_low"
+  },
+  "rivals.trees_high": {
+   "value": 6.55,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / trees_high"
+  },
+  "rivals.error_plane": {
+   "value": 10.32,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / error_plane"
+  },
+  "rivals.more_error_min": {
+   "value": 3.76,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / more_error_min"
+  },
+  "rivals.more_error_max": {
+   "value": 9.11,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "extra_numbers.json: rivals / more_error_max"
+  },
+  "twin.settings": {
+   "value": 72,
+   "round": "int",
+   "unit": "settings",
+   "how": "extra_numbers.json: twin / settings"
+  },
+  "twin.plane1000": {
+   "value": 35,
+   "round": "int",
+   "unit": "engines",
+   "how": "extra_numbers.json: twin / missed / plane 1000: fewest of the settings"
+  },
+  "twin.plane.least": {
+   "value": 21,
+   "round": "int",
+   "unit": "engines",
+   "how": "extra_numbers.json: twin / missed / plane: fewest of all settings and numbers of neighbours"
+  },
+  "twin.plain.least": {
+   "value": 8,
+   "round": "int",
+   "unit": "engines",
+   "how": "extra_numbers.json: twin / missed / whole machines, plain distance: fewest of all settings and numbers of machines"
+  },
+  "run.early.more": {
+   "value": 0.584128913575924,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "running_exact.csv: unused life, long study, early 19 over known, minus one"
+  },
+  "run.divisions": {
+   "value": 40,
+   "round": "int",
+   "unit": "divisions",
+   "how": "all.json of the runs with running machines: 30|0.1|limit 19 / splits"
+  },
+  "run.raszka.divisions": {
+   "value": 12,
+   "round": "int",
+   "unit": "divisions",
+   "how": "all.json of RUL-S10: 30|0.1|limit 19 scaled / splits"
+  },
+  "run.raszka.own.long.fail": {
+   "value": 0.1148,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "two_checks.json: A / study 2.5 / 30 / ours_with_age_limit / fail"
+  },
+  "run.raszka.own.long.unused": {
+   "value": 25.92,
+   "round": "int",
+   "unit": "cycles",
+   "how": "two_checks.json: A / study 2.5 / 30 / ours_with_age_limit / unused"
+  },
+  "run.raszka.own.short.fail": {
+   "value": 0.08259999999999999,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "two_checks.json: A / study 1.75 / 30 / ours_with_age_limit / fail"
+  },
+  "run.raszka.own.short.unused": {
+   "value": 43.64,
+   "round": "int",
+   "unit": "cycles",
+   "how": "two_checks.json: A / study 1.75 / 30 / ours_with_age_limit / unused"
+  },
+  "run.raszka.own.age_rule.fail": {
+   "value": 0.0929,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "two_checks.json: A / old age rule 2.5 / 30 / ours_with_age_limit / fail"
+  },
+  "run.raszka.own.age_rule.unused": {
+   "value": 37.96,
+   "round": "int",
+   "unit": "cycles",
+   "how": "two_checks.json: A / old age rule 2.5 / 30 / ours_with_age_limit / unused"
+  },
+  "run.raszka.own.alarm.fail": {
+   "value": 0.0049,
+   "round": "pct1",
+   "unit": "fraction",
+   "how": "two_checks.json: A / old alarm 2.5 / 30 / ours_with_age_limit / fail"
+  },
+  "run.raszka.own.alarm.unused": {
+   "value": 49.96,
+   "round": "int",
+   "unit": "cycles",
+   "how": "two_checks.json: A / old alarm 2.5 / 30 / ours_with_age_limit / unused"
+  },
+  "form.halves.divisions": {
+   "value": 16,
+   "round": "int",
+   "unit": "divisions",
+   "how": "all.json of RUL-S10: 30|0.1|states split, with and without the monitor / splits"
+  },
+  "form.halves.unused": {
+   "value": 13.129999999999999,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "all.json of RUL-S10: used_* / rows / 30|0.1|states split / excess, mean of the four sets"
+  },
+  "nets.u10.min": {
+   "value": 5.6561,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_10, least of the nine trained models"
+  },
+  "nets.u10.max": {
+   "value": 9.097,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_10, most of the nine trained models"
+  },
+  "nets.u10.own": {
+   "value": 6.423,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_10, nearest states"
+  },
+  "nets.u30.min": {
+   "value": 8.8032,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_30, least of the nine trained models"
+  },
+  "nets.u30.max": {
+   "value": 13.0414,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_30, most of the nine trained models"
+  },
+  "nets.u30.own": {
+   "value": 8.3928,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/same_halves.csv and accuracy.csv: unused_30, nearest states"
+  },
+  "nets.tau.test.10.min": {
+   "value": 0.0,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_test_rmse, lead time 10, level 0.1, min of the four sets"
+  },
+  "nets.tau.test.10.max": {
+   "value": 0.611,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_test_rmse, lead time 10, level 0.1, max of the four sets"
+  },
+  "nets.tau.test.30.min": {
+   "value": 0.389,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_test_rmse, lead time 30, level 0.1, min of the four sets"
+  },
+  "nets.tau.test.30.max": {
+   "value": 0.5,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_test_rmse, lead time 30, level 0.1, max of the four sets"
+  },
+  "nets.tau.oof.10.min": {
+   "value": 0.0,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_oof_rmse, lead time 10, level 0.1, min of the four sets"
+  },
+  "nets.tau.oof.10.max": {
+   "value": 0.667,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_oof_rmse, lead time 10, level 0.1, max of the four sets"
+  },
+  "nets.tau.oof.30.min": {
+   "value": 0.556,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_oof_rmse, lead time 30, level 0.1, min of the four sets"
+  },
+  "nets.tau.oof.30.max": {
+   "value": 0.778,
+   "round": ".1f",
+   "unit": "rank correlation",
+   "how": "nets/results/rank_agreement_exploratory.csv: tau_oof_rmse, lead time 30, level 0.1, max of the four sets"
+  },
+  "nets.mlp.fd001": {
+   "value": 2.00444,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD001, mlp minus cnnlstm"
+  },
+  "nets.mlp.fd001.low": {
+   "value": 0.56859,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD001, mlp minus cnnlstm.low"
+  },
+  "nets.mlp.fd001.high": {
+   "value": 3.99337,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD001, mlp minus cnnlstm.high"
+  },
+  "nets.mlp.fd004": {
+   "value": 2.18251,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD004, mlp minus cnnlstm"
+  },
+  "nets.mlp.fd004.low": {
+   "value": 0.94141,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD004, mlp minus cnnlstm.low"
+  },
+  "nets.mlp.fd004.high": {
+   "value": 2.90862,
+   "round": ".1f",
+   "unit": "cycles",
+   "how": "nets/results/comparisons.csv: wasted cycles, L=10, alpha=0.1, FD004, mlp minus cnnlstm.high"
+  },
+  "nets.true.fd002.min": {
+   "value": 23.12,
+   "round": "int",
+   "unit": "cycles",
+   "how": "nets/results/rmse_last_true_life_not_capped_exploratory.csv: FD002, with the age, min of the nine models"
+  },
+  "nets.true.fd002.max": {
+   "value": 26.83,
+   "round": "int",
+   "unit": "cycles",
+   "how": "nets/results/rmse_last_true_life_not_capped_exploratory.csv: FD002, with the age, max of the nine models"
+  },
+  "nets.true.fd004.min": {
+   "value": 23.96,
+   "round": "int",
+   "unit": "cycles",
+   "how": "nets/results/rmse_last_true_life_not_capped_exploratory.csv: FD004, with the age, min of the nine models"
+  },
+  "nets.true.fd004.max": {
+   "value": 29.06,
+   "round": "int",
+   "unit": "cycles",
+   "how": "nets/results/rmse_last_true_life_not_capped_exploratory.csv: FD004, with the age, max of the nine models"
+  },
+  "nets.fits": {
+   "value": 2488,
+   "round": ",d",
+   "unit": "fits",
+   "how": "nets/results/NETS_REPORT.md, section 6"
+  },
+  "nets.hours": {
+   "value": 40.5,
+   "round": "int",
+   "unit": "h",
+   "how": "nets/results/NETS_REPORT.md, section 6: processor hours of the trained models on two cores"
+  },
   "stat.known_none": {
-   "value": 0.098,
+   "value": 0.1034,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / known_mode_new_fleet / fail"
   },
   "stat.known_none.low": {
-   "value": 0.0662,
+   "value": 0.0721,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / known_mode_new_fleet / fail"
   },
   "stat.known_none.high": {
-   "value": 0.1324,
+   "value": 0.1373,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / known_mode_new_fleet / fail"
   },
   "stat.known_slack": {
-   "value": 0.009,
+   "value": 0.0088,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / slack / known_mode_new_fleet / fail"
@@ -2270,127 +2879,127 @@
    "how": "final.json: remedies / slack / known_mode_new_fleet / fail"
   },
   "stat.known_slack.high": {
-   "value": 0.0221,
+   "value": 0.0216,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / slack / known_mode_new_fleet / fail"
   },
   "stat.same_none": {
-   "value": 0.091,
+   "value": 0.0915,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / like_past / fail"
   },
   "stat.same_none.low": {
-   "value": 0.0584,
+   "value": 0.0614,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / like_past / fail"
   },
   "stat.same_none.high": {
-   "value": 0.1264,
+   "value": 0.1223,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: remedies / none / like_past / fail"
   },
   "stat.mode_none": {
-   "value": 0.9663,
+   "value": 0.9693,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states / fail"
   },
   "stat.mode_none.low": {
-   "value": 0.9467,
+   "value": 0.9513,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states / fail"
   },
   "stat.mode_none.high": {
-   "value": 0.984,
+   "value": 0.9854,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states / fail"
   },
   "stat.mode_trees": {
-   "value": 0.9558,
+   "value": 0.9553,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / trees / fail"
   },
   "stat.mode_trees.low": {
-   "value": 0.9348,
+   "value": 0.9335,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / trees / fail"
   },
   "stat.mode_trees.high": {
-   "value": 0.9752,
+   "value": 0.9748,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / trees / fail"
   },
   "stat.mode_plain": {
-   "value": 0.0673,
+   "value": 0.0633,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with check own start / fail"
   },
   "stat.mode_plain.low": {
-   "value": 0.043,
+   "value": 0.0411,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with check own start / fail"
   },
   "stat.mode_plain.high": {
-   "value": 0.0936,
+   "value": 0.0874,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with check own start / fail"
   },
   "stat.mode_mahalanobis": {
-   "value": 0.0263,
+   "value": 0.0241,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with mahalanobis own start / fail"
   },
   "stat.mode_mahalanobis.low": {
-   "value": 0.0158,
+   "value": 0.0134,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with mahalanobis own start / fail"
   },
   "stat.mode_mahalanobis.high": {
-   "value": 0.0382,
+   "value": 0.0363,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with mahalanobis own start / fail"
   },
   "stat.mode_residual": {
-   "value": 0.0411,
+   "value": 0.0451,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with residual own start / fail"
   },
   "stat.mode_residual.low": {
-   "value": 0.0272,
+   "value": 0.0309,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with residual own start / fail"
   },
   "stat.mode_residual.high": {
-   "value": 0.0564,
+   "value": 0.0604,
    "round": "pct1",
    "unit": "fraction",
    "how": "final.json: pooled_unknown_mode / states with residual own start / fail"
   },
   "run.minutes": {
-   "value": 160.5,
+   "value": 277.7,
    "round": "int",
    "unit": "min",
-   "how": "sum of the minutes in the run logs of RUL-S1, RUL-S2, RUL-S3a, RUL-S3b, RUL-S3c, RUL-S5a, RUL-S5b, RUL-S4a, RUL-S4c, RUL-S9a, RUL-S9b, RUL-S10, RUL-S11"
+   "how": "sum of the minutes in the run logs of RUL-22c, RUL-22d, RUL-23c, RUL-23d, RUL-24b, RUL-25c, RUL-25d, RUL-S1, RUL-S2, RUL-S3a, RUL-S3b, RUL-S3c, RUL-S5a, RUL-S5b, RUL-S4a, RUL-S4c, RUL-S9a, RUL-S9b, RUL-S10, RUL-S11, RUL-S12"
   },
   "run.hours": {
-   "value": 2.67,
+   "value": 4.63,
    "round": "word",
    "unit": "h",
    "how": "the same in hours"
@@ -2402,5 +3011,5 @@
    "how": "machine block printed by every run (ram_GB 51.0)"
   }
  },
- "script": "2a22947c4559881c4d7b4adecc3c078eb7eaba8448ac8bdcd22dfe2cfc41d438"
+ "script": "38be115ed15d71479589d5247f291d57797c69d244120899532d3c7874149fc8"
 }

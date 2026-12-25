@@ -1,0 +1,83 @@
+{
+ "source": "RUL-22c_cells and RUL-22d_edge_caps (24 December 20:40Z to 20:57Z), plan PLAN_JOBS.md, statements C1, C2, C3; formulas of judge.py; HUST has no row at the last cycle and is left out of C3",
+ "C1": {
+  "MATR": {
+   "mean": 407.99,
+   "plane": 362.53,
+   "trees": 185.91,
+   "vote": 258.86,
+   "age_only": 383.32,
+   "line": 1186.82,
+   "protocol": 321.77
+  },
+  "HUST": {
+   "mean": 146.66,
+   "plane": 194.34,
+   "trees": 117.08,
+   "vote": 153.94,
+   "age_only": 279.29,
+   "line": 582.37
+  },
+  "holds": {
+   "MATR": false,
+   "HUST": true
+  },
+  "verdict": "FAIL"
+ },
+ "C2": {
+  "FD001": {
+   "mean": 5.89,
+   "plane": 0.57
+  },
+  "FD002": {
+   "mean": 3.97,
+   "plane": 0.54
+  },
+  "FD003": {
+   "mean": 10.4,
+   "plane": -0.23
+  },
+  "FD004": {
+   "mean": 8.02,
+   "plane": 2.81
+  },
+  "MATR": {
+   "mean": 18.66,
+   "plane": -3.58
+  },
+  "HUST": {
+   "mean": 29.23,
+   "plane": -2.0
+  },
+  "verdict": "PASS"
+ },
+ "C3": {
+  "FD001": {
+   "error": 8.18,
+   "formula": 11.57,
+   "ratio": 0.707
+  },
+  "FD002": {
+   "error": 6.01,
+   "formula": 7.16,
+   "ratio": 0.839
+  },
+  "FD003": {
+   "error": 12.93,
+   "formula": 34.71,
+   "ratio": 0.372
+  },
+  "FD004": {
+   "error": 10.38,
+   "formula": 28.94,
+   "ratio": 0.359
+  },
+  "MATR": {
+   "error": 22.39,
+   "formula": 1143.68,
+   "ratio": 0.02
+  },
+  "mean ratio": 0.459,
+  "verdict": "FAIL"
+ }
+}

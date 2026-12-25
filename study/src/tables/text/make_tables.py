@@ -75,15 +75,15 @@ def check():
 def sealed():
     """table_sealed.csv of derive.py with the row of the rule "threshold or age limit" behind the monitors"""
     p = os.path.join(OUT, "table_sealed.csv"); q = [r for r in csv.DictReader(open(p)) if r["rule"] != "threshold or age limit"]; e = dict(rule="threshold or age limit"); [e.update({f"{x}_{a}": either("sealed", x)[b] for a, b in (("fail", "fail"), ("low", "low"), ("high", "high"), ("unused", "unused"))}) for x in "ab"]; e["b_never"] = 0.0
-    q.insert(3, {k: e[k] for k in q[0]}); write("table_sealed.csv", q)
+    q.insert(3, {k: e.get(k, "") for k in q[0]}); write("table_sealed.csv", [dict(r, gap="") for r in q])      # gap: an empty column that parts the two groups
 
 def running():
     """engines whose records end without a failure: share of failures and unused cycles at lead time 30, pooled over the four sets (deliver.py, table_running.csv). Raszka et al. count a replacement at a planned age as censoring; the run counted it as the end of a life, so these two cells stay empty (the citation check, 2026-12-24)"""
     R = {r["tag"]: r for r in rows("table_running.csv") if r.get("lead") == "30"}; S = (("long", "a"), ("short", "b"), ("age_rule", "c"), ("alarm", "d"))
     for r in csv.DictReader(open(os.path.join(OUT, "running_exact.csv"))):      # the same values with all digits (tools/derive_more.py), so that nothing is rounded twice
         for q in ("fail", "unused"): k_ = f"{r['scenario']}_{q}"; assert (TEN and r["tag"] == "limit 19 scaled") or abs(float(R[r["tag"]][k_]) - float(r[q])) < .0051, (r, k_); R[r["tag"]][k_] = r[q]
-    assert all(abs(float(R["limit 19 scaled"][f"{a}_unused"]) - float(R["limit 19"][f"{a}_unused"])) < 1 for a in ("long", "short", *(("age_rule",) if TEN else ()))), "text: the threshold after Raszka et al. leaves as much as ours with the age limit in the two studies and after the old age rule"
-    write("table_running.csv", [dict(rule=n, **{f"{b}_{q}": "" if (k, a) == ("limit 19 scaled", "age_rule") and not TEN else val(R.get(k), f"{a}_{q}") for a, b in S for q in ("fail", "unused")}) for k, n in (("known", "all lives known"), ("failed", "failed alone"), ("safe", "all, cautious score"), ("early 19", "early entrants"), ("limit 19", "with age limit"), ("limit 19 scaled", "after Raszka et al."))])
+    T2 = json.load(open(os.path.join(PAPER, "../../lead/results/two_checks.json")))["A"]; assert all(abs(T2[a]["30"]["raszka"]["unused"][0] - T2[a]["30"]["ours_with_age_limit"]["unused"][0]) < 1 for a in ("study 2.5", "study 1.75", "old age rule 2.5")), "text: the threshold after Raszka et al. leaves as much as ours with the age limit in the two studies and after the old age rule (same divisions, RUL-S10)"
+    write("table_running.csv", [dict(rule=n, gap="", gap1="", gap2="", gap3="", **{f"{b}_{q}": "" if (k, a) == ("limit 19 scaled", "age_rule") and not TEN else val(R.get(k), f"{a}_{q}") for a, b in S for q in ("fail", "unused")}) for k, n in (("known", "all lives known"), ("failed", "failed alone"), ("safe", "all, cautious score"), ("early 19", "early entrants"), ("limit 19", "with age limit"), ("limit 19 scaled", "after Raszka et al."))])
 
 def forms():
     """forms of the calibration with their bound, share of failures, largest share in one set at any lead time, and unused life (tools/derive_more.py, forms.csv)"""

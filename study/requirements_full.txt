@@ -2,9 +2,12 @@
 # Every program of this archive:   pip install -r requirements_full.txt
 h5py==3.14.0
 hypothesis==6.170.17
+lightgbm==4.6.0
+# nbformat: used by a side program, its version was not written down
 numpy==2.4.6
 pandas==2.2.3
 pytest==9.1.1
 requests==2.34.2
 scikit-learn==1.6.1
 scipy==1.16.3
+torch==2.14.1

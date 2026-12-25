@@ -4,46 +4,46 @@ FD001 to FD003,local linear fit (plane),100.0,100.0,
 FD001 to FD003,mean of the nearest states,100.0,100.0,
 FD001 to FD003,average of similar machines,100.0,100.0,
 FD001 to FD003,"whole machines, learned distance",100.0,100.0,
-FD001 to FD003,"local linear fit, whole machines",71.97,68.94,116.5676
+FD001 to FD003,"local linear fit, whole machines",70.91,67.73,106.8281
 FD001 to FD003,boosted trees,100.0,100.0,
-FD001 to FD003,age replacement,0.0,0.0,149.8258
-FD002 to FD004,nearest states,97.52,71.45,93.0667
-FD002 to FD004,local linear fit (plane),97.52,71.45,93.0667
+FD001 to FD003,age replacement,0.0,0.0,149.7591
+FD002 to FD004,nearest states,98.02,70.2,96.65
+FD002 to FD004,local linear fit (plane),98.02,70.2,96.65
 FD002 to FD004,mean of the nearest states,100.0,100.0,
 FD002 to FD004,average of similar machines,100.0,100.0,
 FD002 to FD004,"whole machines, learned distance",100.0,100.0,
-FD002 to FD004,"local linear fit, whole machines",77.56,68.98,44.0294
-FD002 to FD004,boosted trees,98.02,74.26,88.0
-FD002 to FD004,age replacement,0.0,0.0,141.7624
+FD002 to FD004,"local linear fit, whole machines",79.21,69.11,47.1238
+FD002 to FD004,boosted trees,97.62,72.67,90.3333
+FD002 to FD004,age replacement,0.0,0.0,141.8624
 "FD003: first mode recorded, second new",nearest states,100.0,100.0,
 "FD003: first mode recorded, second new",local linear fit (plane),100.0,100.0,
 "FD003: first mode recorded, second new",mean of the nearest states,100.0,100.0,
 "FD003: first mode recorded, second new",average of similar machines,100.0,100.0,
 "FD003: first mode recorded, second new","whole machines, learned distance",100.0,100.0,
-"FD003: first mode recorded, second new","local linear fit, whole machines",75.0,71.21,99.6364
-"FD003: first mode recorded, second new",boosted trees,100.0,96.21,
-"FD003: first mode recorded, second new",age replacement,0.0,0.0,147.6591
-"FD003: second mode recorded, first new",nearest states,100.0,100.0,
-"FD003: second mode recorded, first new",local linear fit (plane),100.0,99.7,
-"FD003: second mode recorded, first new",mean of the nearest states,100.0,100.0,
-"FD003: second mode recorded, first new",average of similar machines,100.0,83.33,
+"FD003: first mode recorded, second new","local linear fit, whole machines",64.77,57.2,95.2366
+"FD003: first mode recorded, second new",boosted trees,100.0,96.97,
+"FD003: first mode recorded, second new",age replacement,0.0,0.0,148.2424
+"FD003: second mode recorded, first new",nearest states,100.0,99.7,
+"FD003: second mode recorded, first new",local linear fit (plane),100.0,99.4,
+"FD003: second mode recorded, first new",mean of the nearest states,100.0,99.7,
+"FD003: second mode recorded, first new",average of similar machines,100.0,79.76,
 "FD003: second mode recorded, first new","whole machines, learned distance",100.0,98.81,
-"FD003: second mode recorded, first new","local linear fit, whole machines",100.0,95.83,
+"FD003: second mode recorded, first new","local linear fit, whole machines",100.0,96.13,
 "FD003: second mode recorded, first new",boosted trees,100.0,100.0,
-"FD003: second mode recorded, first new",age replacement,62.5,24.4,44.0
-"FD004: first mode recorded, second new",nearest states,99.75,97.03,68.0
-"FD004: first mode recorded, second new",local linear fit (plane),99.5,93.19,101.0
+"FD003: second mode recorded, first new",age replacement,61.9,23.36,44.0352
+"FD004: first mode recorded, second new",nearest states,99.7,96.73,88.6667
+"FD004: first mode recorded, second new",local linear fit (plane),99.41,93.27,116.5
 "FD004: first mode recorded, second new",mean of the nearest states,100.0,100.0,
 "FD004: first mode recorded, second new",average of similar machines,100.0,100.0,
 "FD004: first mode recorded, second new","whole machines, learned distance",100.0,100.0,
-"FD004: first mode recorded, second new","local linear fit, whole machines",88.86,77.48,62.7111
-"FD004: first mode recorded, second new",boosted trees,97.28,60.15,94.0909
-"FD004: first mode recorded, second new",age replacement,0.0,0.0,140.7624
-"FD004: second mode recorded, first new",nearest states,92.23,71.17,6.2754
-"FD004: second mode recorded, first new",local linear fit (plane),91.89,70.95,7.2778
-"FD004: second mode recorded, first new",mean of the nearest states,92.91,71.62,5.7143
-"FD004: second mode recorded, first new",average of similar machines,78.15,56.31,11.8144
-"FD004: second mode recorded, first new","whole machines, learned distance",92.79,71.62,5.3125
-"FD004: second mode recorded, first new","local linear fit, whole machines",84.68,64.19,14.0588
-"FD004: second mode recorded, first new",boosted trees,91.44,69.37,7.9737
-"FD004: second mode recorded, first new",age replacement,50.68,21.28,53.4566
+"FD004: first mode recorded, second new","local linear fit, whole machines",86.53,75.45,57.7794
+"FD004: first mode recorded, second new",boosted trees,97.03,59.21,93.4
+"FD004: first mode recorded, second new",age replacement,0.0,0.0,140.9624
+"FD004: second mode recorded, first new",nearest states,92.97,71.62,6.2885
+"FD004: second mode recorded, first new",local linear fit (plane),92.03,71.01,10.661
+"FD004: second mode recorded, first new",mean of the nearest states,93.65,72.36,5.7553
+"FD004: second mode recorded, first new",average of similar machines,77.57,54.46,12.3916
+"FD004: second mode recorded, first new","whole machines, learned distance",93.51,71.49,5.2917
+"FD004: second mode recorded, first new","local linear fit, whole machines",86.35,64.46,13.7525
+"FD004: second mode recorded, first new",boosted trees,91.49,69.19,8.0635
+"FD004: second mode recorded, first new",age replacement,50.95,21.76,53.3196

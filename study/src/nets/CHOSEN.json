@@ -1,0 +1,470 @@
+{
+ "FD001": {
+  "ridge": {
+   "cfg": {
+    "w": 50,
+    "l2": 100.0
+   },
+   "cv_rmse": 15.10529224395069,
+   "config": 4,
+   "epochs": 6
+  },
+  "gbm": {
+   "cfg": {
+    "w": 50,
+    "trees": 400,
+    "lr": 0.06,
+    "leaves": 7,
+    "leaf": 50,
+    "ff": 1.0,
+    "l2": 1.0
+   },
+   "cv_rmse": 11.530952525777764,
+   "config": 4,
+   "epochs": 6
+  },
+  "mlp": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 11.079896597359634,
+   "config": 4,
+   "epochs": 6
+  },
+  "cnn": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.5,
+    "ch": 16,
+    "k": 5,
+    "layers": 4
+   },
+   "cv_rmse": 13.087499482978304,
+   "config": "window 80",
+   "epochs": 15.0
+  },
+  "lstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.01,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 13.133389577727053,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "cnnlstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "ch": 32,
+    "hid": 64,
+    "k": 5
+   },
+   "cv_rmse": 12.80174565532206,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "tcn": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "ch": 32,
+    "levels": 4
+   },
+   "cv_rmse": 13.512405421832591,
+   "config": 3,
+   "epochs": 6
+  },
+  "transformer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "layers": 2
+   },
+   "cv_rmse": 13.777344370192852,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "dualmixer": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 32,
+    "layers": 6
+   },
+   "cv_rmse": 13.154510803255677,
+   "config": 1,
+   "epochs": 6
+  }
+ },
+ "FD002": {
+  "ridge": {
+   "cfg": {
+    "w": 80,
+    "l2": 100.0
+   },
+   "cv_rmse": 15.946520901938527,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "gbm": {
+   "cfg": {
+    "w": 80,
+    "trees": 400,
+    "lr": 0.06,
+    "leaves": 7,
+    "leaf": 50,
+    "ff": 1.0,
+    "l2": 1.0
+   },
+   "cv_rmse": 13.253858787561626,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "mlp": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 12.989834042963734,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "cnn": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.5,
+    "ch": 16,
+    "k": 5,
+    "layers": 4
+   },
+   "cv_rmse": 14.435377573683757,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "lstm": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.01,
+    "wd": 0.01,
+    "dropout": 0.3,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 15.51279631470732,
+   "config": "window 50",
+   "epochs": 3
+  },
+  "cnnlstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "ch": 32,
+    "hid": 64,
+    "k": 5
+   },
+   "cv_rmse": 13.411329532338502,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "tcn": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "ch": 32,
+    "levels": 4
+   },
+   "cv_rmse": 14.928214414484382,
+   "config": "window 80",
+   "epochs": 7.5
+  },
+  "transformer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "layers": 2
+   },
+   "cv_rmse": 14.333155063464249,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "dualmixer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 32,
+    "layers": 6
+   },
+   "cv_rmse": 13.785553416577825,
+   "config": "window 80",
+   "epochs": 3
+  }
+ },
+ "FD003": {
+  "ridge": {
+   "cfg": {
+    "w": 80,
+    "l2": 1.0
+   },
+   "cv_rmse": 14.239826154932164,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "gbm": {
+   "cfg": {
+    "w": 50,
+    "trees": 400,
+    "lr": 0.06,
+    "leaves": 7,
+    "leaf": 50,
+    "ff": 1.0,
+    "l2": 1.0
+   },
+   "cv_rmse": 11.244528700939346,
+   "config": 4,
+   "epochs": 6
+  },
+  "mlp": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 11.783546568496677,
+   "config": "window 50",
+   "epochs": 6
+  },
+  "cnn": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.3,
+    "ch": 16,
+    "k": 5,
+    "layers": 4
+   },
+   "cv_rmse": 12.042603039723332,
+   "config": "window 80",
+   "epochs": 15.0
+  },
+  "lstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.01,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 13.394525446629256,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "cnnlstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "ch": 32,
+    "hid": 64,
+    "k": 5
+   },
+   "cv_rmse": 12.783498277756202,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "tcn": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.003,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "ch": 32,
+    "levels": 4
+   },
+   "cv_rmse": 13.069925391685938,
+   "config": 4,
+   "epochs": 6
+  },
+  "transformer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "layers": 2
+   },
+   "cv_rmse": 13.560098461921267,
+   "config": "window 80",
+   "epochs": 6
+  },
+  "dualmixer": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 32,
+    "layers": 6
+   },
+   "cv_rmse": 12.096329162388022,
+   "config": 1,
+   "epochs": 6
+  }
+ },
+ "FD004": {
+  "ridge": {
+   "cfg": {
+    "w": 80,
+    "l2": 100.0
+   },
+   "cv_rmse": 16.902673089752252,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "gbm": {
+   "cfg": {
+    "w": 50,
+    "trees": 400,
+    "lr": 0.06,
+    "leaves": 7,
+    "leaf": 50,
+    "ff": 1.0,
+    "l2": 1.0
+   },
+   "cv_rmse": 13.597710133402293,
+   "config": "window 50",
+   "epochs": 3
+  },
+  "mlp": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 13.631305037845179,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "cnn": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.3,
+    "ch": 16,
+    "k": 5,
+    "layers": 4
+   },
+   "cv_rmse": 14.346826925580944,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "lstm": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.01,
+    "wd": 0.01,
+    "dropout": 0.0,
+    "hid": 64,
+    "layers": 2
+   },
+   "cv_rmse": 14.434703201878932,
+   "config": 4,
+   "epochs": 3
+  },
+  "cnnlstm": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "ch": 32,
+    "hid": 64,
+    "k": 5
+   },
+   "cv_rmse": 14.372060373421984,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "tcn": {
+   "cfg": {
+    "w": 50,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "ch": 32,
+    "levels": 4
+   },
+   "cv_rmse": 15.132478361487616,
+   "config": "window 50",
+   "epochs": 7.5
+  },
+  "transformer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.003,
+    "wd": 0.0001,
+    "dropout": 0.1,
+    "layers": 2
+   },
+   "cv_rmse": 15.14766566551653,
+   "config": "window 80",
+   "epochs": 3
+  },
+  "dualmixer": {
+   "cfg": {
+    "w": 80,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "dropout": 0.0,
+    "hid": 32,
+    "layers": 6
+   },
+   "cv_rmse": 14.314563406025012,
+   "config": "window 80",
+   "epochs": 3
+  }
+ }
+}

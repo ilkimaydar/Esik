@@ -1,0 +1,105 @@
+predictor,set,lead,unused,fail
+nearest states,FD001,10,3.9533,10.0
+nearest states,FD002,10,3.1906,10.0
+nearest states,FD003,10,5.9356,10.0
+nearest states,FD004,10,12.6124,9.6386
+nearest states,FD001,30,5.2267,10.0
+nearest states,FD002,30,5.5556,10.0
+nearest states,FD003,30,9.0067,10.0
+nearest states,FD004,30,13.7822,9.6386
+local linear fit (plane),FD001,10,2.6778,10.0
+local linear fit (plane),FD002,10,3.1906,10.0
+local linear fit (plane),FD003,10,5.9644,10.0
+local linear fit (plane),FD004,10,12.7422,9.6386
+local linear fit (plane),FD001,30,4.1178,10.0
+local linear fit (plane),FD002,30,5.5556,10.0
+local linear fit (plane),FD003,30,10.2489,10.0
+local linear fit (plane),FD004,30,13.8942,9.6386
+mean of the nearest states,FD001,10,4.5289,10.0
+mean of the nearest states,FD002,10,5.0641,10.0
+mean of the nearest states,FD003,10,4.8511,10.0
+mean of the nearest states,FD004,10,9.0249,9.6386
+mean of the nearest states,FD001,30,5.4711,10.0
+mean of the nearest states,FD002,30,6.8359,10.0
+mean of the nearest states,FD003,30,9.5178,10.0
+mean of the nearest states,FD004,30,11.4898,9.6386
+machine average,FD001,10,6.3222,10.0
+machine average,FD002,10,6.5778,10.0
+machine average,FD003,10,7.1956,10.0
+machine average,FD004,10,12.7307,9.6386
+machine average,FD001,30,14.8667,10.0
+machine average,FD002,30,15.9436,10.0
+machine average,FD003,30,18.6133,10.0
+machine average,FD004,30,20.2578,9.6386
+ridge,FD001,10,8.1089,10.0
+ridge,FD002,10,7.0179,10.0
+ridge,FD003,10,9.8622,10.0
+ridge,FD004,10,11.3991,9.6386
+ridge,FD001,30,12.4822,10.0
+ridge,FD002,30,12.3672,9.9231
+ridge,FD003,30,9.4067,10.0
+ridge,FD004,30,16.1609,9.6386
+gbm,FD001,10,4.0378,10.0
+gbm,FD002,10,5.0444,10.0
+gbm,FD003,10,4.3355,9.8
+gbm,FD004,10,9.864,9.6386
+gbm,FD001,30,7.8067,10.0
+gbm,FD002,30,8.2453,10.0
+gbm,FD003,30,7.3689,10.0
+gbm,FD004,30,11.792,9.6386
+mlp,FD001,10,5.7089,10.0
+mlp,FD002,10,5.2068,10.0
+mlp,FD003,10,6.14,10.0
+mlp,FD004,10,11.9609,9.6386
+mlp,FD001,30,7.642,9.8
+mlp,FD002,30,7.8188,10.0
+mlp,FD003,30,7.5111,10.0
+mlp,FD004,30,12.5242,9.5582
+cnn,FD001,10,6.0733,10.0
+cnn,FD002,10,8.4735,10.0
+cnn,FD003,10,5.8234,9.8
+cnn,FD004,10,11.4144,9.5582
+cnn,FD001,30,8.24,10.0
+cnn,FD002,30,13.7453,10.0
+cnn,FD003,30,7.8178,10.0
+cnn,FD004,30,12.8418,9.6386
+lstm,FD001,10,3.9711,10.0
+lstm,FD002,10,5.474,9.9231
+lstm,FD003,10,4.7,10.0
+lstm,FD004,10,9.2702,9.6386
+lstm,FD001,30,9.0889,10.0
+lstm,FD002,30,13.0617,9.9231
+lstm,FD003,30,12.96,10.0
+lstm,FD004,30,17.0551,9.6386
+cnnlstm,FD001,10,3.7,10.0
+cnnlstm,FD002,10,4.6854,9.9231
+cnnlstm,FD003,10,4.4667,10.0
+cnnlstm,FD004,10,9.7724,9.6386
+cnnlstm,FD001,30,8.32,10.0
+cnnlstm,FD002,30,9.0029,9.9231
+cnnlstm,FD003,30,8.86,10.0
+cnnlstm,FD004,30,13.9591,9.6386
+tcn,FD001,10,7.4145,9.8
+tcn,FD002,10,6.185,9.9231
+tcn,FD003,10,7.9356,10.0
+tcn,FD004,10,12.4142,9.6386
+tcn,FD001,30,10.9356,10.0
+tcn,FD002,30,10.5538,10.0
+tcn,FD003,30,11.0511,10.0
+tcn,FD004,30,15.0622,9.6386
+transformer,FD001,10,7.5511,10.0
+transformer,FD002,10,6.3222,10.0
+transformer,FD003,10,8.34,10.0
+transformer,FD004,10,12.2062,9.6386
+transformer,FD001,30,8.8956,10.0
+transformer,FD002,30,9.9433,9.9231
+transformer,FD003,30,12.94,10.0
+transformer,FD004,30,15.5628,9.5582
+dualmixer,FD001,10,8.0289,10.0
+dualmixer,FD002,10,8.1103,10.0
+dualmixer,FD003,10,7.2444,10.0
+dualmixer,FD004,10,11.7022,9.6386
+dualmixer,FD001,30,8.4,10.0
+dualmixer,FD002,30,10.135,10.0
+dualmixer,FD003,30,8.4299,9.8
+dualmixer,FD004,30,12.6932,9.5582

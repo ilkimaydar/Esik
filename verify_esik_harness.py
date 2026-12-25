@@ -37,6 +37,8 @@ def engines(name, folder):
 def main():
     r = run("-m", "esik.selftest")
     check("self test", r.returncode == 0, r.stdout.strip().split("\n")[-1])
+    r = run("-m", "pytest", "-q", "-p", "no:cacheprovider", "tests")
+    check("threshold, promise and replay against plain loops, on predictions that hypothesis draws", r.returncode == 0, r.stdout.strip().split("\n")[-1] + (r.stdout[-800:] + r.stderr[-400:] if r.returncode else ""))
     r = run("sync_metadata.py", "--check")
     check("name, author, version and addresses are the same in all files", r.returncode == 0, r.stdout.strip())
     import importlib

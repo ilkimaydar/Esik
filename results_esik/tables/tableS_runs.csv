@@ -1,5 +1,12 @@
 run,content,minutes,processor
-S1,"rule on the engine sets, all predictors; test engines",16.0,AMD EPYC 7B12
+23c,"rule on the engine sets, all predictors, 30 divisions",16.6,AMD EPYC 7B12
+25c,"unknown failure modes, 10 to 12 divisions",12.5,AMD EPYC 7B12
+25d,"first failures and rare modes, 10 divisions",30.9,AMD EPYC 7B12
+24b,"machines still running, 40 divisions",23.8,AMD EPYC 7B12
+23d,"rule on the cells with uncut lives, 30 divisions",12.9,AMD EPYC 7B12
+22d,test engines with three cuts; averages near the failure,4.8,AMD EPYC 7B12
+22c,accuracy over the life of the cells,12.1,AMD EPYC 7B12
+S1,"rule on the engine sets, choice by the replay; test engines",16.0,AMD EPYC 7B12
 S2,"unknown failure modes, first failures, rare modes",24.6,AMD EPYC 7B12
 S3a,cells with uncut lives; cells still running,12.4,AMD EPYC 7B12
 S3b,engines still running,4.2,AMD EPYC 7B12
@@ -12,3 +19,4 @@ S9a,"replay in every single division, engines",7.1,AMD EPYC 7B12
 S9b,"replay in every single division, cells",7.5,AMD EPYC 7B12
 S10,separate halves with the monitor; threshold after Raszka et al.,9.0,AMD EPYC 7B12
 S11,unknown failure modes with uncut lives,4.4,AMD EPYC 7B12
+S12,predictors of the article on the halves of the trained models,3.6,"Intel Xeon, 2.20 GHz"

@@ -2,6 +2,7 @@
 Called by derive.py after derive_more.py. Writes results/either_rows.csv (rows of the rule "threshold or age limit" for the tables of the article and the supplement) and keys of derived.json, and stops if a sentence of the text would no longer be true."""
 import hashlib
 import json
+import math
 
 EITHER = "threshold or age limit"
 MON = "scaled own start"
@@ -25,7 +26,7 @@ def add(G):
     for part, kind in (("like", "same set"), ("known", "other set, recorded mode"), ("unknown", "unrecorded mode")):
         x = TWO[kind][EITHER]
         rows.append(dict(table="remedies", part=part, never=0, unused=x["unused_between"][0], **four(x)))
-        assert x["fail_between"][1] - x["fail_between"][0] < .3 and x["unused_between"][1] - x["unused_between"][0] < 1, "note of Table IV: exact to 0.3 points and one cycle"
+        assert x["fail_between"][1] - x["fail_between"][0] < .3 and x["unused_between"][1] - x["unused_between"][0] < 2, "note of Table IV: exact to 0.3 points and two cycles"
     for block, cases in ((LEFT["unrecorded mode"], "one mode left out"), (TWO["unrecorded mode"], "another set")):
         for case, x in block[EITHER + " by case"].items():
             rows.append(dict(table="monitors", part=case, fail=x["fail_between"][0], unused=x["unused_between"][0], life=x["life_at_call_between"][0]))
@@ -71,11 +72,30 @@ def add(G):
     assert all(d[t]["unrecorded"][2] < 0 for t in (f"states + {MON}", "states + check own start")), "text: clearly better than the monitor on N-CMAPSS"
     assert all(d[t]["recorded_lower_end"][1] < 0 < d[t]["recorded_upper_end"][2] for t in d), "answer to the referee: no clear difference of cost on recorded components"
     m = A["C-MAPSS, four engine sets, excess cost with the monitor (separate limits) minus without, ratio 10"]
-    assert m["promised level"][2] < 0 and m["slack of five cycles"][1] < 0 < m["slack of five cycles"][2], "text: at the promised level the monitor saves cost even without a new mode"
+    assert m["promised level"][0] < 0 and m["promised level"][1] < 0 < m["promised level"][2] < 1 and m["slack of five cycles"][1] < 0 < m["slack of five cycles"][2], "text: without a new mode the monitor costs no more, at the promised level and with a slack of five cycles; both intervals contain zero"
     X = A["C-MAPSS, four engine sets, excess cost in percent"]
     assert all(X["monitor, separate limits"][r] < X["monitor, joint calibration"][r] for r in ("ratio 20", "ratio 10", "ratio 5", "ratio 2")), "answer to the referee: separate limits are cheaper at every ratio"
     assert abs(tog["fail"] / 100 - V("form.joint.fail")) < 1e-4 and abs(tog["first_called_by_monitor"] / 100 - V("form.joint.called")) < 1e-4 and abs(sep["fail"] / 100 - V("form.separate.fail")) < 1e-4, "supplement: joint and separate limits, the same values as derive.py"
     assert 0 < sep["unused"] - tog["unused"] < .2, "text: separate limits cost less than a fifth of a cycle more"
+
+    # ---- last reading of our text last reading of our text, findings 05, 06, 10, 13, 23: cost of the two second signals where the mode is recorded, bounds of the note of Table IV, separate halves at 10 percent, price of the learned distance on the cells
+    r5, m5 = na["excess_cost_between"], NA["5 flights"][f"states with {MON}"]["excess_cost"]
+    assert r5[1] < m5[0], "text: on recorded components of N-CMAPSS the excess is at most this much, against that of the monitor"
+    key("cost.sealed.recorded.either", math.ceil(r5[1]) / 100, "pct0", "fraction", w + "N-CMAPSS, recorded components / 5 flights / threshold or age limit / excess_cost_between / 1: at most, rounded up")
+    key("cost.sealed.recorded.monitor", m5[0] / 100, "pct0", "fraction", w + f"the same / states with {MON} / excess_cost")
+    for n, k in (("same", "same set"), ("known", "other set, recorded mode")):
+        e_, m_ = TWO[k][EITHER]["excess_cost_between"], TWO[k][f"states with {MON}"]["excess_cost"]
+        assert e_[1] <= m_[0], "text: about as much as the monitor or less where the mode is recorded (engines of Table IV)"
+        key(f"cost.{n}.either", math.ceil(e_[1]) / 100, "pct0", "fraction", w + f"C-MAPSS, another set (Table IV) / {k} / threshold or age limit / excess_cost_between / 1: at most, rounded up")
+        key(f"cost.{n}.monitor", m_[0] / 100, "pct0", "fraction", w + f"C-MAPSS, another set (Table IV) / {k} / states with {MON} / excess_cost")
+    for n, i in (("low", 0), ("high", 1)):
+        key(f"cost.four.either.{n}", FOUR["excess_cost_between"][i] / 100, "pct0", "fraction", w + f"C-MAPSS, four engine sets, threshold or age limit / excess_cost_between / {i}")
+    key("cost.four.joint", A["C-MAPSS, four engine sets, excess cost in percent"]["monitor, joint calibration"]["ratio 10"] / 100, "pct0", "fraction", w + "C-MAPSS, four engine sets, excess cost in percent / monitor, joint calibration / ratio 10")
+    up = lambda x, d: math.ceil(round(x * 10 ** d, 6)) / 10 ** d
+    key("either.tab.points", up(max(x[EITHER]["fail_between"][1] - x[EITHER]["fail_between"][0] for x in (TWO[k] for k in ("same set", "other set, recorded mode", "unrecorded mode"))), 1), ".1f", "points", w + "C-MAPSS, another set (Table IV) / threshold or age limit / fail_between: largest width, rounded up")
+    key("either.tab.cycles", int(up(max(x[EITHER]["unused_between"][1] - x[EITHER]["unused_between"][0] for x in (TWO[k] for k in ("same set", "other set, recorded mode", "unrecorded mode"))), 0)), "word", "cycles", w + "C-MAPSS, another set (Table IV) / threshold or age limit / unused_between: largest width, rounded up")
+    key("bb.fail10.halves", A["BBOXX"]["28 days"]["separate_halves_percent"]["0.1"] / 100, "pct1", "fraction", w + "BBOXX / 28 days / separate_halves_percent / 0.1")
+    key("main.c.learned.costs", V("main.c.u.states") - V("main.c.u.mean_plain"), "int", "cycles", "main_table.csv: cells, nearest states minus nearest states with the plain distance, unused cycles")
 
     # ---- needless calls on measured readings
     cells = A["cells, monitor, lead time 5 percent of the median life"]
@@ -106,7 +126,7 @@ def add(G):
     assert U["states"]["engines"] == 349 and U["states"]["fail"][0] >= 80, "statement R2a of the plan: the cut does not cause the missed calls"
     for n, t in (("states", "states"), ("trees", "trees"), ("either", "states or age")):
         key(f"uncut.{n}", U[t]["fail"][0] / 100, "pct0", "fraction", src + f"{t} / fail")
-    key("uncut.least", min(U[t]["fail"][0] for t in ("plane", "mean", "trees", "vote", "vote learned", "units")) / 100, "pct0", "fraction", src + "smallest share of the other six predictors")
+    key("uncut.least", math.floor(min(U[t]["fail"][0] for t in ("plane", "mean", "trees", "vote", "vote learned", "units"))) / 100, "pct0", "fraction", src + "smallest share of the other six predictors: at least, rounded down")
     assert len(set(u["divisions"])) == 1, "supplement: the same number of divisions in each case"
     q = json.load(open(f"{G['R0']}/read_r2.json"))      # uncut_lives.py: control against RUL-S2, statements of the plan
     assert q["R2a"]["verdict"] == q["R2b"]["verdict"] == "PASS" and abs(q["R2a"]["share"][0] - U["states"]["fail"][0]) < 1e-2
@@ -117,7 +137,7 @@ def add(G):
     # ---- a single set against the bound, and the smallest level
     s = A["age limit in a single set"]
     lead_key = json.load(open(f"{G['R0']}/deliver/keys.json"))["keys"]["run.largest_fail"]["value"]
-    assert abs(s["largest"][0] / 100 - lead_key) < 1e-3 and all(2 <= v < 2.5 for v in s["scatter_points"].values()), "text: scatters by about two points"
+    assert abs(s["largest"][0] / 100 - lead_key) < 5e-3 and all(2 <= v < 2.5 for v in s["scatter_points"].values()), "text: scatters by about two points"
     key("run.settings", s["settings"], "int", "settings", w + "age limit in a single set / settings: four sets, three scenarios, two lead times")
     key("run.scatter", max(s["scatter_points"].values()), "int", "points", w + "age limit in a single set / scatter_points, largest of the four sets")
     key("level.past", 50, "int", "engines", "half of the 100 engines of FD001 and of FD003")

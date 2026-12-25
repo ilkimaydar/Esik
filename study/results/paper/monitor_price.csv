@@ -1,6 +1,6 @@
 monitor,price,low,high
-check own start,0.553,0.194,1.095
-mahalanobis own start,1.515,0.796,2.405
-residual own start,2.293,1.606,3.131
-scaled own start,4.382,2.76,6.253
-check,2.032,1.158,3.152
+check own start,0.551,0.181,1.116
+mahalanobis own start,1.511,0.739,2.456
+residual own start,2.608,1.841,3.548
+scaled own start,4.59,2.915,6.566
+check,1.961,1.094,3.078

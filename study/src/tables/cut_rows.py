@@ -19,7 +19,7 @@ def main():
     from recount import NAMES, SHORT                                       # the rules of the four main tables and of the derived numbers
     asked |= set(NAMES.values()) | set(SHORT.values()) | {"states at the lead time", "trees at the lead time", "states split"}
     for p in sorted(glob.glob(os.path.join(ROOT, "results", "runs", "*", "*"))):
-        if os.path.basename(os.path.dirname(p)) in ("S4a", "S4c", "S9a", "S9b") or os.path.basename(os.path.dirname(p)) == "S10" and not os.path.basename(p).startswith("running_"):
+        if os.path.basename(os.path.dirname(p)) in ("S4a", "S4c", "S9a", "S9b", "S12", "22c", "22d", "23d", "51", "short") or os.path.basename(os.path.dirname(p)) == "S10" and not os.path.basename(p).startswith("running_"):
             continue
         name, q = os.path.basename(p), os.path.join(target, os.path.basename(os.path.dirname(p)), os.path.basename(p))
         os.makedirs(os.path.dirname(q), exist_ok=True)

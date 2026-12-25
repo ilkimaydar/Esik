@@ -1,0 +1,3970 @@
+[
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": 0,
+  "cv_rmse": 15.193358786527153,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 10,
+   "k": 10,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": 1,
+  "cv_rmse": 15.78034567713554,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": 2,
+  "cv_rmse": 14.268089006268202,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": 3,
+  "cv_rmse": 14.764518026252736,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": 4,
+  "cv_rmse": 15.000743514816527,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": 0,
+  "cv_rmse": 15.830158896576398,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": 1,
+  "cv_rmse": 16.150903327440286,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": 2,
+  "cv_rmse": 16.725707055905826,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 48,
+   "hid": 32,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": 3,
+  "cv_rmse": 16.352036312035185,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": 4,
+  "cv_rmse": 16.720748060734085,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 32,
+   "k": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": 0,
+  "cv_rmse": 15.164143535523078,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": 1,
+  "cv_rmse": 13.154510803255677,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": 2,
+  "cv_rmse": 14.813026416913088,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": 3,
+  "cv_rmse": 14.043169347668655,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": 4,
+  "cv_rmse": 14.861263437129484,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": 0,
+  "cv_rmse": 13.661351905815517,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 50,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": 1,
+  "cv_rmse": 13.843639421905076,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.06,
+   "leaves": 31,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": 2,
+  "cv_rmse": 13.609302143468899,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": 3,
+  "cv_rmse": 13.781791700871805,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 0.3,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": 4,
+  "cv_rmse": 11.530952525777764,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": 0,
+  "cv_rmse": 15.706616492843136,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": 1,
+  "cv_rmse": 14.451289435818374,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": 2,
+  "cv_rmse": 16.91694137658723,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": 3,
+  "cv_rmse": 15.81033255743204,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": 4,
+  "cv_rmse": 13.214805898682673,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": 0,
+  "cv_rmse": 13.543595552366178,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": 1,
+  "cv_rmse": 14.17129936229509,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 256,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": 2,
+  "cv_rmse": 13.60673184214175,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": 3,
+  "cv_rmse": 11.864740992919723,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": 4,
+  "cv_rmse": 11.079896597359634,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": 0,
+  "cv_rmse": 16.23316506730536,
+  "cfg": {
+   "w": 30,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": 1,
+  "cv_rmse": 15.107675699467187,
+  "cfg": {
+   "w": 50,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": 2,
+  "cv_rmse": 16.23183205096805,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": 3,
+  "cv_rmse": 15.148855227384564,
+  "cfg": {
+   "w": 50,
+   "l2": 1000.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": 4,
+  "cv_rmse": 15.10529224395069,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": 0,
+  "cv_rmse": 16.539390300514697,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": 1,
+  "cv_rmse": 19.082470180723064,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": 2,
+  "cv_rmse": 16.760743346296536,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 24,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": 3,
+  "cv_rmse": 13.512405421832591,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": 4,
+  "cv_rmse": 13.804211799031764,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": 0,
+  "cv_rmse": 17.24671824003486,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": 1,
+  "cv_rmse": 17.179088785693718,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": 2,
+  "cv_rmse": 19.963714295749682,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": 3,
+  "cv_rmse": 18.564207070073184,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": 4,
+  "cv_rmse": 17.44666322112585,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": 0,
+  "cv_rmse": 17.192225183842105,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 10,
+   "k": 10,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": 1,
+  "cv_rmse": 17.752986834428942,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": 2,
+  "cv_rmse": 16.007768491934893,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": 3,
+  "cv_rmse": 16.665525711714356,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": 4,
+  "cv_rmse": 16.573916707577364,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": 0,
+  "cv_rmse": 16.65403201214398,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": 1,
+  "cv_rmse": 17.37027296498149,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": 2,
+  "cv_rmse": 17.2972769418536,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 48,
+   "hid": 32,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": 3,
+  "cv_rmse": 17.510956742888773,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": 4,
+  "cv_rmse": 17.35617020541397,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 32,
+   "k": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": 0,
+  "cv_rmse": 16.960861498639485,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": 1,
+  "cv_rmse": 14.239122745209325,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": 2,
+  "cv_rmse": 16.83888715571657,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": 3,
+  "cv_rmse": 16.251079424662986,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": 4,
+  "cv_rmse": 16.9429501842067,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": 0,
+  "cv_rmse": 15.784927689406276,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 50,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": 1,
+  "cv_rmse": 16.070002758048343,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.06,
+   "leaves": 31,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": 2,
+  "cv_rmse": 15.812805690639294,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": 3,
+  "cv_rmse": 16.201383524816816,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 0.3,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": 4,
+  "cv_rmse": 13.802029867143156,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": 0,
+  "cv_rmse": 16.716438197175286,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": 1,
+  "cv_rmse": 15.565935397686719,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": 2,
+  "cv_rmse": 16.710969046758326,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": 3,
+  "cv_rmse": 17.415877851882883,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": 4,
+  "cv_rmse": 16.859113043924,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": 0,
+  "cv_rmse": 16.096640834481946,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": 1,
+  "cv_rmse": 16.298325700789043,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 256,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": 2,
+  "cv_rmse": 16.211621917903347,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": 3,
+  "cv_rmse": 14.355389492068252,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": 4,
+  "cv_rmse": 14.022589936496113,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": 0,
+  "cv_rmse": 17.64971109516287,
+  "cfg": {
+   "w": 30,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": 1,
+  "cv_rmse": 16.277463046986256,
+  "cfg": {
+   "w": 50,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": 2,
+  "cv_rmse": 17.651017692274053,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": 3,
+  "cv_rmse": 16.286160336818078,
+  "cfg": {
+   "w": 50,
+   "l2": 1000.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": 4,
+  "cv_rmse": 16.272686771887205,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": 0,
+  "cv_rmse": 17.487060951709807,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": 1,
+  "cv_rmse": 19.625815932624583,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": 2,
+  "cv_rmse": 18.013001976164222,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 24,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": 3,
+  "cv_rmse": 15.118247709261489,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": 4,
+  "cv_rmse": 15.147501346706258,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": 0,
+  "cv_rmse": 17.848703516895345,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": 1,
+  "cv_rmse": 18.036451257750134,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": 2,
+  "cv_rmse": 20.591465214914194,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": 3,
+  "cv_rmse": 19.452248002505623,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": 4,
+  "cv_rmse": 18.621610160040213,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": 0,
+  "cv_rmse": 14.311841258497846,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 10,
+   "k": 10,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": 1,
+  "cv_rmse": 15.146901331009195,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": 2,
+  "cv_rmse": 14.36376671834202,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": 3,
+  "cv_rmse": 13.9187700944689,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": 4,
+  "cv_rmse": 14.01351218308294,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": 0,
+  "cv_rmse": 14.666800732273698,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": 1,
+  "cv_rmse": 15.296431320586647,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": 2,
+  "cv_rmse": 16.927402487440038,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 48,
+   "hid": 32,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": 3,
+  "cv_rmse": 16.361599613507863,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": 4,
+  "cv_rmse": 16.129750443089765,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 32,
+   "k": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": 0,
+  "cv_rmse": 13.439809807448494,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": 1,
+  "cv_rmse": 12.096329162388022,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": 2,
+  "cv_rmse": 13.136208933142985,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": 3,
+  "cv_rmse": 12.314671343723818,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": 4,
+  "cv_rmse": 12.999454777701978,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": 0,
+  "cv_rmse": 12.545915433298186,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 50,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": 1,
+  "cv_rmse": 12.70960172427489,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.06,
+   "leaves": 31,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": 2,
+  "cv_rmse": 12.568921365161158,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": 3,
+  "cv_rmse": 12.706100164483889,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 0.3,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": 4,
+  "cv_rmse": 11.244528700939346,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": 0,
+  "cv_rmse": 14.885787817650076,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": 1,
+  "cv_rmse": 14.956904568155032,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": 2,
+  "cv_rmse": 16.126591487378665,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": 3,
+  "cv_rmse": 15.102541500226861,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": 4,
+  "cv_rmse": 14.119525895893162,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": 0,
+  "cv_rmse": 12.509242626459836,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": 1,
+  "cv_rmse": 12.633160344780224,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 256,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": 2,
+  "cv_rmse": 12.460870453093193,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": 3,
+  "cv_rmse": 11.932632733573216,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": 4,
+  "cv_rmse": 11.843137469407166,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": 0,
+  "cv_rmse": 15.355640560304519,
+  "cfg": {
+   "w": 30,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": 1,
+  "cv_rmse": 14.24188247437127,
+  "cfg": {
+   "w": 50,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": 2,
+  "cv_rmse": 15.35697007630714,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": 3,
+  "cv_rmse": 14.429629934975637,
+  "cfg": {
+   "w": 50,
+   "l2": 1000.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": 4,
+  "cv_rmse": 14.242775613497198,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": 0,
+  "cv_rmse": 15.504710805921945,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": 1,
+  "cv_rmse": 17.36732976485986,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": 2,
+  "cv_rmse": 15.373480400320236,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 24,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": 3,
+  "cv_rmse": 13.334475235576773,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": 4,
+  "cv_rmse": 13.069925391685938,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": 0,
+  "cv_rmse": 15.887046394958883,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": 1,
+  "cv_rmse": 15.79047361537467,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": 2,
+  "cv_rmse": 17.574465329724767,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": 3,
+  "cv_rmse": 17.053919129725053,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": 4,
+  "cv_rmse": 15.800233730607161,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": 0,
+  "cv_rmse": 17.56373929411646,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 10,
+   "k": 10,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": 1,
+  "cv_rmse": 17.940238984222347,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": 2,
+  "cv_rmse": 17.134028477239333,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": 3,
+  "cv_rmse": 16.515918929480666,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": 4,
+  "cv_rmse": 17.0496493314177,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": 0,
+  "cv_rmse": 16.089916778870368,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": 1,
+  "cv_rmse": 16.198002847088002,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": 2,
+  "cv_rmse": 17.146546962834005,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "ch": 48,
+   "hid": 32,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": 3,
+  "cv_rmse": 17.490695438145668,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": 4,
+  "cv_rmse": 16.66906969920288,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 48,
+   "hid": 32,
+   "k": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": 0,
+  "cv_rmse": 16.051980689909684,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": 1,
+  "cv_rmse": 14.404720084454405,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": 2,
+  "cv_rmse": 16.09369122131421,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": 3,
+  "cv_rmse": 15.240383837604453,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": 4,
+  "cv_rmse": 16.026714159931498,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 32,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": 0,
+  "cv_rmse": 14.882431293147215,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 50,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": 1,
+  "cv_rmse": 14.920316791758667,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.06,
+   "leaves": 31,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": 2,
+  "cv_rmse": 14.933031093243494,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 15,
+   "leaf": 200,
+   "ff": 0.6,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": 3,
+  "cv_rmse": 15.40183688126733,
+  "cfg": {
+   "w": 30,
+   "trees": 200,
+   "lr": 0.03,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 0.3,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": 4,
+  "cv_rmse": 13.649973766168237,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": 0,
+  "cv_rmse": 16.131722693163226,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": 1,
+  "cv_rmse": 16.186709683786205,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": 2,
+  "cv_rmse": 16.811269585948626,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": 3,
+  "cv_rmse": 16.384142065494583,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "hid": 64,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": 4,
+  "cv_rmse": 14.434703201878932,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": 0,
+  "cv_rmse": 15.052485061904513,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": 1,
+  "cv_rmse": 15.335922012490633,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "hid": 256,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": 2,
+  "cv_rmse": 15.411945016038347,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 3
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": 3,
+  "cv_rmse": 14.33138989204319,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "hid": 128,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": 4,
+  "cv_rmse": 13.731411000675207,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": 0,
+  "cv_rmse": 18.40057219335958,
+  "cfg": {
+   "w": 30,
+   "l2": 10.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": 1,
+  "cv_rmse": 17.274766230339893,
+  "cfg": {
+   "w": 50,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": 2,
+  "cv_rmse": 18.40229144664764,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": 3,
+  "cv_rmse": 17.361380061515735,
+  "cfg": {
+   "w": 50,
+   "l2": 1000.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": 4,
+  "cv_rmse": 17.25702546831205,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": 0,
+  "cv_rmse": 16.976049563286296,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": 1,
+  "cv_rmse": 18.800443470851505,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": 2,
+  "cv_rmse": 17.557927346783366,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 24,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": 3,
+  "cv_rmse": 15.17412480127138,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": 4,
+  "cv_rmse": 15.18814798632709,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": 0,
+  "cv_rmse": 16.765775110056595,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": 1,
+  "cv_rmse": 17.25233672266232,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": 2,
+  "cv_rmse": 19.12507278690383,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": 3,
+  "cv_rmse": 18.428801143188913,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.1,
+   "layers": 1
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": 4,
+  "cv_rmse": 17.691655430616514,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": "window 30",
+  "cv_rmse": 15.845462011439624,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": "window 50",
+  "cv_rmse": 14.30507302355605,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnn",
+  "config": "window 80",
+  "cv_rmse": 13.087499482978304,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": "window 30",
+  "cv_rmse": 16.161310850890786,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": "window 50",
+  "cv_rmse": 12.887322421338805,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "cnnlstm",
+  "config": "window 80",
+  "cv_rmse": 12.80174565532206,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": "window 30",
+  "cv_rmse": 15.159551569280907,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": "window 50",
+  "cv_rmse": 13.26902312223747,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "dualmixer",
+  "config": "window 80",
+  "cv_rmse": 14.319332057079437,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": "window 30",
+  "cv_rmse": 13.886333791211788,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": "window 50",
+  "cv_rmse": 11.543553251763955,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "gbm",
+  "config": "window 80",
+  "cv_rmse": 12.010416424550197,
+  "cfg": {
+   "w": 80,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": "window 30",
+  "cv_rmse": 15.269186995873275,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": "window 50",
+  "cv_rmse": 13.25101738843125,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "lstm",
+  "config": "window 80",
+  "cv_rmse": 13.133389577727053,
+  "cfg": {
+   "w": 80,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": "window 30",
+  "cv_rmse": 13.73451608682937,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": "window 50",
+  "cv_rmse": 11.17303175534363,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "mlp",
+  "config": "window 80",
+  "cv_rmse": 11.60247650446132,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": "window 30",
+  "cv_rmse": 16.23183205096805,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": "window 50",
+  "cv_rmse": 15.10529224395069,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "ridge",
+  "config": "window 80",
+  "cv_rmse": 15.555876272381838,
+  "cfg": {
+   "w": 80,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": "window 30",
+  "cv_rmse": 14.97121582012635,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": "window 50",
+  "cv_rmse": 13.891520996331026,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "tcn",
+  "config": "window 80",
+  "cv_rmse": 13.922435249870107,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": "window 30",
+  "cv_rmse": 17.23727471792319,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": "window 50",
+  "cv_rmse": 14.961051745207941,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD001",
+  "model": "transformer",
+  "config": "window 80",
+  "cv_rmse": 13.777344370192852,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": "window 30",
+  "cv_rmse": 17.713677936038778,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": "window 50",
+  "cv_rmse": 16.25900849534932,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnn",
+  "config": "window 80",
+  "cv_rmse": 14.435377573683757,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.5,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": "window 30",
+  "cv_rmse": 16.928180804198174,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": "window 50",
+  "cv_rmse": 14.223188977205394,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "cnnlstm",
+  "config": "window 80",
+  "cv_rmse": 13.411329532338502,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": "window 30",
+  "cv_rmse": 16.897959905011373,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": "window 50",
+  "cv_rmse": 14.398054747695246,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "dualmixer",
+  "config": "window 80",
+  "cv_rmse": 13.785553416577825,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": "window 30",
+  "cv_rmse": 15.955510107493932,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": "window 50",
+  "cv_rmse": 13.849199722542997,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "gbm",
+  "config": "window 80",
+  "cv_rmse": 13.253858787561626,
+  "cfg": {
+   "w": 80,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": "window 30",
+  "cv_rmse": 17.626355713245694,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": "window 50",
+  "cv_rmse": 15.51279631470732,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "lstm",
+  "config": "window 80",
+  "cv_rmse": 15.916979641587512,
+  "cfg": {
+   "w": 80,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.3,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": "window 30",
+  "cv_rmse": 16.05988777019189,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": "window 50",
+  "cv_rmse": 13.956106440013826,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "mlp",
+  "config": "window 80",
+  "cv_rmse": 12.989834042963734,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": "window 30",
+  "cv_rmse": 17.651017692274053,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": "window 50",
+  "cv_rmse": 16.272686771887205,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "ridge",
+  "config": "window 80",
+  "cv_rmse": 15.946520901938527,
+  "cfg": {
+   "w": 80,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": "window 30",
+  "cv_rmse": 16.57994256826694,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": "window 50",
+  "cv_rmse": 15.147956668897194,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "tcn",
+  "config": "window 80",
+  "cv_rmse": 14.928214414484382,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": "window 30",
+  "cv_rmse": 17.632010109154848,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": "window 50",
+  "cv_rmse": 15.546855387931178,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD002",
+  "model": "transformer",
+  "config": "window 80",
+  "cv_rmse": 14.333155063464249,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": "window 30",
+  "cv_rmse": 13.796854615852558,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": "window 50",
+  "cv_rmse": 12.599669534226345,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnn",
+  "config": "window 80",
+  "cv_rmse": 12.042603039723332,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": "window 30",
+  "cv_rmse": 14.060952825272956,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": "window 50",
+  "cv_rmse": 13.026052723203476,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "cnnlstm",
+  "config": "window 80",
+  "cv_rmse": 12.783498277756202,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": "window 30",
+  "cv_rmse": 13.315835747600707,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": "window 50",
+  "cv_rmse": 12.404598430572758,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "dualmixer",
+  "config": "window 80",
+  "cv_rmse": 12.278699103247082,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": "window 30",
+  "cv_rmse": 12.61442350265866,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": "window 50",
+  "cv_rmse": 11.293200326885566,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "gbm",
+  "config": "window 80",
+  "cv_rmse": 12.336666051787056,
+  "cfg": {
+   "w": 80,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": "window 30",
+  "cv_rmse": 14.897254375668426,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": "window 50",
+  "cv_rmse": 13.65965461397561,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "lstm",
+  "config": "window 80",
+  "cv_rmse": 13.394525446629256,
+  "cfg": {
+   "w": 80,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": "window 30",
+  "cv_rmse": 12.483473135623093,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": "window 50",
+  "cv_rmse": 11.783546568496677,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "mlp",
+  "config": "window 80",
+  "cv_rmse": 12.13459592021546,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": "window 30",
+  "cv_rmse": 15.356372517864422,
+  "cfg": {
+   "w": 30,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": "window 50",
+  "cv_rmse": 14.24188247437127,
+  "cfg": {
+   "w": 50,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "ridge",
+  "config": "window 80",
+  "cv_rmse": 14.239826154932164,
+  "cfg": {
+   "w": 80,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": "window 30",
+  "cv_rmse": 14.173020099383862,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": "window 50",
+  "cv_rmse": 13.31493954469221,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "tcn",
+  "config": "window 80",
+  "cv_rmse": 13.554565435279589,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": "window 30",
+  "cv_rmse": 16.06654698361336,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": "window 50",
+  "cv_rmse": 14.218520455464484,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD003",
+  "model": "transformer",
+  "config": "window 80",
+  "cv_rmse": 13.560098461921267,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": "window 30",
+  "cv_rmse": 16.07725787544309,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": "window 50",
+  "cv_rmse": 15.704999987322134,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnn",
+  "config": "window 80",
+  "cv_rmse": 14.346826925580944,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.3,
+   "ch": 16,
+   "k": 5,
+   "layers": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": "window 30",
+  "cv_rmse": 15.942560447251234,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": "window 50",
+  "cv_rmse": 14.423625682381541,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "cnnlstm",
+  "config": "window 80",
+  "cv_rmse": 14.372060373421984,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "ch": 32,
+   "hid": 64,
+   "k": 5
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": "window 30",
+  "cv_rmse": 16.01703214035213,
+  "cfg": {
+   "w": 30,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": "window 50",
+  "cv_rmse": 14.537702981179688,
+  "cfg": {
+   "w": 50,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "dualmixer",
+  "config": "window 80",
+  "cv_rmse": 14.314563406025012,
+  "cfg": {
+   "w": 80,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 32,
+   "layers": 6
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": "window 30",
+  "cv_rmse": 15.002367812273333,
+  "cfg": {
+   "w": 30,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": "window 50",
+  "cv_rmse": 13.597710133402293,
+  "cfg": {
+   "w": 50,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "gbm",
+  "config": "window 80",
+  "cv_rmse": 13.899453147606518,
+  "cfg": {
+   "w": 80,
+   "trees": 400,
+   "lr": 0.06,
+   "leaves": 7,
+   "leaf": 50,
+   "ff": 1.0,
+   "l2": 1.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": "window 30",
+  "cv_rmse": 15.480251798055816,
+  "cfg": {
+   "w": 30,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": "window 50",
+  "cv_rmse": 14.524903155850549,
+  "cfg": {
+   "w": 50,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "lstm",
+  "config": "window 80",
+  "cv_rmse": 15.698168363014853,
+  "cfg": {
+   "w": 80,
+   "lr": 0.01,
+   "wd": 0.01,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": "window 30",
+  "cv_rmse": 15.07402436227618,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": "window 50",
+  "cv_rmse": 13.91261202014614,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "mlp",
+  "config": "window 80",
+  "cv_rmse": 13.631305037845179,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "hid": 64,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": "window 30",
+  "cv_rmse": 18.40229144664764,
+  "cfg": {
+   "w": 30,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": "window 50",
+  "cv_rmse": 17.25702546831205,
+  "cfg": {
+   "w": 50,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "ridge",
+  "config": "window 80",
+  "cv_rmse": 16.902673089752252,
+  "cfg": {
+   "w": 80,
+   "l2": 100.0
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": "window 30",
+  "cv_rmse": 16.122735002611016,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": "window 50",
+  "cv_rmse": 15.132478361487616,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "tcn",
+  "config": "window 80",
+  "cv_rmse": 15.387977592661512,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.0,
+   "ch": 32,
+   "levels": 4
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": "window 30",
+  "cv_rmse": 16.52200704015943,
+  "cfg": {
+   "w": 30,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": "window 50",
+  "cv_rmse": 15.332639557700851,
+  "cfg": {
+   "w": 50,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ },
+ {
+  "ds": "FD004",
+  "model": "transformer",
+  "config": "window 80",
+  "cv_rmse": 15.14766566551653,
+  "cfg": {
+   "w": 80,
+   "lr": 0.003,
+   "wd": 0.0001,
+   "dropout": 0.1,
+   "layers": 2
+  }
+ }
+]

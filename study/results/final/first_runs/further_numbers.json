@@ -1,0 +1,1840 @@
+{
+ "2 Table V, age replacement": {
+  "same set": {
+   "engines": 261,
+   "fail": [
+    7.92,
+    4.73,
+    11.24
+   ],
+   "never": 0.0,
+   "unused": [
+    56.25,
+    51.25,
+    61.59
+   ]
+  },
+  "other set, recorded mode": {
+   "engines": 204,
+   "fail": [
+    8.17,
+    4.74,
+    12.17
+   ],
+   "never": 0.0,
+   "unused": [
+    63.33,
+    56.82,
+    70.23
+   ]
+  },
+  "other set, unrecorded mode": {
+   "engines": 145,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    144.21,
+    131.37,
+    157.29
+   ]
+  }
+ },
+ "2 Table V, monitor (joint)": {
+  "same set": {
+   "engines": 261,
+   "fail": [
+    8.33,
+    5.27,
+    11.75
+   ],
+   "never": 0.0,
+   "unused": [
+    7.58,
+    6.13,
+    9.23
+   ]
+  },
+  "other set, recorded mode": {
+   "engines": 204,
+   "fail": [
+    9.4,
+    6.21,
+    12.75
+   ],
+   "never": 0.0,
+   "unused": [
+    6.27,
+    5.31,
+    7.46
+   ]
+  },
+  "other set, unrecorded mode": {
+   "engines": 145,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    144.65,
+    132.9,
+    156.37
+   ]
+  }
+ },
+ "2 one mode left out, age replacement": {
+  "FD003mode1_to_mode2": {
+   "engines": 44,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    147.66,
+    121.02,
+    176.0
+   ]
+  },
+  "FD003mode2_to_mode1": {
+   "engines": 56,
+   "fail": [
+    62.5,
+    50.0,
+    75.0
+   ],
+   "never": 24.4,
+   "unused": [
+    44.0,
+    29.5,
+    60.4
+   ]
+  },
+  "FD004mode1_to_mode2": {
+   "engines": 101,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    140.76,
+    126.49,
+    155.46
+   ]
+  },
+  "FD004mode2_to_mode1": {
+   "engines": 148,
+   "fail": [
+    50.68,
+    42.9,
+    58.45
+   ],
+   "never": 21.28,
+   "unused": [
+    53.46,
+    44.43,
+    62.38
+   ]
+  }
+ },
+ "2 one mode left out, monitor": {
+  "FD003mode1_to_mode2": {
+   "engines": 44,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    185.77,
+    160.06,
+    215.19
+   ]
+  },
+  "FD003mode2_to_mode1": {
+   "engines": 56,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    51.56,
+    44.65,
+    58.97
+   ]
+  },
+  "FD004mode1_to_mode2": {
+   "engines": 101,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    130.18,
+    118.94,
+    142.06
+   ]
+  },
+  "FD004mode2_to_mode1": {
+   "engines": 148,
+   "fail": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "never": 0.0,
+   "unused": [
+    79.9,
+    73.79,
+    85.97
+   ]
+  }
+ },
+ "2 median lives by mode": {
+  "FD003": {
+   "1": 193.0,
+   "2": 286.5
+  },
+  "FD004": {
+   "1": 200.5,
+   "2": 288.0
+  }
+ },
+ "2 median lives, FD001 and FD002": {
+  "FD001": 199.0,
+  "FD002": 199.0
+ },
+ "2 monitor at 60 cycles, one mode left out": {
+  "engines": 349,
+  "fail": [
+   4.2,
+   2.34,
+   6.26
+  ],
+  "never": 0.0,
+  "unused": [
+   82.24,
+   74.83,
+   89.85
+  ]
+ },
+ "3 forms": {
+  "states": {
+   "fail": [
+    9.61,
+    8.07,
+    11.24
+   ],
+   "unused": [
+    8.26,
+    7.68,
+    8.99
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     9.38,
+     4.74
+    ],
+    [
+     9.66,
+     6.09
+    ],
+    [
+     8.0,
+     9.82
+    ],
+    [
+     10.3,
+     12.39
+    ]
+   ]
+  },
+  "states 95": {
+   "fail": [
+    5.42,
+    4.29,
+    6.66
+   ],
+   "unused": [
+    10.91,
+    10.32,
+    11.63
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     3.25,
+     7.54
+    ],
+    [
+     6.63,
+     7.16
+    ],
+    [
+     3.0,
+     14.32
+    ],
+    [
+     6.0,
+     14.63
+    ]
+   ]
+  },
+  "states split": {
+   "fail": [
+    8.43,
+    7.18,
+    9.79
+   ],
+   "unused": [
+    13.13,
+    12.33,
+    14.02
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     7.75,
+     7.81
+    ],
+    [
+     8.65,
+     8.27
+    ],
+    [
+     6.62,
+     21.65
+    ],
+    [
+     9.2,
+     14.79
+    ]
+   ]
+  },
+  "states split + check own start": {
+   "fail": [
+    8.19,
+    6.96,
+    9.46
+   ],
+   "unused": [
+    13.52,
+    12.6,
+    14.54
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     7.38,
+     7.94
+    ],
+    [
+     8.32,
+     8.4
+    ],
+    [
+     6.5,
+     22.7
+    ],
+    [
+     9.05,
+     15.03
+    ]
+   ]
+  },
+  "states split with check own start": {
+   "fail": [
+    8.24,
+    7.02,
+    9.56
+   ],
+   "unused": [
+    13.48,
+    12.57,
+    14.5
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     7.38,
+     7.94
+    ],
+    [
+     8.46,
+     8.26
+    ],
+    [
+     6.5,
+     22.7
+    ],
+    [
+     9.05,
+     15.03
+    ]
+   ]
+  },
+  "states + scaled own start": {
+   "fail": [
+    8.86,
+    7.41,
+    10.39
+   ],
+   "unused": [
+    12.64,
+    10.93,
+    14.57
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     7.88,
+     10.02
+    ],
+    [
+     9.18,
+     8.31
+    ],
+    [
+     6.75,
+     17.26
+    ],
+    [
+     9.75,
+     14.97
+    ]
+   ]
+  },
+  "states with scaled own start": {
+   "fail": [
+    9.26,
+    7.79,
+    10.78
+   ],
+   "unused": [
+    12.48,
+    10.79,
+    14.47
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     8.0,
+     10.03
+    ],
+    [
+     9.76,
+     8.22
+    ],
+    [
+     7.5,
+     16.75
+    ],
+    [
+     9.95,
+     14.91
+    ]
+   ]
+  }
+ },
+ "3 largest share in one set at any lead time": {
+  "states": {
+   "percent": 11.35,
+   "set": "FD004",
+   "lead": 60
+  },
+  "states 95": {
+   "percent": 7.35,
+   "set": "FD004",
+   "lead": 60
+  },
+  "states split": {
+   "percent": 10.2,
+   "set": "FD004",
+   "lead": 40
+  },
+  "states split + check own start": {
+   "percent": 10.15,
+   "set": "FD004",
+   "lead": 40
+  },
+  "states split with check own start": {
+   "percent": 10.15,
+   "set": "FD004",
+   "lead": 40
+  },
+  "states + scaled own start": {
+   "percent": 11.2,
+   "set": "FD004",
+   "lead": 60
+  },
+  "states with scaled own start": {
+   "percent": 11.375,
+   "set": "FD003",
+   "lead": 60
+  }
+ },
+ "4 Table V, level of 5 percent": {
+  "same set": {
+   "engines": 261,
+   "fail": [
+    4.79,
+    2.49,
+    7.38
+   ],
+   "never": 0.0,
+   "unused": [
+    6.27,
+    5.81,
+    6.73
+   ]
+  },
+  "other set, recorded mode": {
+   "engines": 204,
+   "fail": [
+    2.86,
+    1.06,
+    4.98
+   ],
+   "never": 0.0,
+   "unused": [
+    6.42,
+    5.9,
+    6.93
+   ]
+  },
+  "other set, unrecorded mode": {
+   "engines": 145,
+   "fail": [
+    98.28,
+    96.55,
+    99.77
+   ],
+   "never": 79.31,
+   "unused": [
+    93.27,
+    22.0,
+    139.11
+   ]
+  }
+ },
+ "4 Table V, threshold alone and slack": {
+  "states": {
+   "same set": {
+    "engines": 261,
+    "fail": [
+     9.1,
+     5.84,
+     12.64
+    ],
+    "never": 0.0,
+    "unused": [
+     4.86,
+     4.46,
+     5.28
+    ]
+   },
+   "other set, recorded mode": {
+    "engines": 204,
+    "fail": [
+     9.8,
+     6.62,
+     13.24
+    ],
+    "never": 0.0,
+    "unused": [
+     4.99,
+     4.52,
+     5.45
+    ]
+   },
+   "other set, unrecorded mode": {
+    "engines": 145,
+    "fail": [
+     98.28,
+     96.55,
+     99.77
+    ],
+    "never": 80.11,
+    "unused": [
+     93.07,
+     21.6,
+     138.89
+    ]
+   }
+  },
+  "states slack": {
+   "same set": {
+    "engines": 261,
+    "fail": [
+     1.05,
+     0.1,
+     2.39
+    ],
+    "never": 0.0,
+    "unused": [
+     9.27,
+     8.76,
+     9.8
+    ]
+   },
+   "other set, recorded mode": {
+    "engines": 204,
+    "fail": [
+     0.9,
+     0.0,
+     2.21
+    ],
+    "never": 0.0,
+    "unused": [
+     9.46,
+     8.87,
+     10.06
+    ]
+   },
+   "other set, unrecorded mode": {
+    "engines": 145,
+    "fail": [
+     98.16,
+     96.21,
+     99.77
+    ],
+    "never": 77.7,
+    "unused": [
+     94.62,
+     22.25,
+     133.82
+    ]
+   }
+  },
+  "states small slack": {
+   "same set": {
+    "engines": 261,
+    "fail": [
+     4.53,
+     2.3,
+     6.99
+    ],
+    "never": 0.0,
+    "unused": [
+     6.47,
+     6.02,
+     6.93
+    ]
+   },
+   "other set, recorded mode": {
+    "engines": 204,
+    "fail": [
+     2.37,
+     0.74,
+     4.41
+    ],
+    "never": 0.0,
+    "unused": [
+     6.65,
+     6.14,
+     7.16
+    ]
+   },
+   "other set, unrecorded mode": {
+    "engines": 145,
+    "fail": [
+     98.28,
+     96.55,
+     99.77
+    ],
+    "never": 79.43,
+    "unused": [
+     93.27,
+     22.0,
+     139.11
+    ]
+   }
+  }
+ },
+ "4 four engine sets": {
+  "slack of 5 cycles": {
+   "fail": [
+    2.73,
+    2.04,
+    3.48
+   ],
+   "unused": [
+    12.39,
+    11.78,
+    13.1
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     1.5,
+     9.17
+    ],
+    [
+     1.68,
+     10.54
+    ],
+    [
+     3.38,
+     13.72
+    ],
+    [
+     4.05,
+     16.13
+    ]
+   ]
+  },
+  "level of 5 percent": {
+   "fail": [
+    4.42,
+    3.35,
+    5.52
+   ],
+   "unused": [
+    11.28,
+    10.67,
+    11.97
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     3.25,
+     7.54
+    ],
+    [
+     5.0,
+     7.92
+    ],
+    [
+     3.0,
+     14.32
+    ],
+    [
+     4.85,
+     15.32
+    ]
+   ]
+  },
+  "cheapest threshold at 10:1": {
+   "fail": 0.83,
+   "unused": 16.61,
+   "by_set": [
+    [
+     1.5,
+     9.55
+    ],
+    [
+     0.53,
+     13.68
+    ],
+    [
+     1.38,
+     16.97
+    ],
+    [
+     0.65,
+     26.22
+    ]
+   ]
+  },
+  "threshold alone": {
+   "fail": [
+    9.61,
+    8.03,
+    11.17
+   ],
+   "unused": [
+    8.26,
+    7.66,
+    8.97
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     9.38,
+     4.74
+    ],
+    [
+     9.66,
+     6.09
+    ],
+    [
+     8.0,
+     9.82
+    ],
+    [
+     10.3,
+     12.39
+    ]
+   ]
+  },
+  "slack of 2 cycles": {
+   "fail": [
+    5.55,
+    4.43,
+    6.8
+   ],
+   "unused": [
+    9.81,
+    9.19,
+    10.52
+   ],
+   "never": 0.0,
+   "by_set": [
+    [
+     4.12,
+     6.35
+    ],
+    [
+     4.71,
+     7.83
+    ],
+    [
+     5.25,
+     11.25
+    ],
+    [
+     7.1,
+     13.8
+    ]
+   ]
+  }
+ },
+ "5 fourth scenario (older predictor)": {
+  "30": {
+   "known": {
+    "fail": [
+     9.57,
+     8.06,
+     11.2
+    ],
+    "unused": [
+     22.2311,
+     20.3158,
+     24.3267
+    ]
+   },
+   "failed": {
+    "fail": [
+     9.33,
+     7.9,
+     10.91
+    ],
+    "unused": [
+     22.0818,
+     20.0678,
+     24.3089
+    ]
+   },
+   "safe": {
+    "fail": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "unused": [
+     172.5177,
+     166.68,
+     178.682
+    ]
+   },
+   "early 19": {
+    "fail": [
+     0.46,
+     0.21,
+     0.74
+    ],
+    "unused": [
+     49.6498,
+     47.0485,
+     52.3445
+    ]
+   },
+   "limit 19": {
+    "fail": [
+     0.49,
+     0.25,
+     0.78
+    ],
+    "unused": [
+     49.9599,
+     46.3754,
+     53.8968
+    ]
+   },
+   "limit 19 scaled": {
+    "fail": [
+     0.88,
+     0.49,
+     1.31
+    ],
+    "unused": [
+     54.721,
+     51.1068,
+     58.8059
+    ]
+   }
+  },
+  "10": {
+   "known": {
+    "fail": [
+     9.11,
+     7.65,
+     10.71
+    ],
+    "unused": [
+     20.1004,
+     18.4156,
+     21.9931
+    ]
+   },
+   "failed": {
+    "fail": [
+     9.89,
+     8.36,
+     11.52
+    ],
+    "unused": [
+     18.7387,
+     16.9221,
+     20.738
+    ]
+   },
+   "safe": {
+    "fail": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "unused": [
+     181.4213,
+     175.7086,
+     187.5145
+    ]
+   },
+   "early 19": {
+    "fail": [
+     0.56,
+     0.32,
+     0.85
+    ],
+    "unused": [
+     43.1267,
+     41.2666,
+     45.1209
+    ]
+   },
+   "limit 19": {
+    "fail": [
+     0.81,
+     0.49,
+     1.17
+    ],
+    "unused": [
+     45.2078,
+     41.7706,
+     48.9619
+    ]
+   },
+   "limit 19 scaled": {
+    "fail": [
+     0.95,
+     0.58,
+     1.36
+    ],
+    "unused": [
+     56.5113,
+     52.9809,
+     60.5081
+    ]
+   }
+  }
+ },
+ "5 share still running": 0.7095,
+ "6 early entrants of BBOXX": {
+  "28 days, 10 entrants": {
+   "divisions": 35,
+   "different": 29,
+   "places": 350,
+   "share_of_the_ten_most_frequent": 0.526
+  },
+  "28 days, 20 entrants": {
+   "divisions": 35,
+   "different": 52,
+   "places": 700,
+   "share_of_the_ten_most_frequent": 0.294
+  },
+  "56 days, 10 entrants": {
+   "divisions": 35,
+   "different": 29,
+   "places": 350,
+   "share_of_the_ten_most_frequent": 0.526
+  },
+  "56 days, 20 entrants": {
+   "divisions": 35,
+   "different": 52,
+   "places": 700,
+   "share_of_the_ten_most_frequent": 0.294
+  }
+ },
+ "6 share that fails with n calibration units, percent": {
+  "10 units, level 20": {
+   "rank": 9,
+   "mean": 18.2,
+   "sd": 11.1
+  },
+  "20 units, level 10": {
+   "rank": 19,
+   "mean": 9.5,
+   "sd": 6.3
+  }
+ },
+ "8 excess cost, percent, mean of the four sets": {
+  "cheapest threshold for 20:1": {
+   "20:1": 29.3,
+   "10:1": 18.6,
+   "5:1": 13.2,
+   "2:1": 10.0
+  },
+  "cheapest threshold for 10:1": {
+   "20:1": 29.3,
+   "10:1": 18.6,
+   "5:1": 13.2,
+   "2:1": 10.0
+  },
+  "cheapest threshold for 5:1": {
+   "20:1": 32.0,
+   "10:1": 19.6,
+   "5:1": 13.4,
+   "2:1": 9.7
+  },
+  "cheapest threshold for 2:1": {
+   "20:1": 67.7,
+   "10:1": 35.1,
+   "5:1": 18.7,
+   "2:1": 8.9
+  },
+  "level 10 percent": {
+   "20:1": 183.1,
+   "10:1": 88.0,
+   "5:1": 40.4,
+   "2:1": 11.9
+  },
+  "level 5 percent": {
+   "20:1": 84.7,
+   "10:1": 42.8,
+   "5:1": 21.8,
+   "2:1": 9.3
+  },
+  "slack of 5 cycles": {
+   "20:1": 59.3,
+   "10:1": 31.3,
+   "5:1": 17.3,
+   "2:1": 8.8
+  },
+  "slack and monitor, separate": {
+   "20:1": 57.5,
+   "10:1": 31.6,
+   "5:1": 18.6,
+   "2:1": 10.9
+  },
+  "slack and monitor, joint": {
+   "20:1": 58.6,
+   "10:1": 32.0,
+   "5:1": 18.8,
+   "2:1": 10.8
+  },
+  "monitor, joint": {
+   "20:1": 178.2,
+   "10:1": 86.8,
+   "5:1": 41.1,
+   "2:1": 13.7
+  },
+  "age replacement, level 10 percent": {
+   "20:1": 313.7,
+   "10:1": 175.0,
+   "5:1": 105.6,
+   "2:1": 64.0
+  },
+  "age replacement, cheapest for 10:1": {
+   "20:1": 138.4,
+   "10:1": 108.7,
+   "5:1": 93.8,
+   "2:1": 84.9
+  }
+ },
+ "8 level of the cheapest threshold": {
+  "FD001": {
+   "0.05": 0.02,
+   "0.1": 0.02,
+   "0.2": 0.02,
+   "0.5": 0.029,
+   "strictest": 0.01961,
+   "next": 0.05882,
+   "divisions": 16,
+   "most divisions that can lie off the strictest at 10:1": 0
+  },
+  "FD002": {
+   "0.05": 0.008,
+   "0.1": 0.008,
+   "0.2": 0.009,
+   "0.5": 0.026,
+   "strictest": 0.00763,
+   "next": 0.03053,
+   "divisions": 16,
+   "most divisions that can lie off the strictest at 10:1": 0
+  },
+  "FD003": {
+   "0.05": 0.02,
+   "0.1": 0.02,
+   "0.2": 0.02,
+   "0.5": 0.029,
+   "strictest": 0.01961,
+   "next": 0.05882,
+   "divisions": 16,
+   "most divisions that can lie off the strictest at 10:1": 0
+  },
+  "FD004": {
+   "0.05": 0.008,
+   "0.1": 0.008,
+   "0.2": 0.011,
+   "0.5": 0.04,
+   "strictest": 0.008,
+   "next": 0.032,
+   "divisions": 16,
+   "most divisions that can lie off the strictest at 10:1": 0
+  }
+ },
+ "9 first failures, percent that fails of the new mode": {
+  "states": {
+   "0": {
+    "mean_of_cases": 98.0,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 53.62,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 56.8,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 39.93,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 31.61,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 24.78,
+    "cases": 4
+   }
+  },
+  "trees": {
+   "0": {
+    "mean_of_cases": 97.18,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 39.96,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 36.14,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 24.05,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 14.72,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 13.17,
+    "cases": 4
+   }
+  },
+  "states + scaled own start": {
+   "0": {
+    "mean_of_cases": 0.0,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 4.78,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 13.64,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 24.78,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 25.42,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 21.58,
+    "cases": 4
+   }
+  },
+  "states with scaled own start": {
+   "0": {
+    "mean_of_cases": 0.0,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 4.78,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 13.64,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 25.66,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 27.6,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 21.81,
+    "cases": 4
+   }
+  },
+  "states + check own start": {
+   "0": {
+    "mean_of_cases": 10.49,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 14.09,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 23.24,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 33.09,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 28.43,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 23.36,
+    "cases": 4
+   }
+  },
+  "states with check own start": {
+   "0": {
+    "mean_of_cases": 10.49,
+    "cases": 4
+   },
+   "1": {
+    "mean_of_cases": 14.09,
+    "cases": 2
+   },
+   "2": {
+    "mean_of_cases": 23.29,
+    "cases": 4
+   },
+   "5": {
+    "mean_of_cases": 33.69,
+    "cases": 4
+   },
+   "10": {
+    "mean_of_cases": 28.91,
+    "cases": 4
+   },
+   "20": {
+    "mean_of_cases": 23.36,
+    "cases": 4
+   }
+  }
+ },
+ "9 monitors, absolute and relative": {
+  "check": {
+   "pooled": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "never": 0.0,
+    "unused": [
+     181.35,
+     172.62,
+     190.32
+    ]
+   },
+   "by_case": {
+    "FD003mode1_to_mode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD004mode1_to_mode2": 0.0,
+    "FD004mode2_to_mode1": 0.0,
+    "FD001_to_FD003": 0.0,
+    "FD002_to_FD004": 0.0
+   },
+   "life_at_call": 0.146,
+   "needless_same": [
+    0.0383,
+    0.0172,
+    0.0632
+   ],
+   "needless_other": [
+    0.0359,
+    0.0147,
+    0.0621
+   ],
+   "needless_all_cases": {
+    "FD001+FD003rare0.05": 0.0094,
+    "FD001+FD003rare0.1": 0.0096,
+    "FD001+FD003rare0.2": 0.0127,
+    "FD001_to_FD003": 0.0089,
+    "FD002+FD004rare0.05": 0.0233,
+    "FD002+FD004rare0.1": 0.0197,
+    "FD002_to_FD004": 0.0462,
+    "FD003_to_FD001": 0.015,
+    "FD003mode1_to_mode2": 0.0303,
+    "FD003mode1and10ofmode2": 0.0,
+    "FD003mode1and1ofmode2": 0.0227,
+    "FD003mode1and20ofmode2": 0.0238,
+    "FD003mode1and2ofmode2": 0.0,
+    "FD003mode1and5ofmode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD003mode2and10ofmode1": 0.0556,
+    "FD003mode2and1ofmode1": 0.0,
+    "FD003mode2and20ofmode1": 0.0,
+    "FD003mode2and2ofmode1": 0.0,
+    "FD003mode2and5ofmode1": 0.0,
+    "FD004_to_FD002": 0.0327,
+    "FD004mode1_to_mode2": 0.0458,
+    "FD004mode1and10ofmode2": 0.0254,
+    "FD004mode1and20ofmode2": 0.0252,
+    "FD004mode1and2ofmode2": 0.0168,
+    "FD004mode1and5ofmode2": 0.0,
+    "FD004mode2_to_mode1": 0.0083,
+    "FD004mode2and10ofmode1": 0.0,
+    "FD004mode2and20ofmode1": 0.0,
+    "FD004mode2and2ofmode1": 0.0,
+    "FD004mode2and5ofmode1": 0.0,
+    "MATR_to_batch3": 0.0
+   }
+  },
+  "scaled": {
+   "pooled": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "never": 0.0,
+    "unused": [
+     193.16,
+     185.14,
+     201.56
+    ]
+   },
+   "by_case": {
+    "FD003mode1_to_mode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD004mode1_to_mode2": 0.0,
+    "FD004mode2_to_mode1": 0.0,
+    "FD001_to_FD003": 0.0,
+    "FD002_to_FD004": 0.0
+   },
+   "life_at_call": 0.1,
+   "needless_same": [
+    0.0492,
+    0.0249,
+    0.076
+   ],
+   "needless_other": [
+    0.0572,
+    0.0294,
+    0.0882
+   ],
+   "needless_all_cases": {
+    "FD001_to_FD003": 0.0298,
+    "FD002_to_FD004": 0.0676,
+    "FD003_to_FD001": 0.035,
+    "FD003mode1_to_mode2": 0.1364,
+    "FD003mode1and10ofmode2": 0.0222,
+    "FD003mode1and1ofmode2": 0.0,
+    "FD003mode1and20ofmode2": 0.0,
+    "FD003mode1and2ofmode2": 0.0,
+    "FD003mode1and5ofmode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD003mode2and10ofmode1": 0.1111,
+    "FD003mode2and1ofmode1": 0.0,
+    "FD003mode2and20ofmode1": 0.0811,
+    "FD003mode2and2ofmode1": 0.0303,
+    "FD003mode2and5ofmode1": 0.025,
+    "FD004_to_FD002": 0.0577,
+    "FD004mode1_to_mode2": 0.0667,
+    "FD004mode1and10ofmode2": 0.0932,
+    "FD004mode1and20ofmode2": 0.042,
+    "FD004mode1and2ofmode2": 0.042,
+    "FD004mode1and5ofmode2": 0.0427,
+    "FD004mode2_to_mode1": 0.0417,
+    "FD004mode2and10ofmode1": 0.0,
+    "FD004mode2and20ofmode1": 0.0128,
+    "FD004mode2and2ofmode1": 0.0244,
+    "FD004mode2and5ofmode1": 0.0247,
+    "MATR_to_batch3": 0.0312
+   }
+  },
+  "scaled own start": {
+   "pooled": {
+    "engines": 349,
+    "fail": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "never": 0.0,
+    "unused": [
+     103.25,
+     96.21,
+     110.32
+    ]
+   },
+   "by_case": {
+    "FD003mode1_to_mode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD004mode1_to_mode2": 0.0,
+    "FD004mode2_to_mode1": 0.0,
+    "FD001_to_FD003": 0.0,
+    "FD002_to_FD004": 0.0
+   },
+   "life_at_call": 0.478,
+   "needless_same": [
+    0.0584,
+    0.0332,
+    0.0875
+   ],
+   "needless_other": [
+    0.0384,
+    0.018,
+    0.0629
+   ],
+   "needless_all_cases": {
+    "FD001+FD003rare0.05": 0.0063,
+    "FD001+FD003rare0.1": 0.0096,
+    "FD001+FD003rare0.2": 0.0063,
+    "FD001_to_FD003": 0.0179,
+    "FD002+FD004rare0.05": 0.0159,
+    "FD002+FD004rare0.1": 0.0099,
+    "FD002_to_FD004": 0.0462,
+    "FD003_to_FD001": 0.01,
+    "FD003mode1_to_mode2": 0.0606,
+    "FD003mode1and10ofmode2": 0.0222,
+    "FD003mode1and1ofmode2": 0.0227,
+    "FD003mode1and20ofmode2": 0.0238,
+    "FD003mode1and2ofmode2": 0.0,
+    "FD003mode1and5ofmode2": 0.0,
+    "FD003mode2_to_mode1": 0.037,
+    "FD003mode2and10ofmode1": 0.0556,
+    "FD003mode2and1ofmode1": 0.0556,
+    "FD003mode2and20ofmode1": 0.1081,
+    "FD003mode2and2ofmode1": 0.0606,
+    "FD003mode2and5ofmode1": 0.075,
+    "FD004_to_FD002": 0.0096,
+    "FD004mode1_to_mode2": 0.0583,
+    "FD004mode1and10ofmode2": 0.0085,
+    "FD004mode1and20ofmode2": 0.0,
+    "FD004mode1and2ofmode2": 0.0336,
+    "FD004mode1and5ofmode2": 0.0085,
+    "FD004mode2_to_mode1": 0.0333,
+    "FD004mode2and10ofmode1": 0.0,
+    "FD004mode2and20ofmode1": 0.0128,
+    "FD004mode2and2ofmode1": 0.0366,
+    "FD004mode2and5ofmode1": 0.0,
+    "MATR_to_batch3": 0.0078
+   }
+  },
+  "check own start": {
+   "pooled": {
+    "engines": 349,
+    "fail": [
+     6.73,
+     4.3,
+     9.36
+    ],
+    "never": 0.0,
+    "unused": [
+     81.4,
+     75.31,
+     87.59
+    ]
+   },
+   "by_case": {
+    "FD003mode1_to_mode2": 0.0,
+    "FD003mode2_to_mode1": 41.96,
+    "FD004mode1_to_mode2": 0.0,
+    "FD004mode2_to_mode1": 0.0,
+    "FD001_to_FD003": 0.0,
+    "FD002_to_FD004": 0.0
+   },
+   "life_at_call": 0.571,
+   "needless_same": [
+    0.0348,
+    0.0166,
+    0.0572
+   ],
+   "needless_other": [
+    0.0302,
+    0.0123,
+    0.0515
+   ],
+   "needless_all_cases": {
+    "FD001+FD003rare0.05": 0.0,
+    "FD001+FD003rare0.1": 0.0,
+    "FD001+FD003rare0.2": 0.0,
+    "FD001_to_FD003": 0.0208,
+    "FD002+FD004rare0.05": 0.0086,
+    "FD002+FD004rare0.1": 0.0099,
+    "FD002_to_FD004": 0.0338,
+    "FD003_to_FD001": 0.0,
+    "FD003mode1_to_mode2": 0.0152,
+    "FD003mode1and10ofmode2": 0.0,
+    "FD003mode1and1ofmode2": 0.0,
+    "FD003mode1and20ofmode2": 0.0238,
+    "FD003mode1and2ofmode2": 0.0,
+    "FD003mode1and5ofmode2": 0.0,
+    "FD003mode2_to_mode1": 0.0,
+    "FD003mode2and10ofmode1": 0.0556,
+    "FD003mode2and1ofmode1": 0.0,
+    "FD003mode2and20ofmode1": 0.027,
+    "FD003mode2and2ofmode1": 0.0,
+    "FD003mode2and5ofmode1": 0.0,
+    "FD004_to_FD002": 0.0077,
+    "FD004mode1_to_mode2": 0.0042,
+    "FD004mode1and10ofmode2": 0.0,
+    "FD004mode1and20ofmode2": 0.0,
+    "FD004mode1and2ofmode2": 0.0168,
+    "FD004mode1and5ofmode2": 0.0171,
+    "FD004mode2_to_mode1": 0.0083,
+    "FD004mode2and10ofmode1": 0.0,
+    "FD004mode2and20ofmode1": 0.0,
+    "FD004mode2and2ofmode1": 0.0,
+    "FD004mode2and5ofmode1": 0.0,
+    "MATR_to_batch3": 0.0
+   }
+  }
+ },
+ "9 absolute distance without scaling: cases with more needless calls than the scaled absolute one": [
+  "FD003mode1and1ofmode2",
+  "FD003mode1and20ofmode2"
+ ],
+ "9 price in fleets without a new mode": {
+  "states + check": [
+   2.0319,
+   1.1447,
+   3.114
+  ],
+  "states with check": [
+   1.952,
+   1.0656,
+   3.0472
+  ],
+  "states + check own start": [
+   0.5533,
+   0.1924,
+   1.0962
+  ],
+  "states with check own start": [
+   0.4556,
+   0.0945,
+   1.0035
+  ],
+  "states + scaled own start": [
+   4.3816,
+   2.8615,
+   6.1224
+  ],
+  "states with scaled own start": [
+   4.2163,
+   2.6848,
+   5.9795
+  ]
+ },
+ "10 rare recorded mode": {
+  "FD001+FD003rare0.05": {
+   "states": {
+    "fail_all": 11.28,
+    "unused_all": 4.68,
+    "fail_rare": 55.56,
+    "engines_rare": 7,
+    "judged_rare": 9,
+    "divisions": 4
+   },
+   "plane": {
+    "fail_all": 11.28,
+    "unused_all": 4.56,
+    "fail_rare": 66.67,
+    "engines_rare": 7,
+    "judged_rare": 9,
+    "divisions": 4
+   },
+   "mean": {
+    "fail_all": 7.01,
+    "unused_all": 5.73,
+    "fail_rare": 33.33,
+    "engines_rare": 7,
+    "judged_rare": 9,
+    "divisions": 4
+   },
+   "trees": {
+    "fail_all": 6.1,
+    "unused_all": 5.56,
+    "fail_rare": 0.0,
+    "engines_rare": 2,
+    "judged_rare": 2,
+    "divisions": 4
+   },
+   "vote": {
+    "fail_all": 8.54,
+    "unused_all": 14.12,
+    "fail_rare": 0.0,
+    "engines_rare": 2,
+    "judged_rare": 2,
+    "divisions": 4
+   },
+   "vote learned": {
+    "fail_all": 6.1,
+    "unused_all": 6.97,
+    "fail_rare": 100.0,
+    "engines_rare": 2,
+    "judged_rare": 2,
+    "divisions": 4
+   }
+  },
+  "FD001+FD003rare0.1": {
+   "states": {
+    "fail_all": 10.06,
+    "unused_all": 5.78,
+    "fail_rare": 55.56,
+    "engines_rare": 20,
+    "judged_rare": 36,
+    "divisions": 4
+   },
+   "plane": {
+    "fail_all": 8.91,
+    "unused_all": 5.52,
+    "fail_rare": 38.89,
+    "engines_rare": 20,
+    "judged_rare": 36,
+    "divisions": 4
+   },
+   "mean": {
+    "fail_all": 10.06,
+    "unused_all": 6.2,
+    "fail_rare": 52.78,
+    "engines_rare": 20,
+    "judged_rare": 36,
+    "divisions": 4
+   },
+   "trees": {
+    "fail_all": 9.2,
+    "unused_all": 7.67,
+    "fail_rare": 16.67,
+    "engines_rare": 6,
+    "judged_rare": 6,
+    "divisions": 4
+   },
+   "vote": {
+    "fail_all": 4.6,
+    "unused_all": 15.69,
+    "fail_rare": 0.0,
+    "engines_rare": 6,
+    "judged_rare": 6,
+    "divisions": 4
+   },
+   "vote learned": {
+    "fail_all": 9.2,
+    "unused_all": 6.66,
+    "fail_rare": 16.67,
+    "engines_rare": 6,
+    "judged_rare": 6,
+    "divisions": 4
+   }
+  },
+  "FD001+FD003rare0.2": {
+   "states": {
+    "fail_all": 5.87,
+    "unused_all": 6.37,
+    "fail_rare": 22.37,
+    "engines_rare": 38,
+    "judged_rare": 76,
+    "divisions": 4
+   },
+   "plane": {
+    "fail_all": 5.87,
+    "unused_all": 6.37,
+    "fail_rare": 22.37,
+    "engines_rare": 38,
+    "judged_rare": 76,
+    "divisions": 4
+   },
+   "mean": {
+    "fail_all": 10.97,
+    "unused_all": 6.05,
+    "fail_rare": 23.68,
+    "engines_rare": 38,
+    "judged_rare": 76,
+    "divisions": 4
+   },
+   "trees": {
+    "fail_all": 5.1,
+    "unused_all": 8.48,
+    "fail_rare": 11.11,
+    "engines_rare": 18,
+    "judged_rare": 18,
+    "divisions": 4
+   },
+   "vote": {
+    "fail_all": 17.35,
+    "unused_all": 12.23,
+    "fail_rare": 5.56,
+    "engines_rare": 18,
+    "judged_rare": 18,
+    "divisions": 4
+   },
+   "vote learned": {
+    "fail_all": 12.24,
+    "unused_all": 5.72,
+    "fail_rare": 11.11,
+    "engines_rare": 18,
+    "judged_rare": 18,
+    "divisions": 4
+   }
+  },
+  "FD002+FD004rare0.05": {
+   "states": {
+    "fail_all": 9.42,
+    "unused_all": 6.57,
+    "fail_rare": 45.45,
+    "engines_rare": 30,
+    "judged_rare": 44,
+    "divisions": 4
+   },
+   "plane": {
+    "fail_all": 8.6,
+    "unused_all": 6.44,
+    "fail_rare": 38.64,
+    "engines_rare": 30,
+    "judged_rare": 44,
+    "divisions": 4
+   },
+   "mean": {
+    "fail_all": 11.4,
+    "unused_all": 6.89,
+    "fail_rare": 68.18,
+    "engines_rare": 30,
+    "judged_rare": 44,
+    "divisions": 4
+   },
+   "trees": {
+    "fail_all": 8.84,
+    "unused_all": 6.76,
+    "fail_rare": 22.22,
+    "engines_rare": 9,
+    "judged_rare": 9,
+    "divisions": 4
+   },
+   "vote": {
+    "fail_all": 10.23,
+    "unused_all": 14.2,
+    "fail_rare": 11.11,
+    "engines_rare": 9,
+    "judged_rare": 9,
+    "divisions": 4
+   },
+   "vote learned": {
+    "fail_all": 11.16,
+    "unused_all": 6.49,
+    "fail_rare": 22.22,
+    "engines_rare": 9,
+    "judged_rare": 9,
+    "divisions": 4
+   }
+  },
+  "FD002+FD004rare0.1": {
+   "states": {
+    "fail_all": 10.24,
+    "unused_all": 7.2,
+    "fail_rare": 37.11,
+    "engines_rare": 60,
+    "judged_rare": 97,
+    "divisions": 4
+   },
+   "plane": {
+    "fail_all": 9.69,
+    "unused_all": 7.22,
+    "fail_rare": 37.11,
+    "engines_rare": 60,
+    "judged_rare": 97,
+    "divisions": 4
+   },
+   "mean": {
+    "fail_all": 10.35,
+    "unused_all": 7.26,
+    "fail_rare": 30.93,
+    "engines_rare": 60,
+    "judged_rare": 97,
+    "divisions": 4
+   },
+   "trees": {
+    "fail_all": 6.17,
+    "unused_all": 8.5,
+    "fail_rare": 12.5,
+    "engines_rare": 24,
+    "judged_rare": 24,
+    "divisions": 4
+   },
+   "vote": {
+    "fail_all": 11.01,
+    "unused_all": 14.99,
+    "fail_rare": 8.33,
+    "engines_rare": 24,
+    "judged_rare": 24,
+    "divisions": 4
+   },
+   "vote learned": {
+    "fail_all": 9.69,
+    "unused_all": 6.8,
+    "fail_rare": 16.67,
+    "engines_rare": 24,
+    "judged_rare": 24,
+    "divisions": 4
+   }
+  }
+ }
+}

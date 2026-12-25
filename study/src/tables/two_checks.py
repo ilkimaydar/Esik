@@ -3,7 +3,7 @@ First the check that every row that should not change equals RUL-S3b and RUL-S1;
 Averaging as in the printed tables: over the four sets engines that fail over engines judged and plain mean of the unused cycles; cases with an unknown mode: every engine once"""
 import json, os, sys; sys.dont_write_bytecode = True
 import numpy as np
-D, save = sys.argv[1:3]; B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "results", "runs", ""); CM = ("FD001", "FD002", "FD003", "FD004"); NB = 4000; OUT = {}; rnd = lambda x, k=2: None if x is None or not np.isfinite(x) else round(float(x), k)
+D, save = sys.argv[1:3]; B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "results", "runs", ""); B += "short/" if os.path.isdir(B + "short") else ""; CM = ("FD001", "FD002", "FD003", "FD004"); NB = 4000; OUT = {}; rnd = lambda x, k=2: None if x is None or not np.isfinite(x) else round(float(x), k)
 def rows(p): z = np.load(p); return {str(k): u.astype(float) / z["scale"][:, None] for k, u in zip(z["keys"], z["unit"])}, (z["kind"].astype(int) if "kind" in z else None)
 J = json.load(open(f"{D}/all.json")); OUT["errors"], OUT["not_started"] = J["errors"], J["not_started"]; print("errors", J["errors"][:2], "not started", J["not_started"])
 a = json.load(open(B + "S3b/all.json")); b = json.load(open(B + "S1/all.json")); n = bad = 0

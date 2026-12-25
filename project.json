@@ -1,7 +1,7 @@
 {
  "name": "Esik",
  "package": "esik",
- "summary": "when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure",
+ "summary": "tells from sensor readings when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure (predictive maintenance)",
  "version": "0.1.0",
  "year": 2026,
  "license": "MIT",
@@ -52,5 +52,27 @@
   "doi_preprint": "",
   "doi_software": "",
   "space": "https://huggingface.co/spaces/ilkimaydar/Esik-demo"
+ },
+ "tested": {
+  "3.10": [
+   "numpy==2.2.6",
+   "matplotlib==3.10.9",
+   "pytest==9.2.0",
+   "hypothesis==6.168.5",
+   "scipy==1.15.3",
+   "pandas==2.3.3",
+   "scikit-learn==1.7.2",
+   "requests==2.34.2"
+  ],
+  "3.13": [
+   "numpy==2.5.3",
+   "matplotlib==3.11.2",
+   "pytest==9.1.1",
+   "hypothesis==6.170.17",
+   "scipy==1.18.1",
+   "pandas==3.0.5",
+   "scikit-learn==1.9.1",
+   "requests==2.34.2"
+  ]
  }
 }

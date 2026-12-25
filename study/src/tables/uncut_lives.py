@@ -5,9 +5,10 @@ import numpy as np
 sys.dont_write_bytecode = True
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "results", "runs"); OUTDIR = sys.argv[1] if len(sys.argv) > 1 else f"{R}/../final"; C = ("FD003mode1_to_mode2", "FD003mode2_to_mode1", "FD004mode1_to_mode2", "FD004mode2_to_mode1"); OUT = {}
 def rows(path): z = np.load(f"{R}/{path}"); return {str(k): u.astype(float) / z["scale"] [:, None] for k, u in zip(z["keys"], z["unit"])}, z["kind"].astype(int), z["lives"].astype(int)
+SHORT = "short/" if os.path.isdir(f"{R}/short") else ""      # the control needs the run with the same divisions
 same = {}
 for c in C:
-    (a, ka, la), (b, kb, lb) = rows(f"S2/used_{c}.npz"), rows(f"S11/cut/used_{c}.npz"); assert (ka == kb).all() and (la == lb).all()
+    (a, ka, la), (b, kb, lb) = rows(f"{SHORT}S2/used_{c}.npz"), rows(f"S11/cut/used_{c}.npz"); assert (ka == kb).all() and (la == lb).all()
     common = sorted(set(a) & set(b)); n = max(a["30|0.1|states"][0].max(), 0), max(b["30|0.1|states"][0].max(), 0); equal = sum(np.array_equal(a[k], b[k]) for k in common); same[c] = dict(divisions_S2=int(n[0]), divisions_S11=int(n[1]), rows_in_both=len(common), equal=int(equal), different=[k for k in common if not np.array_equal(a[k], b[k])][:5] if n[0] == n[1] else "other number of divisions")
     s, g, e = (b[f"30|0.1|{t}"] for t in ("states", "age", "states or age"))
     for q, nm in ((2, "unrecorded"), (0, "recorded")):

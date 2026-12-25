@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use Esik, please cite the software. A manuscript that describes the method is in preparation."
-title: "Esik: when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure"
+title: "Esik: tells from sensor readings when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure (predictive maintenance)"
 type: software
 version: "0.1.0"
 license: MIT

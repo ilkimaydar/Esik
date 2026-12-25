@@ -39,6 +39,16 @@ def main():
     check("a young machine keeps running", d.cycle is None and len(d.remaining) == 40)
     e = replay(rule.paths, rule.T, 30, 0.1)
     check(f"the replay on the past machines foretells {e['unused']:.1f} unused cycles", 0 < e["unused"] < 60 and e == rule.expected)
+    gap = [p.copy() for p in past]
+    gap[4][7, 2] = np.nan
+    said = []
+    for bad in (lambda: Replacement(past, lead=30, level=10), lambda: calibrate(rule.paths, rule.T, 30, 10), lambda: Replacement(gap, lead=30), lambda: rule.follow(past[0][:, :5]), lambda: workshop(1, mode="unkown")):
+        try:
+            bad()
+        except ValueError as e:
+            said.append(str(e))
+    check("percent in place of a share, a gap in the readings, a missing reading and an unknown mode are refused in words", len(said) == 5 and "history 4, cycle 8, reading 2" in said[2])
+    check("a machine that has reported nothing keeps running", rule.follow(np.empty((0, 8))).cycle is None)
     try:
         Replacement(past[:8], lead=30, level=0.1)
         check("eight past machines are too few for one in ten", False)

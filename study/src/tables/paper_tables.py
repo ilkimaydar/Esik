@@ -37,10 +37,16 @@ def lay_out(base):
             f.write(f"{r['minutes']} minutes\n")
         with open(os.path.join(log, "stdout_all.txt"), "w", encoding="utf-8") as f:
             f.write(f'"cpu": "{r["processor"]}"\n')
-    old = {"further_numbers.json": "referee_numbers.json", "further_numbers_2.json": "referee2_numbers.json", "uncut_lives.json": "read_r2.json"}
+    for short, name in (("S1", "RUL-S1_main_engines"), ("S2", "RUL-S2_unknown_mode"), ("S3b", "RUL-S3b_running_engines"), ("S10", "RUL-S10_two_checks")):      # the shorter runs that were read first
+        if os.path.isdir(os.path.join(RES, "runs", "short", short)):
+            os.makedirs(os.path.join(stored, "short", name))
+            os.symlink(os.path.join(RES, "runs", "short", short), os.path.join(stored, "short", name, "out"))
+    old = {"further_numbers.json": "referee_numbers.json", "further_numbers_2.json": "referee2_numbers.json", "uncut_lives.json": "read_r2.json", "further_numbers_3.json": "delta_numbers.json", "further_numbers_4.json": "extra_numbers.json"}
     for f in os.listdir(os.path.join(RES, "final")):
         os.symlink(os.path.join(RES, "final", f), os.path.join(stored, old.get(f, f)))
     os.symlink(os.path.join(RES, "final"), os.path.join(stored, "deliver"))
+    os.makedirs(os.path.join(base, "RUL", "nets"))
+    os.symlink(os.path.join(RES, "nets"), os.path.join(base, "RUL", "nets", "results"))
     os.makedirs(os.path.join(base, "PACK"))
     os.symlink(os.path.join(RES, "final", "closed_test_exact.json"), os.path.join(base, "PACK", "exact_RUL_closed.json"))
     return paper

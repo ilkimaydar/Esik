@@ -1,0 +1,116 @@
+{
+ "copies": {
+  "schwxd": "https://raw.githubusercontent.com/schwxd/LSTM-Keras-CMAPSS/HEAD/C-MAPSS-Data/",
+  "mapr-demos": "https://raw.githubusercontent.com/mapr-demos/predictive-maintenance/HEAD/notebooks/jupyter/Dataset/CMAPSSData/"
+ },
+ "files": {
+  "train_FD001.txt": {
+   "bytes": 3515356,
+   "rows": 20631,
+   "units": 100,
+   "sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+   "second_copy_sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+   "copies_equal": true,
+   "canonical_sha256": "55af8c4286e0f91d17bd789ff5dd6cfd946ee1d8d9426395460e99eb60186521"
+  },
+  "test_FD001.txt": {
+   "bytes": 2228855,
+   "rows": 13096,
+   "units": 100,
+   "sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+   "second_copy_sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+   "copies_equal": true,
+   "canonical_sha256": "79cf160baf696029f396376ab3673f4b8a59f68bbae6f8b870c2388d6bccc5c1"
+  },
+  "RUL_FD001.txt": {
+   "bytes": 429,
+   "rows": 100,
+   "units": 100,
+   "sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+   "second_copy_sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca",
+   "copies_equal": true,
+   "canonical_sha256": "00e41ef5a49ed167e3c1b6fc708eb1f9a6d569e092c1eba13f99106a4b054b10"
+  },
+  "train_FD002.txt": {
+   "bytes": 9082480,
+   "rows": 53759,
+   "units": 260,
+   "sha256": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+   "second_copy_sha256": "dac6c4dbc4e7c1bdeb5747da3d313d05c395bb99801b44a002b26a2ba13d788f",
+   "copies_equal": true,
+   "canonical_sha256": "dfd7be7434be851d0a8065c52595e5702ff66054f99c2b6c84891f2ad9ccac36"
+  },
+  "test_FD002.txt": {
+   "bytes": 5734587,
+   "rows": 33991,
+   "units": 259,
+   "sha256": "de7b5bf7e998a985c378488480528b7c02cff1406a46740def362dda8d9b4e02",
+   "second_copy_sha256": "de7b5bf7e998a985c378488480528b7c02cff1406a46740def362dda8d9b4e02",
+   "copies_equal": true,
+   "canonical_sha256": "4d0cbfcc8927667a2a958a6b9d8c2384d77a8f869dd1c525b18c620c89675eee"
+  },
+  "RUL_FD002.txt": {
+   "bytes": 1110,
+   "rows": 259,
+   "units": 259,
+   "sha256": "c851dd96a6ea6998d3c4a8f834d3c8013aa90e93a6ed950dc826ad0655b2906b",
+   "second_copy_sha256": "c851dd96a6ea6998d3c4a8f834d3c8013aa90e93a6ed950dc826ad0655b2906b",
+   "copies_equal": true,
+   "canonical_sha256": "3924cbc71369d9ee0ce38f134c526539b2f66a19a8d1f26c4597a31e43105945"
+  },
+  "train_FD003.txt": {
+   "bytes": 4213862,
+   "rows": 24720,
+   "units": 100,
+   "sha256": "2abbe9968cc5e8eb091980f51b20f62bb4127336d3482cb52071d53bf23329e2",
+   "second_copy_sha256": "2abbe9968cc5e8eb091980f51b20f62bb4127336d3482cb52071d53bf23329e2",
+   "copies_equal": true,
+   "canonical_sha256": "787c93e6e8f2a7e1e9c8a23573d510ff9b0e01c53910ee2bef62ff176b124b5b"
+  },
+  "test_FD003.txt": {
+   "bytes": 2826651,
+   "rows": 16596,
+   "units": 100,
+   "sha256": "299babd63c8d987cef079c4a425429f33b3a34797d803bbe2ad48c29dbd0d790",
+   "second_copy_sha256": "299babd63c8d987cef079c4a425429f33b3a34797d803bbe2ad48c29dbd0d790",
+   "copies_equal": true,
+   "canonical_sha256": "b5f8f553bd6cf31184d0f92cff4f284b331515d96d2ae38387f155f5bd78faa5"
+  },
+  "RUL_FD003.txt": {
+   "bytes": 428,
+   "rows": 100,
+   "units": 100,
+   "sha256": "df1e0566306b174a2de41c67a3e7a51877889598b78643fc3e5685259091b7cb",
+   "second_copy_sha256": "df1e0566306b174a2de41c67a3e7a51877889598b78643fc3e5685259091b7cb",
+   "copies_equal": true,
+   "canonical_sha256": "caa4bad48f3cfcdd0128b88fd21bad0a768fbd68b76151af4ab5384d365dfa5e"
+  },
+  "train_FD004.txt": {
+   "bytes": 10350705,
+   "rows": 61249,
+   "units": 249,
+   "sha256": "27ef6160b6a1dcb2613a88de9c239f763b223f02cdc41dc5cdedc5dc189b6218",
+   "second_copy_sha256": "27ef6160b6a1dcb2613a88de9c239f763b223f02cdc41dc5cdedc5dc189b6218",
+   "copies_equal": true,
+   "canonical_sha256": "4d2e5834841be3973f5c36016e09c2a5db3f696391803e965b1cfdbc6786a178"
+  },
+  "test_FD004.txt": {
+   "bytes": 6957759,
+   "rows": 41214,
+   "units": 248,
+   "sha256": "1dc675fff0624bac10786927c6715b37d1297657137400d2b1a3138d777a3ba5",
+   "second_copy_sha256": "1dc675fff0624bac10786927c6715b37d1297657137400d2b1a3138d777a3ba5",
+   "copies_equal": true,
+   "canonical_sha256": "bc1f54f67e72442b9114ec42b565cb403a7d22553a15de3c072307b9ef184d29"
+  },
+  "RUL_FD004.txt": {
+   "bytes": 1084,
+   "rows": 248,
+   "units": 248,
+   "sha256": "196b836b85a95ac7fdbbf29c5fdf1657382eafa445644d114ffaaf50dc2975e1",
+   "second_copy_sha256": "196b836b85a95ac7fdbbf29c5fdf1657382eafa445644d114ffaaf50dc2975e1",
+   "copies_equal": true,
+   "canonical_sha256": "11a2846e1dd9da8b4db714dca540f2410c07b2b7ec896d8a7246972669ba12b6"
+  }
+ }
+}

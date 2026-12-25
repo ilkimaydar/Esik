@@ -1,0 +1,361 @@
+data,model,variant,seed,oof_rmse_after30
+FD001,ridge,age,0,15.28094
+FD001,ridge,age,1,15.4574
+FD001,ridge,age,2,15.42559
+FD001,ridge,age,3,15.62579
+FD001,ridge,age,4,15.40887
+FD001,gbm,age,0,10.28472
+FD001,gbm,age,1,10.25194
+FD001,gbm,age,2,10.51751
+FD001,gbm,age,3,10.48572
+FD001,gbm,age,4,10.30876
+FD001,mlp,age,0,10.15195
+FD001,mlp,age,1,10.13332
+FD001,mlp,age,2,10.18731
+FD001,mlp,age,3,10.43124
+FD001,mlp,age,4,10.2961
+FD001,cnn,age,0,10.41036
+FD001,cnn,age,1,11.06191
+FD001,cnn,age,2,10.88873
+FD001,cnn,age,3,10.80741
+FD001,cnn,age,4,10.53002
+FD001,lstm,age,0,11.59093
+FD001,lstm,age,1,11.27581
+FD001,lstm,age,2,11.283
+FD001,lstm,age,3,11.22428
+FD001,lstm,age,4,10.39449
+FD001,cnnlstm,age,0,10.04428
+FD001,cnnlstm,age,1,9.80099
+FD001,cnnlstm,age,2,10.08065
+FD001,cnnlstm,age,3,10.82906
+FD001,cnnlstm,age,4,10.00729
+FD001,tcn,age,0,12.6891
+FD001,tcn,age,1,12.05421
+FD001,tcn,age,2,12.72992
+FD001,tcn,age,3,12.29056
+FD001,tcn,age,4,12.60054
+FD001,transformer,age,0,11.57443
+FD001,transformer,age,1,11.82559
+FD001,transformer,age,2,11.4856
+FD001,transformer,age,3,11.38443
+FD001,transformer,age,4,11.51734
+FD001,dualmixer,age,0,11.49827
+FD001,dualmixer,age,1,11.41379
+FD001,dualmixer,age,2,11.46942
+FD001,dualmixer,age,3,11.53989
+FD001,dualmixer,age,4,11.41641
+FD001,ridge,no age,0,15.17627
+FD001,ridge,no age,1,15.3702
+FD001,ridge,no age,2,15.24918
+FD001,ridge,no age,3,15.37503
+FD001,ridge,no age,4,15.3217
+FD001,gbm,no age,0,11.23758
+FD001,gbm,no age,1,11.40659
+FD001,gbm,no age,2,11.48235
+FD001,gbm,no age,3,11.35632
+FD001,gbm,no age,4,11.36375
+FD001,mlp,no age,0,10.80894
+FD001,mlp,no age,1,10.76141
+FD001,mlp,no age,2,11.01091
+FD001,mlp,no age,3,11.18952
+FD001,mlp,no age,4,11.13332
+FD001,cnn,no age,0,11.53706
+FD001,cnn,no age,1,11.93239
+FD001,cnn,no age,2,11.84808
+FD001,cnn,no age,3,11.72691
+FD001,cnn,no age,4,11.61893
+FD001,lstm,no age,0,13.34098
+FD001,lstm,no age,1,12.47536
+FD001,lstm,no age,2,12.37921
+FD001,lstm,no age,3,13.95416
+FD001,lstm,no age,4,12.217
+FD001,cnnlstm,no age,0,12.44087
+FD001,cnnlstm,no age,1,11.89264
+FD001,cnnlstm,no age,2,12.54027
+FD001,cnnlstm,no age,3,12.49799
+FD001,cnnlstm,no age,4,11.80056
+FD001,tcn,no age,0,12.87627
+FD001,tcn,no age,1,12.73392
+FD001,tcn,no age,2,13.0394
+FD001,tcn,no age,3,12.84562
+FD001,tcn,no age,4,13.00707
+FD001,transformer,no age,0,12.39671
+FD001,transformer,no age,1,12.38019
+FD001,transformer,no age,2,12.77408
+FD001,transformer,no age,3,12.76392
+FD001,transformer,no age,4,12.55659
+FD001,dualmixer,no age,0,12.09254
+FD001,dualmixer,no age,1,12.09686
+FD001,dualmixer,no age,2,12.01721
+FD001,dualmixer,no age,3,12.17574
+FD001,dualmixer,no age,4,12.16032
+FD002,ridge,age,0,15.9535
+FD002,ridge,age,1,15.93896
+FD002,ridge,age,2,15.87889
+FD002,ridge,age,3,15.94601
+FD002,ridge,age,4,16.0402
+FD002,gbm,age,0,11.02716
+FD002,gbm,age,1,11.15871
+FD002,gbm,age,2,11.06809
+FD002,gbm,age,3,11.2328
+FD002,gbm,age,4,11.20286
+FD002,mlp,age,0,11.50342
+FD002,mlp,age,1,11.62244
+FD002,mlp,age,2,11.3003
+FD002,mlp,age,3,11.57025
+FD002,mlp,age,4,11.68896
+FD002,cnn,age,0,13.60348
+FD002,cnn,age,1,14.41872
+FD002,cnn,age,2,13.5639
+FD002,cnn,age,3,13.75994
+FD002,cnn,age,4,13.78963
+FD002,lstm,age,0,13.19873
+FD002,lstm,age,1,13.51143
+FD002,lstm,age,2,13.35582
+FD002,lstm,age,3,13.44559
+FD002,lstm,age,4,13.36327
+FD002,cnnlstm,age,0,11.69171
+FD002,cnnlstm,age,1,11.71219
+FD002,cnnlstm,age,2,11.76656
+FD002,cnnlstm,age,3,11.52812
+FD002,cnnlstm,age,4,11.68012
+FD002,tcn,age,0,13.00386
+FD002,tcn,age,1,13.19213
+FD002,tcn,age,2,13.08481
+FD002,tcn,age,3,13.1704
+FD002,tcn,age,4,12.87269
+FD002,transformer,age,0,12.03772
+FD002,transformer,age,1,12.37314
+FD002,transformer,age,2,12.07024
+FD002,transformer,age,3,12.30043
+FD002,transformer,age,4,12.31827
+FD002,dualmixer,age,0,11.71172
+FD002,dualmixer,age,1,12.18391
+FD002,dualmixer,age,2,11.62273
+FD002,dualmixer,age,3,11.55559
+FD002,dualmixer,age,4,11.83123
+FD002,ridge,no age,0,15.87891
+FD002,ridge,no age,1,15.83316
+FD002,ridge,no age,2,15.80327
+FD002,ridge,no age,3,15.84499
+FD002,ridge,no age,4,15.91911
+FD002,gbm,no age,0,12.75761
+FD002,gbm,no age,1,12.73538
+FD002,gbm,no age,2,12.68662
+FD002,gbm,no age,3,12.90091
+FD002,gbm,no age,4,12.94996
+FD002,mlp,no age,0,12.89836
+FD002,mlp,no age,1,13.024
+FD002,mlp,no age,2,12.68671
+FD002,mlp,no age,3,12.59612
+FD002,mlp,no age,4,12.93962
+FD002,cnn,no age,0,13.90281
+FD002,cnn,no age,1,14.07346
+FD002,cnn,no age,2,13.80993
+FD002,cnn,no age,3,13.68029
+FD002,cnn,no age,4,14.03579
+FD002,lstm,no age,0,14.11834
+FD002,lstm,no age,1,14.46313
+FD002,lstm,no age,2,13.89477
+FD002,lstm,no age,3,13.99992
+FD002,lstm,no age,4,14.20997
+FD002,cnnlstm,no age,0,12.95213
+FD002,cnnlstm,no age,1,13.17226
+FD002,cnnlstm,no age,2,13.17845
+FD002,cnnlstm,no age,3,13.0111
+FD002,cnnlstm,no age,4,12.97878
+FD002,tcn,no age,0,14.35531
+FD002,tcn,no age,1,14.62467
+FD002,tcn,no age,2,14.24082
+FD002,tcn,no age,3,14.48782
+FD002,tcn,no age,4,14.57583
+FD002,transformer,no age,0,13.96535
+FD002,transformer,no age,1,14.03199
+FD002,transformer,no age,2,14.092
+FD002,transformer,no age,3,13.77485
+FD002,transformer,no age,4,13.87936
+FD002,dualmixer,no age,0,12.59705
+FD002,dualmixer,no age,1,12.74549
+FD002,dualmixer,no age,2,12.4107
+FD002,dualmixer,no age,3,12.5993
+FD002,dualmixer,no age,4,12.65053
+FD003,ridge,age,0,13.97509
+FD003,ridge,age,1,14.0443
+FD003,ridge,age,2,13.89224
+FD003,ridge,age,3,14.05676
+FD003,ridge,age,4,14.1984
+FD003,gbm,age,0,9.13992
+FD003,gbm,age,1,9.48176
+FD003,gbm,age,2,9.1759
+FD003,gbm,age,3,9.38584
+FD003,gbm,age,4,9.38885
+FD003,mlp,age,0,9.6093
+FD003,mlp,age,1,10.12148
+FD003,mlp,age,2,9.70175
+FD003,mlp,age,3,10.16889
+FD003,mlp,age,4,10.28451
+FD003,cnn,age,0,8.93199
+FD003,cnn,age,1,9.52565
+FD003,cnn,age,2,9.05822
+FD003,cnn,age,3,9.61733
+FD003,cnn,age,4,9.49495
+FD003,lstm,age,0,10.31903
+FD003,lstm,age,1,9.84231
+FD003,lstm,age,2,11.06824
+FD003,lstm,age,3,11.39302
+FD003,lstm,age,4,11.67356
+FD003,cnnlstm,age,0,9.65158
+FD003,cnnlstm,age,1,10.72119
+FD003,cnnlstm,age,2,9.43208
+FD003,cnnlstm,age,3,10.65589
+FD003,cnnlstm,age,4,10.40236
+FD003,tcn,age,0,10.98365
+FD003,tcn,age,1,11.41218
+FD003,tcn,age,2,11.39693
+FD003,tcn,age,3,11.66659
+FD003,tcn,age,4,11.31751
+FD003,transformer,age,0,10.60084
+FD003,transformer,age,1,11.45145
+FD003,transformer,age,2,10.1935
+FD003,transformer,age,3,11.11737
+FD003,transformer,age,4,11.18371
+FD003,dualmixer,age,0,9.79904
+FD003,dualmixer,age,1,10.54539
+FD003,dualmixer,age,2,10.02207
+FD003,dualmixer,age,3,10.49683
+FD003,dualmixer,age,4,10.24522
+FD003,ridge,no age,0,13.98758
+FD003,ridge,no age,1,14.00119
+FD003,ridge,no age,2,13.87591
+FD003,ridge,no age,3,14.0767
+FD003,ridge,no age,4,14.06004
+FD003,gbm,no age,0,11.02003
+FD003,gbm,no age,1,11.17374
+FD003,gbm,no age,2,10.95514
+FD003,gbm,no age,3,11.15275
+FD003,gbm,no age,4,11.15771
+FD003,mlp,no age,0,11.24027
+FD003,mlp,no age,1,11.00448
+FD003,mlp,no age,2,11.04502
+FD003,mlp,no age,3,11.16169
+FD003,mlp,no age,4,11.48176
+FD003,cnn,no age,0,10.87974
+FD003,cnn,no age,1,11.34756
+FD003,cnn,no age,2,10.94038
+FD003,cnn,no age,3,11.54529
+FD003,cnn,no age,4,11.24638
+FD003,lstm,no age,0,12.23077
+FD003,lstm,no age,1,12.12771
+FD003,lstm,no age,2,11.1887
+FD003,lstm,no age,3,12.82903
+FD003,lstm,no age,4,11.90708
+FD003,cnnlstm,no age,0,11.49387
+FD003,cnnlstm,no age,1,11.82077
+FD003,cnnlstm,no age,2,11.20887
+FD003,cnnlstm,no age,3,12.18443
+FD003,cnnlstm,no age,4,11.61268
+FD003,tcn,no age,0,12.29497
+FD003,tcn,no age,1,12.49801
+FD003,tcn,no age,2,12.20289
+FD003,tcn,no age,3,12.51958
+FD003,tcn,no age,4,12.05927
+FD003,transformer,no age,0,12.19024
+FD003,transformer,no age,1,12.17616
+FD003,transformer,no age,2,12.08055
+FD003,transformer,no age,3,12.95767
+FD003,transformer,no age,4,12.91793
+FD003,dualmixer,no age,0,11.05231
+FD003,dualmixer,no age,1,11.33441
+FD003,dualmixer,no age,2,11.14992
+FD003,dualmixer,no age,3,11.60039
+FD003,dualmixer,no age,4,11.4224
+FD004,ridge,age,0,16.75301
+FD004,ridge,age,1,16.78029
+FD004,ridge,age,2,16.70818
+FD004,ridge,age,3,16.78637
+FD004,ridge,age,4,16.74538
+FD004,gbm,age,0,12.69497
+FD004,gbm,age,1,12.6379
+FD004,gbm,age,2,12.55131
+FD004,gbm,age,3,12.70908
+FD004,gbm,age,4,12.83557
+FD004,mlp,age,0,12.04063
+FD004,mlp,age,1,12.07316
+FD004,mlp,age,2,11.97193
+FD004,mlp,age,3,12.19801
+FD004,mlp,age,4,12.15687
+FD004,cnn,age,0,12.6006
+FD004,cnn,age,1,12.73231
+FD004,cnn,age,2,12.78017
+FD004,cnn,age,3,13.05
+FD004,cnn,age,4,12.90782
+FD004,lstm,age,0,13.1791
+FD004,lstm,age,1,13.08788
+FD004,lstm,age,2,12.9174
+FD004,lstm,age,3,13.12469
+FD004,lstm,age,4,13.26998
+FD004,cnnlstm,age,0,12.64983
+FD004,cnnlstm,age,1,12.5171
+FD004,cnnlstm,age,2,12.37863
+FD004,cnnlstm,age,3,12.60556
+FD004,cnnlstm,age,4,12.56968
+FD004,tcn,age,0,13.15994
+FD004,tcn,age,1,13.24778
+FD004,tcn,age,2,13.1084
+FD004,tcn,age,3,13.39098
+FD004,tcn,age,4,13.22091
+FD004,transformer,age,0,13.2994
+FD004,transformer,age,1,13.15586
+FD004,transformer,age,2,13.19634
+FD004,transformer,age,3,13.28261
+FD004,transformer,age,4,13.8973
+FD004,dualmixer,age,0,12.44718
+FD004,dualmixer,age,1,12.42189
+FD004,dualmixer,age,2,12.28109
+FD004,dualmixer,age,3,12.46741
+FD004,dualmixer,age,4,12.52848
+FD004,ridge,no age,0,16.71097
+FD004,ridge,no age,1,16.72037
+FD004,ridge,no age,2,16.65304
+FD004,ridge,no age,3,16.7261
+FD004,ridge,no age,4,16.68542
+FD004,gbm,no age,0,13.35887
+FD004,gbm,no age,1,13.29396
+FD004,gbm,no age,2,13.32586
+FD004,gbm,no age,3,13.35496
+FD004,gbm,no age,4,13.38183
+FD004,mlp,no age,0,13.2542
+FD004,mlp,no age,1,13.14676
+FD004,mlp,no age,2,13.29293
+FD004,mlp,no age,3,13.23875
+FD004,mlp,no age,4,13.39357
+FD004,cnn,no age,0,13.44228
+FD004,cnn,no age,1,13.51884
+FD004,cnn,no age,2,13.60853
+FD004,cnn,no age,3,13.4274
+FD004,cnn,no age,4,13.63577
+FD004,lstm,no age,0,13.40546
+FD004,lstm,no age,1,13.41834
+FD004,lstm,no age,2,13.74946
+FD004,lstm,no age,3,13.58646
+FD004,lstm,no age,4,13.82597
+FD004,cnnlstm,no age,0,13.30101
+FD004,cnnlstm,no age,1,13.2944
+FD004,cnnlstm,no age,2,13.64636
+FD004,cnnlstm,no age,3,13.75144
+FD004,cnnlstm,no age,4,13.64946
+FD004,tcn,no age,0,13.95805
+FD004,tcn,no age,1,14.10693
+FD004,tcn,no age,2,13.96767
+FD004,tcn,no age,3,14.04923
+FD004,tcn,no age,4,13.97612
+FD004,transformer,no age,0,14.01252
+FD004,transformer,no age,1,14.23116
+FD004,transformer,no age,2,14.45622
+FD004,transformer,no age,3,14.51565
+FD004,transformer,no age,4,14.81106
+FD004,dualmixer,no age,0,13.05631
+FD004,dualmixer,no age,1,13.3733
+FD004,dualmixer,no age,2,13.20093
+FD004,dualmixer,no age,3,13.25503
+FD004,dualmixer,no age,4,13.44331

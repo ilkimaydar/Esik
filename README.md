@@ -1,8 +1,8 @@
 # Esik
 
-**Decides from its readings when a machine has to be replaced, keeps the share of failures that you allow, and notices a kind of failure that nobody has recorded.**
+**Tells you from sensor readings when to replace a machine, so that on average no more than the share you choose fails in service, and warns when a machine wears out in a way that your records do not know.**
 
-Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
+Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
 <!-- project: badges -->
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
@@ -12,17 +12,21 @@ Kept by Ilkim Aydar, University of the District of Columbia. A manuscript that d
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Esik-demo)
 <!-- end -->
 
-**Esik** (from Turkish *eşik*, threshold) decides when to replace a machine that reports readings while it runs, for example an engine or a battery. It learns from past machines of the same kind that were followed until they failed, and it keeps a promise such as "at most one machine in ten fails in service". It works in three steps:
+**Esik** (from Turkish *eşik*, threshold) decides when to replace a machine that reports readings while it runs, for example an engine or a battery. It learns from past machines of the same kind that were followed until they failed, and it keeps a limit such as "at most one machine in ten fails in service".
+
+<p align="center"><img src="results_esik/figures/case.png" width="560" alt="Left: an engine with a known failure mode, the predicted remaining life falls to the threshold and the engine is called in time. Right: an engine with an unknown failure mode, the prediction never falls to the threshold, and only the monitor calls it, long before it fails."></p>
+
+It works in three steps:
 
 1. **A prediction of the remaining life** from the most similar recorded states of the past machines. Any predictor of your own does as well.
-2. **A threshold with a promise.** The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines, so an error that all machines share costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much, before the rule is used.
-3. **A monitor for failure modes that nobody has recorded.** Of 349 simulated engines whose failure mode is missing in the records, 97 percent fail in service under the threshold alone, and 80 percent are never called at all. The monitor calls all of them in time. Threshold and monitor are calibrated together, so one promise covers both.
+2. **A threshold with a guarantee** (conformal calibration). The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines, so an error that all machines share costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much, before the rule is used. The guarantee holds on average over machines that could as well have been among the past ones; no model of the wear is assumed.
+3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. Threshold and monitor are calibrated together, so one guarantee covers both.
 
 ## Installation and quick start
 
 ```bash
 pip install git+https://github.com/ilkimaydar/Esik      # Python 3.10 or newer, needs numpy; the search for similar states is compiled at the first use (g++)
-python -m esik.selftest  # a few seconds
+python -m esik.selftest  # about ten seconds of processor time
 ```
 
 ```python
@@ -40,6 +44,15 @@ print(f"replaced at cycle {d.cycle} by the {d.reason}; it fails at cycle {len(ne
 odd = workshop(1, seed=8, mode="unknown")[0]                # a failure mode that no past machine had
 d = rule.follow(odd)
 print(f"called at cycle {d.cycle} by the {d.reason}; it fails at cycle {len(odd)}")
+```
+
+prints
+
+```text
+threshold 49.5 cycles; on the past machines 10% fail and 20.0 cycles stay unused
+after 100 cycles: keep it running
+replaced at cycle 144 by the threshold; it fails at cycle 210
+called at cycle 82 by the monitor; it fails at cycle 136
 ```
 
 ### With a predictor of your own
@@ -60,9 +73,52 @@ for name, paths in (("shared error of 20 cycles", shared), ("error that differs,
     print(f"{name}: threshold {calibrate(paths, lives, lead, 0.10):.0f}, unused life {r['unused']:.1f} cycles")
 ```
 
+prints
+
+```text
+shared error of 20 cycles: threshold 50, unused life 0.0 cycles
+error that differs, 10 cycles: threshold 42, unused life 14.7 cycles
+```
+
+## What we measured
+
+**Engines with a recorded failure mode** (C-MAPSS, simulated turbofan engines). The workshop needs 30 cycles, and one engine in ten may fail in service. Each rule uses its own predictor and the same calibration:
+
+| predictor | fail in service | unused cycles |
+|---|---|---|
+| nearest states (Esik) | 9.6 % | 8.3 |
+| small neural networks | 8.3 % | 8.0 |
+| boosted trees | 8.0 % | 9.5 |
+| average of similar machines | 10.5 % | 17.0 |
+| none: replacement at a fixed age | 9.4 % | 75.7 |
+
+All stay near the ten percent that were asked for, as the calibration promises; what a predictor buys is less unused life, and ours is about as good as the best.
+
+**349 engines whose failure mode the records lack:**
+
+| rule | fail in service (95 percent interval) |
+|---|---|
+| threshold alone | 97 % (95 to 99) |
+| threshold or an age limit | 31 % (26 to 36) |
+| threshold with a residual chart | 4.5 % (3.1 to 6.0) |
+| threshold with the Mahalanobis distance | 2.4 % (1.3 to 3.6) |
+| **threshold with our monitor** | 0 % (0 to 1.1) |
+
+Known monitors come close; the step that matters is to have one at all. All tables: [`results_esik/tables/tables.md`](results_esik/tables/tables.md).
+
+## Where it does not help
+
+* **The monitor does not say how long a machine will last.** It asks for an inspection. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
+* **An age limit beside the threshold is a simpler second signal.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more.
+* **The guarantee is an average, and it ends at the border of the fleet.** For another type or another way of use nothing is promised.
+* **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20.
+* **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an age limit repairs a part of this.
+* **Other predictors can be better.** On battery cells boosted trees leave 29 cycles unused and this package's prediction 61. `replay` shows such a difference beforehand.
+* Four of the six main sets are simulated engines, and the cells were measured in a laboratory.
+
 ## Notebooks for Google Colab
 
-`Esik_Quickstart.ipynb` plays the rule on invented machines in half a minute. `Esik_Benchmarks.ipynb` repeats our measurements: it fetches the C-MAPSS engines from NASA, repeats the running example and the comparison on one set of engines, and counts the main numbers again from the stored rows, one line each, PASS or FAIL. A processor is enough for both, and no sign-in to any service is needed.
+[`Esik_Quickstart.ipynb`](Esik_Quickstart.ipynb) plays the rule on invented machines in half a minute. [`Esik_Benchmarks.ipynb`](Esik_Benchmarks.ipynb) repeats our measurements: it fetches the C-MAPSS engines from NASA, repeats the running example and the comparison on one set of engines, and counts the main numbers again from the stored rows, one line each, PASS or FAIL. A processor is enough for both, and no sign-in to any service is needed.
 
 ## Reproducing the experiments
 
@@ -72,7 +128,7 @@ for name, paths in (("shared error of 20 cycles", shared), ("error that differs,
 |---|---|---|
 | package, verification, tables, figures | any computer with two processors | minutes |
 | running example (100 past and 100 new engines) | the same | under a minute |
-| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12), 51 GB of memory, Python 3.13 | 2.7 hours together |
+| all runs | Google Colab, high-memory runtime without a graphics processor: 8 virtual processors (AMD EPYC 7B12, Intel(R) Xeon(R) CPU @ 2.20GHz), 51 GB of memory, Python 3.13 | 4.9 hours together |
 
 No graphics processor was used.
 
@@ -80,31 +136,14 @@ No graphics processor was used.
 
 ```bash
 git clone https://github.com/ilkimaydar/Esik && cd Esik
-pip install ".[dev]"
+pip install ".[dev]"                 # most of the clone is raw results
 python verify_esik_theory.py       # the statements behind the method on random and hostile tables
 python verify_esik_harness.py      # modules, unit tests, recount of the printed numbers, tables, figures
 ```
 
 ### 2. The runs
 
-`python run_esik_benchmarks.py --list` names every run with its command, `--run NAME` starts one inside `study/`, the complete archive of the experiments.
-
-| run | what | minutes |
-|---|---|---|
-| S1 | engines: the rule with every predictor; official test | 16.0 |
-| S2 | engines with an unknown failure mode; first failures; rare modes | 24.6 |
-| S3a | battery cells: the rule with every predictor; machines still running | 12.4 |
-| S3b | engines that are still running | 4.2 |
-| S3c | battery cells, lives cut at 0.6 of the median life | 9.9 |
-| S5a | small networks: official test and rule on the engines | 9.0 |
-| S5b | small networks: engines with an unknown failure mode | 20.5 |
-| S4a | N-CMAPSS, the set that stayed closed until everything was fixed | 7.7 |
-| S4c | batteries of solar home systems, the second set that stayed closed | 28.2 |
-| S9a | engines: the replay in every single division | 7.1 |
-| S9b | battery cells: the replay in every single division | 7.5 |
-| S10 | two further checks: separate halves with the chosen monitor; records that ended early, counted as another group defines them | 9.0 |
-| S11 | engines with an unrecorded failure mode, with and without the usual cut of the remaining lives at 125 cycles | 4.4 |
-| S6 | late and never in the public predictions of another group | 2.2 |
+[`results_esik/runs.md`](results_esik/runs.md) is the table of the 23 runs with their commands and minutes, 4.9 hours together. `python run_esik_benchmarks.py --run NAME` starts one inside [`study/`](study), the complete archive of the experiments.
 
 ### 3. Tables and figures from the stored results
 
@@ -115,29 +154,20 @@ python plot_esik_figures.py        # results_esik/figures/*.pdf and *.png
 
 ## Results in this repository
 
-* `results_esik/tables/`: the numbers behind our tables and figures as CSV, `tables.json` (how each table is printed), `tables.md`.
-* `results_esik/figures/`: our figures.
-* `study/results/runs/`: what every run wrote, one row per rule and machine (not only means); `study/results/paper/printed_numbers.csv` names the file behind each number of the text.
+* [`results_esik/tables/`](results_esik/tables): the numbers behind our tables and figures as CSV, `tables.json` (how each table is printed), `tables.md`.
+* [`results_esik/figures/`](results_esik/figures): our figures.
+* [`study/results/runs/`](study/results/runs): what every run wrote, one row per rule and machine (not only means); [`study/results/paper/printed_numbers.csv`](study/results/paper/printed_numbers.csv) names the file behind each number of the text.
 
 ## Structure
 
-* `esik/`: the package. `replacement.py` (the rule as a user runs it), `selftest.py`, and three files of the experiments: `rul.py` (condition factors, states, predictors, monitors, calibration), `plane.py` with `engine/plane.cpp` (search for the nearest states).
-* `study/`: programs, plans, tests and results of the experiments; start with `study/README.md` and `study/DATA_SOURCES.md` (addresses, versions, checksums and licences of all public data).
-* `project.json` with name, author, version and addresses; `sync_metadata.py` writes them into all other files.
-* `verify_esik_theory.py`, `verify_esik_harness.py`, `run_esik_benchmarks.py`, `export_esik_tables.py`, `plot_esik_figures.py`, `figures/`.
+* [`esik/`](esik): the package. `replacement.py` (the rule as a user runs it), `selftest.py`, and three files of the experiments: `rul.py` (condition factors, states, predictors, monitors, calibration), `plane.py` with `engine/plane.cpp` (search for the nearest states).
+* [`study/`](study): programs, plans, tests and results of the experiments; start with [`study/README.md`](study/README.md) and [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) (addresses, versions, checksums and licences of all public data).
+* [`project.json`](project.json) with name, author, version and addresses; [`sync_metadata.py`](sync_metadata.py) writes them into all other files.
+* [`verify_esik_theory.py`](verify_esik_theory.py), [`verify_esik_harness.py`](verify_esik_harness.py), [`run_esik_benchmarks.py`](run_esik_benchmarks.py), [`export_esik_tables.py`](export_esik_tables.py), [`plot_esik_figures.py`](plot_esik_figures.py), [`figures/`](figures), [`tests/`](tests) (threshold, promise and replay against plain loops, on predictions that hypothesis draws, `python -m pytest tests`).
 
-## Where it does not help
+## Questions and faults
 
-* **The monitor does not say how long a machine will last.** It asks for an inspection. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
-* **A fixed age can protect as well.** Of the 349 engines, those whose new failure mode takes longer than the recorded one are saved by replacement at a fixed age, too, and it leaves 144 cycles unused, about as many as the monitor. Where the new mode is the faster one, the fixed age loses half of the engines and more, and the monitor loses none.
-* **An age limit beside the threshold is a simpler second signal.** Replaced at the threshold or at the age limit, whichever comes first, 31 percent of the engines with an unrecorded mode still fail. On N-CMAPSS this rule loses 0 percent and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more.
-* **The usual cut of the remaining lives does not explain the failures.** Trained and used without the cut at 125 cycles, the threshold alone still loses 96 percent of the engines with an unrecorded mode.
-* **A missing component is not always an unknown symptom.** On the second set of simulated engines, N-CMAPSS, 35 percent of the engines whose failing component is missing in the records fail under the threshold alone, not nearly all, and the monitor calls 20 of the 74 engines before their fault begins.
-* **The promise is an average, and it ends at the border of the fleet.** It holds for new machines that could as well have been among the past ones. For another type or another way of use nothing is promised.
-* **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20.
-* **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an age limit repairs a part of this.
-* **Other predictors can be better.** On the battery cells boosted trees leave 29 cycles unused and this package's prediction 61. `replay` shows such a difference beforehand.
-* Four of the six main sets are simulated engines, and the cells were measured in a laboratory.
+Open an issue at https://github.com/ilkimaydar/Esik/issues with the command, its whole output and the versions of Python, numpy and g++, or write to ilkim.aydar@udc.edu.
 
 ## Citation
 
@@ -145,7 +175,7 @@ python plot_esik_figures.py        # results_esik/figures/*.pdf and *.png
 ```bibtex
 @software{aydar2026esik,
   author = {Aydar, Ilkim},
-  title = {Esik: when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure},
+  title = {Esik: tells from sensor readings when to replace a machine, with a share of failures that you choose and a watch for unknown kinds of failure (predictive maintenance)},
   year = {2026},
   version = {0.1.0},
   url = {https://github.com/ilkimaydar/Esik},
@@ -156,7 +186,7 @@ python plot_esik_figures.py        # results_esik/figures/*.pdf and *.png
 
 ## Licence
 
-Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md), with one exception that `THIRD_PARTY.md` names. No data of others are contained; the programs fetch them from the addresses in `study/DATA_SOURCES.md` and stop if a file is missing or its checksum differs.
+Programs: [MIT](LICENSE). Texts, plans, figures and results: [CC BY 4.0](LICENSE-TEXTS.md), except [`study/results/runs/S4c/bboxx_calls.npz`](study/results/runs/S4c/bboxx_calls.npz), which is CC BY-NC 4.0 like its source ([`THIRD_PARTY.md`](THIRD_PARTY.md)). No data of others are contained; the programs fetch them from the addresses in [`study/DATA_SOURCES.md`](study/DATA_SOURCES.md) and stop if a file is missing or its checksum differs.
 
 ## How it was made
 

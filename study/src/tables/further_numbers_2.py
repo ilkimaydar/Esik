@@ -79,7 +79,8 @@ def by_division(rows, splits, lead, first, level=.1):
 
 
 def splits_main(name, rows):      # RUL-S1: 8 tasks of two divisions for the two small sets, 16 of one for the others
-    tasks = [(k, s) for k in range(8) for s in range(2)] if name in ("FD001", "FD003") else [(k, 0) for k in range(16)]
+    many = json.load(open(os.path.join(RES, "S1/all.json")))["used_" + name]["splits"]      # number of halves as stored: 16 in RUL-S1, 30 in RUL-23c
+    tasks = [(k, s) for k in range(many // 2) for s in range(2)] if name in ("FD001", "FD003") else [(k, 0) for k in range(many)]
     n = len(rows.lives)
     return [halves(n, np.random.default_rng([21, k, s]), .5) for k, s in tasks]
 

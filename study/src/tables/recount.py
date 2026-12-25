@@ -45,7 +45,7 @@ def runs(pattern, nets=False):
     """{case: rows} of all stored runs; the last run with this case counts (S3c repeats the cells with lives cut). The runs with networks (S5a, S5b) have other splits
     and are taken only if they are asked for; the run by division (S9a) repeats S1, the closed test (S4a) has files of its own"""
     run = lambda p: os.path.basename(os.path.dirname(p))                   # noqa: E731  S10 repeats S3b with a corrected reading of records that end at the age limit: its rows of running machines count
-    use = [p for p in glob.glob(os.path.join(RUNS, "*", pattern)) if run(p) not in ("S4a", "S4c", "S9a", "S9b") and (run(p) != "S10" or pattern.startswith("running")) and nets == run(p).startswith("S5")]
+    use = [p for p in glob.glob(os.path.join(RUNS, "*", pattern)) if run(p) not in ("S4a", "S4c", "S9a", "S9b", "S12", "22c", "22d", "23d", "51") and (run(p) != "S10" or pattern.startswith("running")) and nets == run(p).startswith("S5")]
     return {os.path.basename(p)[:-4]: p for p in sorted(use, key=lambda p: (run(p) == "S10", p))}
 
 
@@ -258,7 +258,7 @@ def by_name(key, B):
         if rule:
             return by_machine(free, rule, 2, 1)
         if p[1] == "least":
-            return min(by_machine(free, t, 2, 1) for t in ("states", "plane", "mean", "trees", "vote", "vote learned", "units"))
+            return math.floor(100 * min(by_machine(free, t, 2, 1) for t in ("states", "plane", "mean", "trees", "vote", "vote learned", "units"))) / 100      # "at least" is rounded down
         return {"unused": lambda: by_machine(free, "states", 0, 2), "control": lambda: by_machine(cut, "states", 0, 2), "divisions": lambda: free[0].get("states")[0].max()}[p[1]]()
     if key == "newmode.failed.network":
         v = [r for k, r in B["nets"].items() if "_to_mode" in k]
@@ -402,7 +402,7 @@ def example():
 def main():
     P = list(csv.DictReader(open(os.path.join(RES, "paper", "printed_numbers.csv"), encoding="utf-8")))
     S = {}
-    for f in sorted(p for p in glob.glob(os.path.join(RUNS, "*", "all.json")) if os.path.basename(os.path.dirname(p)) not in ("S4a", "S4c", "S5a", "S5b", "S9a", "S9b", "S10")):
+    for f in sorted(p for p in glob.glob(os.path.join(RUNS, "*", "all.json")) if os.path.basename(os.path.dirname(p)) not in ("S4a", "S4c", "S5a", "S5b", "S9a", "S9b", "S10", "S12", "22c", "22d", "23d")):
         S.update({k: v for k, v in json.load(open(f, encoding="utf-8")).items() if isinstance(v, dict)})
     used = {k[5:]: Rows(p) for k, p in runs("used_*.npz").items()}
     B = {"summary": S, "used": {k: r for k, r in used.items() if k in ENGINES + CELLS}, "new": {k: r for k, r in used.items() if k not in ENGINES + CELLS},

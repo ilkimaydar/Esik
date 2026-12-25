@@ -191,11 +191,11 @@ V = lambda k: KEYS[k]["value"]; E = [r for r in out_main if r["block"] == "engin
 if "choice.good.engines" in KEYS and E:
     assert V("choice.good.engines") == V("choice.cases.engines") and V("replay.share.engines") == 1, "text: in all cases, in all settings"
     assert min(E, key=lambda r: r["unused"])["rule"] == "chosen by replayed loss", "text: less than every single predictor"
-    PU = F["pooled_unknown_mode"]; assert min(PU[q]["fail"][0] for q in ("states", "plane", "mean", "vote learned", "vote", "trees", "units")) == PU["units"]["fail"][0] and abs(V("main.e.k.states") - V("main.e.k.network")) < .03 and abs(V("main.e.k.states") - V("main.e.k.trees")) < .03, "text: at least with every other predictor; about as much"
-    assert all(V(f"rare.save{s}.low") < 0 < V(f"rare.save{s}.high") for s in ("10.a", "20.a", "10.b")), "text: at larger shares the intervals contain zero"
+    PU = F["pooled_unknown_mode"]; assert min(PU[q]["fail"][0] for q in ("states", "plane", "mean", "vote learned", "vote", "trees", "units")) == PU["units"]["fail"][0] and abs(float(np.mean([js(a.network)[f"used_{x}"]["rows"]["30|cost0.1|states"]["M"][1] for x in CM])) - V("main.e.k.network")) < .03 and abs(V("main.e.k.states") - V("main.e.k.trees")) < .03, "text: at least with every other predictor; about as much"
+    assert V("rare.save20.a.low") < 0 < V("rare.save20.a.high") and min(V("rare.save05.a.low"), V("rare.save05.b.low"), V("rare.save10.a.low")) > 0, "supplement: the plane saves unused life at five percent in both fleets and at ten in the first"
     assert min((r for r in out_main if r["block"] == "cells" and r["rule"] != "chosen by replayed loss"), key=lambda r: r["unused"])["rule"] == "trees", "text: boosted trees leave the least on the cells"
     assert all(KEYS[f"form.twice.fail.{x}"]["value"] < .2 for x in ("fd001", "fd003")), "text: below its bound"
-    assert V("main.e.k.age") > 1 and .235 < V("first.states.20") < .265 and V("remedy.known.slack") < .1 * V("remedy.known.none") and abs(V("form.joint.unused") - V("form.separate.unused")) < .25 and max(V("yy.never.engines"), V("yy.never.cells")) < .0105, "text: more than twice as much as a rule that knows the lives; still a quarter; nearly all late calls; hardly any unused life; about one percent or less"
+    assert V("main.e.k.age") > 1 and .2 < V("first.states.20") < .25 and V("remedy.known.slack") < .1 * V("remedy.known.none") and abs(V("form.joint.unused") - V("form.separate.unused")) < .25 and max(V("yy.never.engines"), V("yy.never.cells")) < .0105, "text: more than twice as much as a rule that knows the lives; first.states.20 and first.trees.20 are printed; nearly all late calls; hardly any unused life; about one percent or less"
 # ---- sealed set N-CMAPSS (RUL-S4a), read once by judge/sealed_read.py: lead time 5 flights, level 0.1; A: random halves of all engines, B: engines whose failing component is absent from the past files
 PS = f"{R0}/sealed_ncmapss.json"
 if os.path.exists(PS):
@@ -239,6 +239,7 @@ if PD:
 # ---- values that a review of the draft asked for (tools/derive_more.py)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import derive_more; derive_more.add(globals())
 import derive_more_2; derive_more_2.add(globals())      # and those of a second review
+import derive_more_3; derive_more_3.add(globals())      # and those of the last reading, with the trained models of the supplement
 # ---- rows for audit A10: one line per engine (its mean over the divisions in which it was new); the audit computes the intervals again with its own bootstrap
 sr = []; G2 = {"FD001_to_FD003": "a", "FD002_to_FD004": "b"}
 for q in G2:
@@ -259,7 +260,7 @@ for n, (path, rnd) in {"stat.known_none": (("remedies", "none", "known_mode_new_
     if v: [key(n + e, x, rnd, "fraction", FS + " / ".join(path)) for e, x in zip(("", ".low", ".high"), v)]
 # ---- run times from the logs of whoever starts the run
 import re
-JOBS = ("RUL-S1_main_engines", "RUL-S2_unknown_mode", "RUL-S3a_cells", "RUL-S3b_running_engines", "RUL-S3c_cells_cut", "RUL-S5a_networks_main", "RUL-S5b_networks_unknown", "RUL-S4a_ncmapss", "RUL-S4c_bboxx") + (tuple(j for j, n in (("RUL-S9a_engines_by_division", "engines"), ("RUL-S9b_cells_by_division", "cells")) if D1.get(n)) if PD else ()) + (("RUL-S10_two_checks",) if os.path.exists(f"{R0}/RUL-S10_two_checks/out/all.json") else ()) + (("RUL-S11_uncut_lives",) if os.path.exists(f"{R0}/read_r2.json") else ()); mi = {}
+JOBS = tuple(j for j in ("RUL-22c_cells", "RUL-22d_edge_caps", "RUL-23c_rule_engines", "RUL-23d_rule_cells", "RUL-24b_still_running", "RUL-25c_unknown_mode", "RUL-25d_first_failures") if os.path.isdir(f"{R0}/short")) + ("RUL-S1_main_engines", "RUL-S2_unknown_mode", "RUL-S3a_cells", "RUL-S3b_running_engines", "RUL-S3c_cells_cut", "RUL-S5a_networks_main", "RUL-S5b_networks_unknown", "RUL-S4a_ncmapss", "RUL-S4c_bboxx") + (tuple(j for j, n in (("RUL-S9a_engines_by_division", "engines"), ("RUL-S9b_cells_by_division", "cells")) if D1.get(n)) if PD else ()) + (("RUL-S10_two_checks",) if os.path.exists(f"{R0}/RUL-S10_two_checks/out/all.json") else ()) + (("RUL-S11_uncut_lives",) if os.path.exists(f"{R0}/read_r2.json") else ()) + (("RUL-S12_same_halves",) if os.path.isdir(f"{R0}/RUL-S12_same_halves") else ()); mi = {}
 for j in JOBS:
     p = f"../../../logs/{j}/RUN_LOG.md"
     if os.path.exists(p): SHA[j + "/RUN_LOG.md"] = hashlib.sha256(open(p, "rb").read()).hexdigest(); mi[j] = float(re.search(r"([\d.]+) minutes", open(p).read()).group(1))

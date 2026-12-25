@@ -16,6 +16,27 @@ from . import rul as R
 NEVER = 10 ** 9
 
 
+def _asked(level: float, lead: float) -> None:
+    """a level of 10 in place of 0.10 would replace every machine at once"""
+    if not 0 < level < 1:
+        raise ValueError(f"level = {level}: the share of machines that may fail, a number between 0 and 1; write 10 percent as 0.10")
+    if lead < 0:
+        raise ValueError(f"lead = {lead}: the cycles that the workshop needs before a failure, 0 or more")
+
+
+def _table(x, name: str, readings: int | None = None) -> np.ndarray:
+    """a history as an array of finite numbers; the message names the first place that is not"""
+    x = np.asarray(x, float)
+    if x.ndim != 2:
+        raise ValueError(f"{name}: an array with one row per cycle and one column per reading is needed, this one has {x.ndim} dimensions")
+    if readings is not None and x.shape[1] != readings:
+        raise ValueError(f"{name} has {x.shape[1]} readings, the first past machine has {readings}")
+    bad = np.argwhere(~np.isfinite(x))
+    if len(bad):
+        raise ValueError(f"{name}, cycle {bad[0][0] + 1}, reading {bad[0][1]} (counted from 0) is no finite number; fill gaps first, for example with the last value")
+    return x
+
+
 def _rank(x, level: float) -> float:
     """the order statistic that keeps the promise; infinite if there are too few past machines"""
     k = R.order(len(x), level)
@@ -33,6 +54,7 @@ def _scores(paths, lives, lead, first):
 def calibrate(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0.1, *, first: int = 20) -> float:
     """Threshold for any predictor. paths[i]: its prediction of the remaining life at every cycle of past machine i, made without that machine; lives[i]: its life in cycles.
     Replace a new machine at the first cycle (from cycle `first` on) at which the prediction is at most the threshold."""
+    _asked(level, lead)
     x = _scores(paths, lives, lead, first)[3]
     if R.order(len(x), level) > len(x):
         raise ValueError(f"at a level of {level:g} at least {int(np.ceil(1 / level - 1 - 1e-9))} past machines with a life of {lead + first} cycles or more are needed, {len(x)} are there")
@@ -42,6 +64,7 @@ def calibrate(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0
 def replay(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0.1, *, groups: Sequence | None = None, first: int = 20) -> dict[str, float]:
     """What the rule will cost, before it is used: every past machine is judged by a threshold from the others. fails: share without a call in time; unused: mean cycles that the others lose
     beyond the lead time. The predictor with the smallest `unused` is the one to take; the one with the smallest average error often is not."""
+    _asked(level, lead)
     T = np.asarray(lives, int)
     rep, ok = R.one_out([R.extend(np.asarray(p, float), t) for p, t in zip(paths, T)], T, lead, level, groups, first)
     late = rep[ok] > T[ok] - lead
@@ -67,10 +90,13 @@ class Replacement:
     def __init__(self, histories: Sequence, *, lead: int, level: float = 0.1, lives: Sequence[int] | None = None, regimes: Sequence | None = None, groups: Sequence | None = None,
                  cap: float | None = 125, monitor: float | None = 0.05, slack: float = 0.0, first: int = 20, own_start: int = 30, neighbour: int = 50,
                  windows: Sequence[int] = (60, 80), ages: Sequence[float] = (0.2, 0.4), sizes: Sequence[int] = (50, 200, 300, 1000)):
-        X = [np.asarray(h, float) for h in histories]
+        _asked(level, lead)
+        if monitor is not None:
+            _asked(monitor, lead)
+        X = [_table(h, f"history {i}") for i, h in enumerate(histories)]
         n = len(X)
-        if any(x.ndim != 2 or not np.isfinite(x).all() or x.shape[1] != X[0].shape[1] for x in X):
-            raise ValueError("every history must be an array of finite numbers, one row per cycle, with the same readings in the same order")
+        for i, x in enumerate(X):
+            _table(x, f"history {i}", X[0].shape[1])
         self.X, self.G = X, [np.zeros(len(x), int) for x in X] if regimes is None else [np.asarray(g, int) for g in regimes]
         self.T = np.array([len(x) for x in X]) if lives is None else np.asarray(lives, int)
         self.lead, self.level, self.first, self.slack = int(lead), float(level), int(first), float(slack)
@@ -103,9 +129,9 @@ class Replacement:
 
     def follow(self, history, regimes=None) -> Decision:
         """the decision for a machine in service, from everything that it has reported so far"""
-        x = np.asarray(history, float)
-        if x.ndim != 2 or x.shape[1] != self.X[0].shape[1] or not np.isfinite(x).all():
-            raise ValueError("the history must have the same readings as the past machines, all of them finite")
+        if len(history) == 0:                                            # nothing was reported yet: keep it running
+            return Decision(None, "", np.empty(0), np.empty(0))
+        x = _table(history, "the history", self.X[0].shape[1])
         F, Z, _ = R.prepare([*self.X, x], [*self.G, np.zeros(len(x), int) if regimes is None else np.asarray(regimes, int)], range(len(self.X)))
         p = self._past.ask(F[-1:], self._K)[self._col]
         a = R.crossing(R.low([p], self.first)[0], self.threshold, self.first) if len(x) >= self.first else NEVER
@@ -125,6 +151,8 @@ class Replacement:
 
 def workshop(n: int, seed: int = 0, mode: str = "known") -> list[np.ndarray]:
     """n invented machines with eight noisy readings that lived 120 to 400 cycles. mode "known": the first four readings drift towards the failure; "unknown": three others do"""
+    if mode not in ("known", "unknown"):
+        raise ValueError(f"mode is 'known' or 'unknown', not {mode!r}")
     g, out = np.random.default_rng(seed), []
     for _ in range(n):
         life = int(np.clip(np.exp(g.normal(5.35, 0.25)), 120, 400))

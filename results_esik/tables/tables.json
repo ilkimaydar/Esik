@@ -39,8 +39,9 @@
    "domingues": "Domingues and Ather",
    "yeh": "Yeh and Yao",
    "raszka": "Raszka et al.",
-   "ours": "**This paper**"
-  }
+   "ours": "**Esik**"
+  },
+  "title": "what the nearest studies bound, and what they assume"
  },
  {
   "name": "table data",
@@ -98,7 +99,8 @@
      "longest"
     ]
    }
-  ]
+  ],
+  "title": "the machines: number, length of life, failure modes"
  },
  {
   "name": "table rule",
@@ -117,7 +119,7 @@
    {
     "field": "e_d",
     "head": "Difference",
-    "format": "+.1f",
+    "format": ".1f",
     "interval": [
      "e_dl",
      "e_dh"
@@ -130,7 +132,7 @@
    },
    {
     "field": "e_k",
-    "head": "Least cost (%)",
+    "head": "Extra cost (%)",
     "format": ".0f",
     "best": "min"
    },
@@ -143,7 +145,7 @@
    {
     "field": "c_d",
     "head": "Difference",
-    "format": "+.0f",
+    "format": ".0f",
     "interval": [
      "c_dl",
      "c_dh"
@@ -156,7 +158,7 @@
    },
    {
     "field": "c_k",
-    "head": "Least cost (%)",
+    "head": "Extra cost (%)",
     "format": ".0f",
     "best": "min"
    }
@@ -184,7 +186,11 @@
      "c_k"
     ]
    }
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "the rule at a promised level of ten percent with different predictions: unused life, failures, extra cost"
  },
  {
   "name": "table remedies",
@@ -281,7 +287,8 @@
      "unknown_unused"
     ]
    }
-  ]
+  ],
+  "title": "a lower level, a slack, a monitor or an age limit beside the threshold: failures and unused cycles"
  },
  {
   "name": "table check",
@@ -298,11 +305,12 @@
     "interval": [
      "low",
      "high"
-    ]
+    ],
+    "best": "min"
    },
    {
     "field": "life",
-    "head": "Life (%)",
+    "head": "call (%)",
     "format": ".0f"
    },
    {
@@ -317,7 +325,7 @@
    },
    {
     "field": "price",
-    "head": "Price",
+    "head": "cycles",
     "format": ".1f"
    }
   ],
@@ -329,16 +337,30 @@
   ],
   "groups": [
    {
+    "head": "Life at",
+    "columns": [
+     "life"
+    ]
+   },
+   {
     "head": "Needless calls (%)",
     "columns": [
      "same",
      "other"
     ]
+   },
+   {
+    "head": "Extra unused",
+    "columns": [
+     "price"
+    ]
    }
   ],
   "rename": {
-   "forest": "isolation forest"
-  }
+   "forest": "isolation forest",
+   "scaled distance": "scaled distance (ours)"
+  },
+  "title": "ten monitors on engines whose failure mode the records lack"
  },
  {
   "name": "table running",
@@ -347,6 +369,11 @@
    {
     "field": "rule",
     "head": "Calibration"
+   },
+   {
+    "field": "gap",
+    "head": "",
+    "na": ""
    },
    {
     "field": "a_fail",
@@ -359,6 +386,11 @@
     "format": ".0f"
    },
    {
+    "field": "gap1",
+    "head": "",
+    "na": ""
+   },
+   {
     "field": "b_fail",
     "head": "Fail",
     "format": ".1f"
@@ -369,6 +401,11 @@
     "format": ".0f"
    },
    {
+    "field": "gap2",
+    "head": "",
+    "na": ""
+   },
+   {
     "field": "c_fail",
     "head": "Fail",
     "format": ".1f"
@@ -377,6 +414,11 @@
     "field": "c_unused",
     "head": "Unused",
     "format": ".0f"
+   },
+   {
+    "field": "gap3",
+    "head": "",
+    "na": ""
    },
    {
     "field": "d_fail",
@@ -394,7 +436,7 @@
   ],
   "groups": [
    {
-    "head": "43% running",
+    "head": "42% running",
     "columns": [
      "a_fail",
      "a_unused"
@@ -415,7 +457,7 @@
     ]
    },
    {
-    "head": "Older predictor",
+    "head": "Old predictor",
     "columns": [
      "d_fail",
      "d_unused"
@@ -423,8 +465,10 @@
    }
   ],
   "rename": {
-   "after Raszka et al.": "after Raszka et al."
-  }
+   "after Raszka et al.": "after Raszka et al.",
+   "with age limit": "with age limit (ours)"
+  },
+  "title": "when many records end before a failure: six ways to calibrate, failures in percent and unused cycles"
  },
  {
   "name": "table forms",
@@ -456,7 +500,8 @@
   ],
   "rules_after": [
    3
-  ]
+  ],
+  "title": "six forms of the calibration, with and without a proved bound"
  },
  {
   "name": "table sealed",
@@ -479,6 +524,11 @@
     "field": "a_unused",
     "head": "Unused",
     "format": ".1f"
+   },
+   {
+    "field": "gap",
+    "head": "",
+    "na": ""
    },
    {
     "field": "b_fail",
@@ -519,7 +569,8 @@
      "b_unused"
     ]
    }
-  ]
+  ],
+  "title": "the newer simulator N-CMAPSS, five flights of notice: failures and unused flights"
  },
  {
   "name": "table accuracy",
@@ -554,10 +605,12 @@
    5
   ],
   "rename": {
+   "average of similar machines": "machine average",
    "tddn": "Qin et al.",
    "rgpd": "Akbari Pour et al.",
    "zhang": "Zhang et al."
-  }
+  },
+  "title": "error of the predictions on the test engines, long lives cut at 125 cycles"
  },
  {
   "name": "tableS accuracy",
@@ -590,7 +643,11 @@
   ],
   "rules_after": [
    5
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "the same error against the true lives"
  },
  {
   "name": "tableS challenge",
@@ -620,7 +677,11 @@
     "head": "FD004",
     "format": ",.0f"
    }
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "score of the challenge of 2008 on the same engines, lower is better"
  },
  {
   "name": "tableS engines",
@@ -722,7 +783,11 @@
      "f6"
     ]
    }
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "engines: unused cycles and failures at five lead times"
  },
  {
   "name": "tableS cells",
@@ -800,7 +865,73 @@
      "f4"
     ]
    }
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "battery cells: unused cycles and failures at four lead times"
+ },
+ {
+  "name": "tableS trained",
+  "source": "tableS_trained.csv",
+  "columns": [
+   {
+    "field": "predictor",
+    "head": "Predictor"
+   },
+   {
+    "field": "error",
+    "head": "Test error",
+    "format": ".1f"
+   },
+   {
+    "field": "u10",
+    "head": "Unused",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "d10",
+    "head": "Difference",
+    "format": ".1f",
+    "interval": [
+     "l10",
+     "h10"
+    ]
+   },
+   {
+    "field": "u30",
+    "head": "Unused",
+    "format": ".1f",
+    "best": "min"
+   },
+   {
+    "field": "d30",
+    "head": "Difference",
+    "format": ".1f",
+    "interval": [
+     "l30",
+     "h30"
+    ]
+   }
+  ],
+  "groups": [
+   {
+    "head": "Lead time 10 cycles",
+    "columns": [
+     "u10",
+     "d10"
+    ]
+   },
+   {
+    "head": "Lead time 30 cycles",
+    "columns": [
+     "u30",
+     "d30"
+    ]
+   }
+  ],
+  "title": "trained networks and trees on the same halves of the engines: test error and unused cycles"
  },
  {
   "name": "tableS unknown",
@@ -833,7 +964,11 @@
   ],
   "rules_after": {
    "field": "case"
-  }
+  },
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "a failure mode that the records lack: the threshold alone, case by case"
  },
  {
   "name": "tableS monitors",
@@ -871,7 +1006,8 @@
   ],
   "rules_after": {
    "field": "case"
-  }
+  },
+  "title": "a failure mode that the records lack: every monitor, case by case"
  },
  {
   "name": "tableS first",
@@ -888,7 +1024,7 @@
    },
    {
     "field": "q1",
-    "head": "1",
+    "head": "1†",
     "format": ".1f"
    },
    {
@@ -924,71 +1060,150 @@
      "q20"
     ]
    }
-  ]
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "after the first records of a new mode: share of its engines that still fail, percent"
  },
  {
-  "name": "tableS rare",
-  "source": "tableS_rare.csv",
+  "name": "tableS rare wide",
+  "source": "tableS_rare_wide.csv",
   "columns": [
-   {
-    "field": "fleet",
-    "head": "Fleet",
-    "merge": true
-   },
-   {
-    "field": "share",
-    "head": "Rare mode (%)",
-    "format": ".0f",
-    "merge": true
-   },
-   {
-    "field": "engines",
-    "head": "Its engines",
-    "format": ".0f",
-    "merge": true
-   },
    {
     "field": "rule",
     "head": "Prediction"
    },
    {
-    "field": "unused",
+    "field": "u0",
     "head": "Unused",
     "format": ".1f"
    },
    {
-    "field": "fail",
-    "head": "Fail, all (%)",
+    "field": "f0",
+    "head": "All",
     "format": ".1f"
    },
    {
-    "field": "fail_rare",
-    "head": "Fail, rare mode (%)",
+    "field": "r0",
+    "head": "Rare",
+    "format": ".1f"
+   },
+   {
+    "field": "u1",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "f1",
+    "head": "All",
+    "format": ".1f"
+   },
+   {
+    "field": "r1",
+    "head": "Rare",
+    "format": ".1f"
+   },
+   {
+    "field": "u2",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "f2",
+    "head": "All",
+    "format": ".1f"
+   },
+   {
+    "field": "r2",
+    "head": "Rare",
+    "format": ".1f"
+   },
+   {
+    "field": "u3",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "f3",
+    "head": "All",
+    "format": ".1f"
+   },
+   {
+    "field": "r3",
+    "head": "Rare",
+    "format": ".1f"
+   },
+   {
+    "field": "u4",
+    "head": "Unused",
+    "format": ".1f"
+   },
+   {
+    "field": "f4",
+    "head": "All",
+    "format": ".1f"
+   },
+   {
+    "field": "r4",
+    "head": "Rare",
     "format": ".1f"
    }
   ],
-  "rules_after": {
-   "field": "fleet"
-  }
+  "groups": [
+   {
+    "head": "FD001+FD003, 5%",
+    "columns": [
+     "u0",
+     "f0",
+     "r0"
+    ]
+   },
+   {
+    "head": "FD001+FD003, 10%",
+    "columns": [
+     "u1",
+     "f1",
+     "r1"
+    ]
+   },
+   {
+    "head": "FD001+FD003, 20%",
+    "columns": [
+     "u2",
+     "f2",
+     "r2"
+    ]
+   },
+   {
+    "head": "FD002+FD004, 5%",
+    "columns": [
+     "u3",
+     "f3",
+     "r3"
+    ]
+   },
+   {
+    "head": "FD002+FD004, 10%",
+    "columns": [
+     "u4",
+     "f4",
+     "r4"
+    ]
+   }
+  ],
+  "rename": {
+   "average of similar machines": "machine average"
+  },
+  "title": "fleets in which few engines have a second mode: unused cycles, failures of all, failures of the few"
  },
  {
-  "name": "tableS running",
-  "source": "tableS_running.csv",
+  "name": "tableS running wide",
+  "source": "tableS_running_wide.csv",
   "columns": [
-   {
-    "field": "scenario",
-    "head": "Scenario",
-    "merge": true
-   },
    {
     "field": "set",
     "head": "Set",
-    "merge": true
-   },
-   {
-    "field": "running",
-    "head": "Still running (%)",
-    "format": ".0f",
     "merge": true
    },
    {
@@ -996,58 +1211,108 @@
     "head": "Calibration"
    },
    {
-    "field": "fail",
-    "head": "Fail (%)",
-    "format": ".1f"
-   },
-   {
-    "field": "unused",
-    "head": "Unused",
-    "format": ",.0f"
-   }
-  ],
-  "rules_after": {
-   "field": "scenario"
-  }
- },
- {
-  "name": "tableS running 2",
-  "source": "tableS_running_2.csv",
-  "columns": [
-   {
-    "field": "scenario",
-    "head": "Scenario",
-    "merge": true
-   },
-   {
-    "field": "set",
-    "head": "Set",
-    "merge": true
-   },
-   {
-    "field": "running",
-    "head": "Still running (%)",
+    "field": "r0",
+    "head": "Running",
     "format": ".0f",
-    "merge": true
+    "na": ""
    },
    {
-    "field": "rule",
-    "head": "Calibration"
-   },
-   {
-    "field": "fail",
-    "head": "Fail (%)",
+    "field": "f0",
+    "head": "Fail",
     "format": ".1f"
    },
    {
-    "field": "unused",
+    "field": "u0",
+    "head": "Unused",
+    "format": ",.0f"
+   },
+   {
+    "field": "r1",
+    "head": "Running",
+    "format": ".0f",
+    "na": ""
+   },
+   {
+    "field": "f1",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "u1",
+    "head": "Unused",
+    "format": ",.0f"
+   },
+   {
+    "field": "r2",
+    "head": "Running",
+    "format": ".0f",
+    "na": ""
+   },
+   {
+    "field": "f2",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "u2",
+    "head": "Unused",
+    "format": ",.0f"
+   },
+   {
+    "field": "r3",
+    "head": "Running",
+    "format": ".0f",
+    "na": ""
+   },
+   {
+    "field": "f3",
+    "head": "Fail",
+    "format": ".1f"
+   },
+   {
+    "field": "u3",
     "head": "Unused",
     "format": ",.0f"
    }
   ],
   "rules_after": {
-   "field": "scenario"
-  }
+   "field": "set"
+  },
+  "groups": [
+   {
+    "head": "Early end",
+    "columns": [
+     "r0",
+     "f0",
+     "u0"
+    ]
+   },
+   {
+    "head": "Very early end",
+    "columns": [
+     "r1",
+     "f1",
+     "u1"
+    ]
+   },
+   {
+    "head": "Old age rule",
+    "columns": [
+     "r2",
+     "f2",
+     "u2"
+    ]
+   },
+   {
+    "head": "Old predictor",
+    "columns": [
+     "r3",
+     "f3",
+     "u3"
+    ]
+   }
+  ],
+  "title": "records that end before a failure: every set and every way to calibrate"
  },
  {
   "name": "tableS statements",
@@ -1073,7 +1338,9 @@
   ],
   "rules_after": {
    "field": "group"
-  }
+  },
+  "rename": {},
+  "title": "what we expected of the C-MAPSS engines and the battery cells, and what came"
  },
  {
   "name": "tableS statements 2",
@@ -1099,7 +1366,8 @@
   ],
   "rules_after": {
    "field": "group"
-  }
+  },
+  "title": "what we expected of N-CMAPSS and the home batteries, and what came"
  },
  {
   "name": "tableS files",
@@ -1128,7 +1396,8 @@
     "head": "With monitor",
     "format": ".0f"
    }
-  ]
+  ],
+  "title": "N-CMAPSS file by file: failing components, and failures with and without the monitor, percent"
  },
  {
   "name": "tableS sealed",
@@ -1208,7 +1477,8 @@
      "B10_unused"
     ]
    }
-  ]
+  ],
+  "title": "N-CMAPSS: every rule at five and at ten flights of notice"
  },
  {
   "name": "tableS bboxx",
@@ -1288,7 +1558,8 @@
      "d56_20_unused"
     ]
    }
-  ]
+  ],
+  "title": "home batteries in the field: every rule at 28 and at 56 days of notice"
  },
  {
   "name": "tableS runs",
@@ -1311,6 +1582,7 @@
     "field": "processor",
     "head": "Processor"
    }
-  ]
+  ],
+  "title": "our runs with their minutes and processors"
  }
 ]

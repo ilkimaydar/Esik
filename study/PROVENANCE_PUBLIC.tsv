@@ -1,28 +1,36 @@
 file	sha256 of the file as it was used	difference
-CHANGELOG.md	3b5f500d9ca4808c539618d8dd4bbd76c714ac9fde55b8b3d9d7aa33609d72d8	words replaced in comments and texts, the program is the same
+CHANGELOG.md	3af834ddda37e1058494b58c8ec88a2f6d07a75a90e29a4b64486c91470d211f	changed: version of the repository
 DATA_SOURCES.md	a2f6a2a90b173c7863f1c2942639ba6268699adf1e9a2b5bb6099bee316aaae3	words replaced in comments and texts, the program is the same
-README.md	6dddf7b8e931e97c1dc710500372e912f7cdaac7ffd989dc168d8dda94544154	front page of the experiments, written for the public repository
+README.md	c44f254eaab459eac38bd7f9b0d3554bbd97b8be024a25d5d07663720bb90d9b	front page of the experiments, written for the public repository
 plans/PLAN_JOBS.md	1e98d5d04a2a89cea4a69884b6ffa831f2996279406cf292f90e0632cd4ac6b5	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM1.md	1ab76f07673838bb9c41960931b26cf8068d6ed7fdc4f85c475825051ea71221	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM10.md	b57f0eca4609f5846ec146b9ac0abfb31cf64be0f134011be31db5ab971a6d44	words replaced in comments and texts, the program is the same
+plans/PLAN_JOBS_ADDENDUM11.md	f4f5289313b8fde722fbec4a239b9d023887f658672a050c259e9d998f1df6bb	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM2.md	8129655693fc2ead73de73d6d796dbc6d73fd76b1be1f33c3eb22a8c9a045ab6	words replaced in comments and texts, the program is the same
-plans/PLAN_JOBS_ADDENDUM5.md	b6bc2a16b92f2997eeb6f4ede2e684f9e3020719030bb3f9d658a7297e788e44	changed: words; words
+plans/PLAN_JOBS_ADDENDUM5.md	38e65860c7deb72429401a8c805473635e58e01d0f7ca6587f7d3aaff8cae69a	changed: words; words
 plans/PLAN_JOBS_ADDENDUM6.md	d8724bfa5f1aec62259c0bc74027e817248e01c674dc021934e2b66a1adc37ae	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM7.md	9288d32c4e7737a6c13a7c8ad8bde2b058c10b96db694eb0341eb5ed9f9d34f7	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM8.md	4bd8f7f2e7d398b12af5d8692270b1fa3e1d467c938114c7dfb61ae468cb1df5	words replaced in comments and texts, the program is the same
 plans/PLAN_JOBS_ADDENDUM9.md	4050cf0cf13bc106fee3a29c27caf21043c8c892d8f8f90e922242de81987477	words replaced in comments and texts, the program is the same
+plans/PLAN_NETS.md	17ac37225e2aba5b96ab711a7c262e970c5f33fae51baf24ecb34db088fd8f5c	words replaced in comments and texts, the program is the same
 plans/PLAN_R2.md	bf0a2b81db0834d728ec28753f03fcebaef909b5abca3f3452bc550e97f97365	words replaced in comments and texts, the program is the same
-plans/PLAN_S5.md	7c378b67d842ab5f535287f5b3d2554352c5a64845a71337f6d5c6f4ade82dae	words replaced in comments and texts, the program is the same
+plans/PLAN_S5.md	ffac73b66aed610a2c1d4e5705db9cf6c49c1f46873c0b575ccaf400fd51e4dc	words replaced in comments and texts, the program is the same
 plans/PLAN_S5_ADDENDUM2.md	fe1114eef246c093371a5940d7203bfd864b5ab621ecfd45011c65d5eb3b7143	words replaced in comments and texts, the program is the same
 plans/PLAN_S6.md	1fb9a56b5a1de0b8a38f08a7da888d41b1555c99df8d5228cbe7aa8c4f5ca59f	words replaced in comments and texts, the program is the same
+plans/PLAN_SAME_HALVES.md	ab8b6a57bf5b3bff383df9b0fea369d67a344b9ea489e523486c17a375d07faf	words replaced in comments and texts, the program is the same
 plans/PLAN_SEALED.md	b1a05de0bdc201a059a383d88e2be7724ea63e90c49bd0b6f77b22f72a5ae5b3	words replaced in comments and texts, the program is the same
+plans/PLAN_SEALED_ADDENDUM3.md	e8ec99e69b62447a72300ab17d1b5e769f641539c626d3a0533f2f143b64cb30	words replaced in comments and texts, the program is the same
 src/case/case.py	71f1466d2ea913b038d66d778473d1357e7de9d9e9c10eff655767431128e696	words replaced in comments and texts, the program is the same
 src/fetch_public.py	92c49a5e534abe6601ae893715195fc728bc56dd1c04a7b224b744bc49c6a462	words replaced in comments and texts, the program is the same
+src/nets/decide.py	d719cb838f31d297d3d29e031dddce58c5662eb8791cc7e20985c8ff80bc0ee5	words replaced in comments and texts, the program is the same
+src/nets/same_halves/same_halves.py	b2e463c8203d6aef10cbcf6bdba355337b612542f3e95451add919365fa7f21e	words replaced in comments and texts, the program is the same
 src/networks/s5.py	84c60f3cfd7988e49c908afb0a03ed308a7384bc38f8d9a4f28bc7d287df898d	words replaced in comments and texts, the program is the same
 src/rule/edge.py	657c1d820ead7c22b6dee079f2624321dbea86bea8417ec2dfcde5aad0a861d9	words replaced in comments and texts, the program is the same
+src/rule/rules.py	13e77394e9fd1ccf3b90b3ae1e6803a4b4adc0296575f5169ee715c08a0ec755	words replaced in comments and texts, the program is the same
 src/tables/final.py	39976a9afd8ea3bc87aa24d04efe92c685ab6bc61e5c1bf1f784aacfd86e1969	words replaced in comments and texts, the program is the same
-src/tables/recount.py	21c09a6e63347e49d4b690663ac22f62096f12899f42654337a316f3f3c597b3	words replaced in comments and texts, the program is the same
-src/tables/text/derive_more.py	5536a8f5e2285bd6e84fef7abca450c1384f895461f0ccb4d46b0352a846170d	words replaced in comments and texts, the program is the same
+src/tables/recount.py	e96bf537b1fe2cc9398eb967881c39ec5a74d2e766e2fdb32224d0fd63874b77	words replaced in comments and texts, the program is the same
+src/tables/text/derive_more.py	6863efdc00d9c021becfe0aa9d8d31445521ba062beda2db6bcb84853b9b843e	words replaced in comments and texts, the program is the same
+src/tables/text/derive_more_3.py	85aad4f39274c68689101b0ac32ced894f1f5e79bc9d970f901796f23e414b06	words replaced in comments and texts, the program is the same
 tests/check_theorem3.py	9b9c4e3b035dc0fe25703fb2866d57541ead6b1d4fbafcd2da5841dcfe6baf31	words replaced in comments and texts, the program is the same
 tests/test_known_result.py	1c3641a23c1c086a79e0c6e6707d3e48ff523fc2768e0f75985c11bcc4bea08b	words replaced in comments and texts, the program is the same
 tests/test_rule_property.py	7f6b06f67c31e4e3bdbbf8a6b8fb117b57dbad75cb69291f54d8435627e90600	words replaced in comments and texts, the program is the same

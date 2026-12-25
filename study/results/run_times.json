@@ -1,4 +1,39 @@
 {
+ "RUL-23c_rule_engines": {
+  "folder": "23c",
+  "minutes": 16.6,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-22d_edge_caps": {
+  "folder": "22d",
+  "minutes": 4.8,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-25c_unknown_mode": {
+  "folder": "25c",
+  "minutes": 12.5,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-25d_first_failures": {
+  "folder": "25d",
+  "minutes": 30.9,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-24b_still_running": {
+  "folder": "24b",
+  "minutes": 23.8,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-23d_rule_cells": {
+  "folder": "23d",
+  "minutes": 12.9,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-22c_cells": {
+  "folder": "22c",
+  "minutes": 12.1,
+  "processor": "AMD EPYC 7B12"
+ },
  "RUL-S1_main_engines": {
   "folder": "S1",
   "minutes": 16.0,
@@ -62,6 +97,16 @@
  "RUL-S11_uncut_lives": {
   "folder": "S11",
   "minutes": 4.4,
+  "processor": "AMD EPYC 7B12"
+ },
+ "RUL-S12_same_halves": {
+  "folder": "S12",
+  "minutes": 3.6,
+  "processor": "Intel(R) Xeon(R) CPU @ 2.20GHz"
+ },
+ "RUL-51_twin_case": {
+  "folder": "51",
+  "minutes": 14.6,
   "processor": "AMD EPYC 7B12"
  },
  "RUL-S6_public_predictions": {

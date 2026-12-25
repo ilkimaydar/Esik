@@ -1,55 +1,55 @@
 scenario,set,running,rule,fail,unused
-early end,FD001,41.2,all lives known,9.85,6.7
-early end,FD001,41.2,"running counted as failed, no age limit",0.0,155.5
-early end,FD001,41.2,"with age limit, 19 early entrants",11.87,19.6
-early end,FD001,41.2,after Raszka et al.,7.83,19.4
-early end,FD001,41.2,failed machines alone,10.35,6.8
-early end,FD002,41.1,all lives known,9.48,9.1
-early end,FD002,41.1,"running counted as failed, no age limit",0.0,151.0
-early end,FD002,41.1,"with age limit, 19 early entrants",12.16,9.5
+early end,FD001,40.8,all lives known,9.09,6.7
+early end,FD001,40.8,"running counted as failed, no age limit",0.0,152.2
+early end,FD001,40.8,"with age limit, 19 early entrants",10.0,21.9
+early end,FD001,40.8,after Raszka et al.,7.83,19.4
+early end,FD001,40.8,failed machines alone,8.64,7.1
+early end,FD002,41.1,all lives known,9.2,9.4
+early end,FD002,41.1,"running counted as failed, no age limit",0.0,154.0
+early end,FD002,41.1,"with age limit, 19 early entrants",9.22,10.1
 early end,FD002,41.1,after Raszka et al.,13.98,7.3
-early end,FD002,41.1,failed machines alone,7.57,10.1
-early end,FD003,46.0,all lives known,6.57,37.5
-early end,FD003,46.0,"running counted as failed, no age limit",0.0,195.3
-early end,FD003,46.0,"with age limit, 19 early entrants",7.07,56.0
-early end,FD003,46.0,after Raszka et al.,6.31,57.1
-early end,FD003,46.0,failed machines alone,7.07,33.9
-early end,FD004,43.0,all lives known,13.55,18.8
-early end,FD004,43.0,"running counted as failed, no age limit",0.0,190.3
-early end,FD004,43.0,"with age limit, 19 early entrants",12.35,18.6
-early end,FD004,43.0,after Raszka et al.,12.65,18.0
-early end,FD004,43.0,failed machines alone,11.65,21.2
-early end,MATR,43.3,all lives known,7.93,239.7
-early end,MATR,43.3,"running counted as failed, no age limit",0.0,601.8
-early end,MATR,43.3,"with age limit, 19 early entrants",1.35,479.7
-early end,MATR,43.3,failed machines alone,5.03,276.9
-early end,HUST,39.5,all lives known,6.37,407.1
-early end,HUST,39.5,"running counted as failed, no age limit",0.0,1459.7
-early end,HUST,39.5,failed machines alone,11.76,404.6
-very early end,FD001,58.5,all lives known,7.83,11.4
-very early end,FD001,58.5,"running counted as failed, no age limit",0.0,155.5
-very early end,FD001,58.5,"with age limit, 19 early entrants",8.08,54.6
-very early end,FD001,58.5,after Raszka et al.,9.34,55.2
-very early end,FD001,58.5,failed machines alone,7.58,12.7
-very early end,FD002,59.9,all lives known,9.58,10.8
-very early end,FD002,59.9,"running counted as failed, no age limit",0.0,154.6
-very early end,FD002,59.9,"with age limit, 19 early entrants",9.2,13.8
-very early end,FD002,59.9,after Raszka et al.,9.77,12.3
-very early end,FD002,59.9,failed machines alone,7.66,12.0
-very early end,FD003,61.3,all lives known,8.33,41.8
-very early end,FD003,61.3,"running counted as failed, no age limit",0.0,196.9
-very early end,FD003,61.3,"with age limit, 19 early entrants",4.29,81.9
-very early end,FD003,61.3,after Raszka et al.,4.04,81.5
-very early end,FD003,61.3,failed machines alone,5.81,41.2
-very early end,FD004,60.0,all lives known,12.55,18.9
-very early end,FD004,60.0,"running counted as failed, no age limit",0.0,196.4
-very early end,FD004,60.0,"with age limit, 19 early entrants",8.94,24.2
-very early end,FD004,60.0,after Raszka et al.,10.34,23.8
-very early end,FD004,60.0,failed machines alone,7.93,20.9
-very early end,MATR,59.0,all lives known,9.48,252.0
-very early end,MATR,59.0,"running counted as failed, no age limit",0.0,665.9
-very early end,MATR,59.0,"with age limit, 19 early entrants",0.77,563.0
-very early end,MATR,59.0,failed machines alone,8.35,283.7
-very early end,HUST,55.9,all lives known,3.74,511.3
-very early end,HUST,55.9,"running counted as failed, no age limit",0.0,1562.8
-very early end,HUST,55.9,failed machines alone,17.65,157.6
+early end,FD002,41.1,failed machines alone,8.28,10.0
+early end,FD003,45.3,all lives known,7.27,28.4
+early end,FD003,45.3,"running counted as failed, no age limit",0.0,193.7
+early end,FD003,45.3,"with age limit, 19 early entrants",8.71,54.1
+early end,FD003,45.3,after Raszka et al.,6.31,57.1
+early end,FD003,45.3,failed machines alone,6.14,31.1
+early end,FD004,42.7,all lives known,10.3,17.8
+early end,FD004,42.7,"running counted as failed, no age limit",0.0,186.1
+early end,FD004,42.7,"with age limit, 19 early entrants",9.46,19.0
+early end,FD004,42.7,after Raszka et al.,12.65,18.0
+early end,FD004,42.7,failed machines alone,8.92,19.5
+early end,MATR,42.1,all lives known,8.36,203.9
+early end,MATR,42.1,"running counted as failed, no age limit",0.0,596.1
+early end,MATR,42.1,"with age limit, 19 early entrants",2.96,466.9
+early end,MATR,42.1,failed machines alone,6.79,221.9
+early end,HUST,39.9,all lives known,4.71,391.9
+early end,HUST,39.9,"running counted as failed, no age limit",0.0,1456.4
+early end,HUST,39.9,failed machines alone,6.42,382.6
+very early end,FD001,58.6,all lives known,9.09,9.4
+very early end,FD001,58.6,"running counted as failed, no age limit",0.0,154.3
+very early end,FD001,58.6,"with age limit, 19 early entrants",5.38,57.1
+very early end,FD001,58.6,after Raszka et al.,9.34,55.2
+very early end,FD001,58.6,failed machines alone,7.88,10.7
+very early end,FD002,59.2,all lives known,9.4,11.0
+very early end,FD002,59.2,"running counted as failed, no age limit",0.0,156.6
+very early end,FD002,59.2,"with age limit, 19 early entrants",9.2,13.3
+very early end,FD002,59.2,after Raszka et al.,9.77,12.3
+very early end,FD002,59.2,failed machines alone,9.02,11.5
+very early end,FD003,61.6,all lives known,7.88,35.7
+very early end,FD003,61.6,"running counted as failed, no age limit",0.0,197.6
+very early end,FD003,61.6,"with age limit, 19 early entrants",5.38,87.2
+very early end,FD003,61.6,after Raszka et al.,4.04,81.5
+very early end,FD003,61.6,failed machines alone,5.91,39.0
+very early end,FD004,60.2,all lives known,9.85,21.2
+very early end,FD004,60.2,"running counted as failed, no age limit",0.0,196.3
+very early end,FD004,60.2,"with age limit, 19 early entrants",8.77,26.6
+very early end,FD004,60.2,after Raszka et al.,10.34,23.8
+very early end,FD004,60.2,failed machines alone,6.96,22.9
+very early end,MATR,57.6,all lives known,9.52,227.8
+very early end,MATR,57.6,"running counted as failed, no age limit",0.0,669.3
+very early end,MATR,57.6,"with age limit, 19 early entrants",1.16,556.1
+very early end,MATR,57.6,failed machines alone,9.43,244.9
+very early end,HUST,57.9,all lives known,4.49,486.3
+very early end,HUST,57.9,"running counted as failed, no age limit",0.0,1546.7
+very early end,HUST,57.9,failed machines alone,13.73,287.0

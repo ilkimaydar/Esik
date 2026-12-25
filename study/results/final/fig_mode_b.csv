@@ -1,133 +1,133 @@
 rule,kind,records,cases,fail,unused
-states,like_past,0,4,0.1229,7.1434
-states,like_past,1,2,0.053,6.1793
-states,like_past,2,4,0.065,7.4337
-states,like_past,5,4,0.0585,8.0558
-states,like_past,10,4,0.0505,12.3163
-states,like_past,20,4,0.053,12.1231
-states,unknown_mode,0,4,0.9799,37.1377
-states,unknown_mode,1,2,0.5362,32.4334
-states,unknown_mode,2,4,0.568,32.9777
-states,unknown_mode,5,4,0.3993,19.9621
-states,unknown_mode,10,4,0.3161,17.3948
-states,unknown_mode,20,4,0.2478,13.7581
-plane,like_past,0,4,0.1067,7.3748
-plane,like_past,1,2,0.0391,6.106
-plane,like_past,2,4,0.0741,7.6405
-plane,like_past,5,4,0.0585,7.9041
-plane,like_past,10,4,0.055,10.0829
-plane,like_past,20,4,0.0384,11.9482
-plane,unknown_mode,0,4,0.9785,54.1389
-plane,unknown_mode,1,2,0.484,43.2176
-plane,unknown_mode,2,4,0.4821,31.377
-plane,unknown_mode,5,4,0.3928,25.9588
-plane,unknown_mode,10,4,0.3528,14.6331
-plane,unknown_mode,20,4,0.2329,13.5998
-mean,like_past,0,4,0.1208,7.0569
-mean,like_past,1,2,0.0644,6.4751
-mean,like_past,2,4,0.075,8.3979
-mean,like_past,5,4,0.0413,10.7546
-mean,like_past,10,4,0.0357,12.4974
-mean,like_past,20,4,0.0359,12.2152
-mean,unknown_mode,0,4,0.9823,5.7143
-mean,unknown_mode,1,2,0.6874,39.334
-mean,unknown_mode,2,4,0.7329,80.8597
-mean,unknown_mode,5,4,0.5126,19.6046
-mean,unknown_mode,10,4,0.3489,18.9372
-mean,unknown_mode,20,4,0.2756,13.1867
-vote,like_past,0,4,0.0536,14.3591
-vote,like_past,1,2,0.096,16.0155
-vote,like_past,2,4,0.0639,17.2979
-vote,like_past,5,4,0.0527,16.331
-vote,like_past,10,4,0.0548,16.8297
-vote,like_past,20,4,0.0383,19.1555
-vote,unknown_mode,0,4,0.9454,11.8144
-vote,unknown_mode,1,2,0.9385,5.1389
-vote,unknown_mode,2,4,0.532,17.9802
-vote,unknown_mode,5,4,0.2623,30.617
-vote,unknown_mode,10,4,0.1996,24.6376
-vote,unknown_mode,20,4,0.1994,20.3897
-vote learned,like_past,0,4,0.0759,7.9605
-vote learned,like_past,1,2,0.0732,6.2941
-vote learned,like_past,2,4,0.0811,10.0721
-vote learned,like_past,5,4,0.0717,11.735
-vote learned,like_past,10,4,0.0719,11.7098
-vote learned,like_past,20,4,0.0324,12.8998
-vote learned,unknown_mode,0,4,0.982,5.3125
-vote learned,unknown_mode,1,2,0.9644,6.5
-vote learned,unknown_mode,2,4,0.6133,18.1703
-vote learned,unknown_mode,5,4,0.3478,25.4433
-vote learned,unknown_mode,10,4,0.2709,17.0031
-vote learned,unknown_mode,20,4,0.2408,12.7406
-trees,like_past,0,4,0.1169,8.0366
-trees,like_past,1,2,0.101,7.075
-trees,like_past,2,4,0.0727,11.5641
-trees,like_past,5,4,0.0839,9.8203
-trees,like_past,10,4,0.0905,10.1438
-trees,like_past,20,4,0.0603,10.9992
-trees,unknown_mode,0,4,0.9718,51.0323
-trees,unknown_mode,1,2,0.3996,17.0639
-trees,unknown_mode,2,4,0.3614,18.4447
-trees,unknown_mode,5,4,0.2405,14.6386
-trees,unknown_mode,10,4,0.1472,13.9138
-trees,unknown_mode,20,4,0.1317,12.7789
-units,like_past,0,4,0.0707,13.7578
-units,like_past,1,2,0.0278,22.9305
-units,like_past,2,4,0.044,16.6957
-units,like_past,5,4,0.0698,19.0932
-units,like_past,10,4,0.1002,22.521
-units,like_past,20,4,0.0714,21.185
-units,unknown_mode,0,4,0.8713,58.8021
-units,unknown_mode,1,2,0.0394,97.8469
-units,unknown_mode,2,4,0.2854,62.9508
-units,unknown_mode,5,4,0.1338,60.0143
-units,unknown_mode,10,4,0.1367,43.5017
-units,unknown_mode,20,4,0.1469,30.5747
-states + check own start,like_past,0,4,0.1229,7.3223
-states + check own start,like_past,1,2,0.053,6.1793
-states + check own start,like_past,2,4,0.065,7.4962
-states + check own start,like_past,5,4,0.0585,8.0891
-states + check own start,like_past,10,4,0.0505,13.402
-states + check own start,like_past,20,4,0.0463,12.2226
-states + check own start,unknown_mode,0,4,0.1049,81.4226
-states + check own start,unknown_mode,1,2,0.1409,69.3556
-states + check own start,unknown_mode,2,4,0.2324,49.2454
-states + check own start,unknown_mode,5,4,0.3309,34.5922
-states + check own start,unknown_mode,10,4,0.2843,31.8006
-states + check own start,unknown_mode,20,4,0.2336,18.992
-states with check own start,like_past,0,4,0.1229,7.2799
-states with check own start,like_past,1,2,0.0644,5.8355
-states with check own start,like_past,2,4,0.0704,7.3692
-states with check own start,like_past,5,4,0.0585,7.7897
-states with check own start,like_past,10,4,0.0505,13.3281
-states with check own start,like_past,20,4,0.0463,12.2008
-states with check own start,unknown_mode,0,4,0.1049,81.4226
-states with check own start,unknown_mode,1,2,0.1409,69.126
-states with check own start,unknown_mode,2,4,0.2329,49.239
-states with check own start,unknown_mode,5,4,0.3369,34.5184
-states with check own start,unknown_mode,10,4,0.2891,32.0177
-states with check own start,unknown_mode,20,4,0.2336,18.9756
-states + scaled own start,like_past,0,4,0.1137,10.3851
-states + scaled own start,like_past,1,2,0.0253,8.3787
-states + scaled own start,like_past,2,4,0.0574,10.0987
-states + scaled own start,like_past,5,4,0.046,10.3529
-states + scaled own start,like_past,10,4,0.0414,13.5506
-states + scaled own start,like_past,20,4,0.0395,16.5937
-states + scaled own start,unknown_mode,0,4,0.0,111.8529
-states + scaled own start,unknown_mode,1,2,0.0478,77.6456
-states + scaled own start,unknown_mode,2,4,0.1364,61.8695
-states + scaled own start,unknown_mode,5,4,0.2478,45.8252
-states + scaled own start,unknown_mode,10,4,0.2542,38.3128
-states + scaled own start,unknown_mode,20,4,0.2158,28.0088
-states with scaled own start,like_past,0,4,0.1137,10.3771
-states with scaled own start,like_past,1,2,0.0367,8.0357
-states with scaled own start,like_past,2,4,0.0628,9.9839
-states with scaled own start,like_past,5,4,0.046,9.9132
-states with scaled own start,like_past,10,4,0.0414,12.0702
-states with scaled own start,like_past,20,4,0.0416,16.358
-states with scaled own start,unknown_mode,0,4,0.0,111.8529
-states with scaled own start,unknown_mode,1,2,0.0478,77.5439
-states with scaled own start,unknown_mode,2,4,0.1364,61.861
-states with scaled own start,unknown_mode,5,4,0.2566,45.8225
-states with scaled own start,unknown_mode,10,4,0.276,37.7017
-states with scaled own start,unknown_mode,20,4,0.2181,28.0094
+states,like_past,0,4,0.1085,7.7542
+states,like_past,1,2,0.0426,5.9482
+states,like_past,2,4,0.0721,8.6302
+states,like_past,5,4,0.06,8.5274
+states,like_past,10,4,0.0425,11.4825
+states,like_past,20,4,0.0571,12.1387
+states,unknown_mode,0,4,0.9817,47.4776
+states,unknown_mode,1,2,0.4955,29.0247
+states,unknown_mode,2,4,0.6726,27.5291
+states,unknown_mode,5,4,0.455,19.5977
+states,unknown_mode,10,4,0.2975,16.1479
+states,unknown_mode,20,4,0.2244,14.1966
+plane,like_past,0,4,0.0991,7.7918
+plane,like_past,1,2,0.0417,5.8271
+plane,like_past,2,4,0.0651,8.4528
+plane,like_past,5,4,0.0571,8.5227
+plane,like_past,10,4,0.0443,10.2603
+plane,like_past,20,4,0.0483,12.2997
+plane,unknown_mode,0,4,0.9786,63.5805
+plane,unknown_mode,1,2,0.4806,34.3282
+plane,unknown_mode,2,4,0.5074,30.312
+plane,unknown_mode,5,4,0.3995,21.3188
+plane,unknown_mode,10,4,0.3155,15.1291
+plane,unknown_mode,20,4,0.2087,14.096
+mean,like_past,0,4,0.1068,7.6211
+mean,like_past,1,2,0.0473,6.1584
+mean,like_past,2,4,0.0749,9.2248
+mean,like_past,5,4,0.0497,10.1909
+mean,like_past,10,4,0.0339,12.3074
+mean,like_past,20,4,0.0384,11.6953
+mean,unknown_mode,0,4,0.9841,5.7553
+mean,unknown_mode,1,2,0.6875,37.3599
+mean,unknown_mode,2,4,0.7656,28.918
+mean,unknown_mode,5,4,0.5506,21.95
+mean,unknown_mode,10,4,0.3902,17.4468
+mean,unknown_mode,20,4,0.2376,12.2171
+vote,like_past,0,4,0.0761,15.1037
+vote,like_past,1,2,0.0481,14.8936
+vote,like_past,2,4,0.051,17.6153
+vote,like_past,5,4,0.0537,16.6595
+vote,like_past,10,4,0.0566,16.2178
+vote,like_past,20,4,0.0643,18.0784
+vote,unknown_mode,0,4,0.9439,12.3916
+vote,unknown_mode,1,2,0.7458,14.7069
+vote,unknown_mode,2,4,0.5248,21.662
+vote,unknown_mode,5,4,0.2674,29.7621
+vote,unknown_mode,10,4,0.1913,23.5858
+vote,unknown_mode,20,4,0.151,19.9417
+vote learned,like_past,0,4,0.0887,8.0694
+vote learned,like_past,1,2,0.0389,6.1353
+vote learned,like_past,2,4,0.0657,10.0166
+vote learned,like_past,5,4,0.0654,11.1886
+vote learned,like_past,10,4,0.0462,11.0324
+vote learned,like_past,20,4,0.0634,12.6145
+vote learned,unknown_mode,0,4,0.9838,5.2917
+vote learned,unknown_mode,1,2,0.965,6.0556
+vote learned,unknown_mode,2,4,0.6657,19.2135
+vote learned,unknown_mode,5,4,0.452,26.1827
+vote learned,unknown_mode,10,4,0.2916,17.6888
+vote learned,unknown_mode,20,4,0.1906,12.4833
+trees,like_past,0,4,0.0867,8.4417
+trees,like_past,1,2,0.0685,7.1246
+trees,like_past,2,4,0.0595,12.3081
+trees,like_past,5,4,0.0544,9.3309
+trees,like_past,10,4,0.0664,9.586
+trees,like_past,20,4,0.0595,11.1345
+trees,unknown_mode,0,4,0.9713,50.7318
+trees,unknown_mode,1,2,0.3559,17.9944
+trees,unknown_mode,2,4,0.3853,17.3304
+trees,unknown_mode,5,4,0.213,16.3066
+trees,unknown_mode,10,4,0.1296,13.8929
+trees,unknown_mode,20,4,0.1395,12.0485
+units,like_past,0,4,0.0771,14.5962
+units,like_past,1,2,0.0518,19.5632
+units,like_past,2,4,0.0583,19.6662
+units,like_past,5,4,0.0761,18.3177
+units,like_past,10,4,0.0655,21.7183
+units,like_past,20,4,0.06,20.6677
+units,unknown_mode,0,4,0.8441,55.5895
+units,unknown_mode,1,2,0.1034,96.1389
+units,unknown_mode,2,4,0.2911,60.434
+units,unknown_mode,5,4,0.1084,65.8184
+units,unknown_mode,10,4,0.1221,48.7124
+units,unknown_mode,20,4,0.1361,32.8982
+states + check own start,like_past,0,4,0.1085,8.5996
+states + check own start,like_past,1,2,0.0426,6.7637
+states + check own start,like_past,2,4,0.0713,8.6728
+states + check own start,like_past,5,4,0.06,9.5793
+states + check own start,like_past,10,4,0.0396,12.3348
+states + check own start,like_past,20,4,0.0535,13.0455
+states + check own start,unknown_mode,0,4,0.0986,81.8099
+states + check own start,unknown_mode,1,2,0.1318,68.1068
+states + check own start,unknown_mode,2,4,0.2672,47.5031
+states + check own start,unknown_mode,5,4,0.3461,31.9041
+states + check own start,unknown_mode,10,4,0.2685,26.5583
+states + check own start,unknown_mode,20,4,0.2119,20.5235
+states with check own start,like_past,0,4,0.1085,8.5653
+states with check own start,like_past,1,2,0.0473,6.4524
+states with check own start,like_past,2,4,0.0806,8.4296
+states with check own start,like_past,5,4,0.0643,9.4063
+states with check own start,like_past,10,4,0.0413,12.1757
+states with check own start,like_past,20,4,0.0535,13.0292
+states with check own start,unknown_mode,0,4,0.0986,81.8099
+states with check own start,unknown_mode,1,2,0.1318,68.0149
+states with check own start,unknown_mode,2,4,0.2676,47.4615
+states with check own start,unknown_mode,5,4,0.3501,31.9659
+states with check own start,unknown_mode,10,4,0.2775,26.8327
+states with check own start,unknown_mode,20,4,0.2119,20.5149
+states + scaled own start,like_past,0,4,0.1016,11.4335
+states + scaled own start,like_past,1,2,0.0259,8.1629
+states + scaled own start,like_past,2,4,0.0654,10.0387
+states + scaled own start,like_past,5,4,0.0495,10.9991
+states + scaled own start,like_past,10,4,0.0359,13.1647
+states + scaled own start,like_past,20,4,0.0487,15.6902
+states + scaled own start,unknown_mode,0,4,0.0,111.6554
+states + scaled own start,unknown_mode,1,2,0.0636,74.2037
+states + scaled own start,unknown_mode,2,4,0.1794,61.3441
+states + scaled own start,unknown_mode,5,4,0.2497,42.3282
+states + scaled own start,unknown_mode,10,4,0.2271,34.4435
+states + scaled own start,unknown_mode,20,4,0.1937,28.3912
+states with scaled own start,like_past,0,4,0.1016,11.427
+states with scaled own start,like_past,1,2,0.0306,7.8706
+states with scaled own start,like_past,2,4,0.0713,9.8246
+states with scaled own start,like_past,5,4,0.0572,10.7055
+states with scaled own start,like_past,10,4,0.0376,12.3528
+states with scaled own start,like_past,20,4,0.0524,15.4469
+states with scaled own start,unknown_mode,0,4,0.0,111.6554
+states with scaled own start,unknown_mode,1,2,0.0636,74.1537
+states with scaled own start,unknown_mode,2,4,0.1794,61.3072
+states with scaled own start,unknown_mode,5,4,0.2586,42.7398
+states with scaled own start,unknown_mode,10,4,0.2394,34.1958
+states with scaled own start,unknown_mode,20,4,0.204,28.3542

@@ -1,114 +1,114 @@
 panel,predictor,from_cycles,to_cycles,error,low,high,machines
-one failure mode,mean,0,5,3.855,3.608,4.112,360
-one failure mode,mean,5,10,1.529,1.241,1.839,360
-one failure mode,mean,10,20,0.513,0.189,0.851,360
-one failure mode,mean,20,30,0.938,0.578,1.309,360
-one failure mode,mean,30,40,1.57,1.149,2.017,360
-one failure mode,mean,40,60,2.961,2.284,3.645,360
-one failure mode,mean,60,80,6.5,5.393,7.618,360
-one failure mode,mean,80,100,7.245,6.042,8.435,360
-one failure mode,mean,100,125,-0.921,-1.914,0.021,360
-one failure mode,mean,125,1000000,-4.813,-5.432,-4.254,348
-one failure mode,mean,-1,-1,2.524,2.268,2.791,360
-one failure mode,plane,0,5,0.731,0.54,0.924,360
-one failure mode,plane,5,10,0.382,0.174,0.588,360
-one failure mode,plane,10,20,0.171,-0.062,0.409,360
-one failure mode,plane,20,30,0.226,-0.05,0.524,360
-one failure mode,plane,30,40,0.621,0.227,1.04,360
-one failure mode,plane,40,60,2.18,1.469,2.922,360
-one failure mode,plane,60,80,5.595,4.458,6.779,360
-one failure mode,plane,80,100,6.147,4.882,7.385,360
-one failure mode,plane,100,125,-1.778,-2.755,-0.824,360
-one failure mode,plane,125,1000000,-4.927,-5.364,-4.502,348
-one failure mode,plane,-1,-1,0.479,0.289,0.676,360
-one failure mode,vote,0,5,1.983,1.767,2.201,353
-one failure mode,vote,5,10,1.341,0.992,1.69,353
-one failure mode,vote,10,20,1.792,1.28,2.286,353
-one failure mode,vote,20,30,2.976,2.204,3.735,353
-one failure mode,vote,30,40,4.681,3.613,5.773,353
-one failure mode,vote,40,60,7.545,6.096,9.003,353
-one failure mode,vote,60,80,8.331,6.666,10.003,353
-one failure mode,vote,80,100,2.423,0.891,3.913,353
-one failure mode,vote,100,125,-11.154,-12.468,-9.848,353
-one failure mode,vote,125,1000000,-16.614,-17.558,-15.615,342
-one failure mode,vote,-1,-1,1.461,1.166,1.751,353
-one failure mode,trees,0,5,3.224,2.996,3.455,353
-one failure mode,trees,5,10,1.445,1.197,1.691,353
-one failure mode,trees,10,20,0.141,-0.158,0.441,353
-one failure mode,trees,20,30,0.186,-0.205,0.591,353
-one failure mode,trees,30,40,0.935,0.477,1.425,353
-one failure mode,trees,40,60,2.109,1.454,2.764,353
-one failure mode,trees,60,80,4.506,3.423,5.588,353
-one failure mode,trees,80,100,5.754,4.424,7.05,353
-one failure mode,trees,100,125,-2.007,-3.071,-0.946,353
-one failure mode,trees,125,1000000,-4.866,-5.389,-4.373,342
-one failure mode,trees,-1,-1,2.153,1.927,2.37,353
-one failure mode,vote learned,0,5,2.082,1.813,2.369,353
-one failure mode,vote learned,5,10,0.77,0.462,1.085,353
-one failure mode,vote learned,10,20,0.346,0.024,0.664,353
-one failure mode,vote learned,20,30,0.58,0.242,0.927,353
-one failure mode,vote learned,30,40,0.855,0.433,1.288,353
-one failure mode,vote learned,40,60,1.753,1.081,2.46,353
-one failure mode,vote learned,60,80,4.3,3.192,5.463,353
-one failure mode,vote learned,80,100,4.415,3.145,5.667,353
-one failure mode,vote learned,100,125,-3.495,-4.557,-2.445,353
-one failure mode,vote learned,125,1000000,-6.066,-6.789,-5.435,342
-one failure mode,vote learned,-1,-1,1.281,1.007,1.567,353
-two failure modes,mean,0,5,6.462,6.157,6.788,349
-two failure modes,mean,5,10,4.246,3.879,4.652,349
-two failure modes,mean,10,20,3.262,2.812,3.748,349
-two failure modes,mean,20,30,3.417,2.878,3.98,349
-two failure modes,mean,30,40,4.411,3.743,5.113,349
-two failure modes,mean,40,60,6.473,5.465,7.456,349
-two failure modes,mean,60,80,9.33,7.835,10.713,349
-two failure modes,mean,80,100,7.586,6.099,9.023,349
-two failure modes,mean,100,125,-2.589,-3.811,-1.435,349
-two failure modes,mean,125,1000000,-5.626,-6.376,-4.929,344
-two failure modes,mean,-1,-1,4.895,4.563,5.262,349
-two failure modes,plane,0,5,2.039,1.541,2.542,349
-two failure modes,plane,5,10,2.065,1.477,2.691,349
-two failure modes,plane,10,20,2.756,2.135,3.42,349
-two failure modes,plane,20,30,3.372,2.724,4.064,349
-two failure modes,plane,30,40,4.638,3.927,5.373,349
-two failure modes,plane,40,60,6.571,5.68,7.463,349
-two failure modes,plane,60,80,8.261,6.984,9.427,349
-two failure modes,plane,80,100,6.098,4.769,7.336,349
-two failure modes,plane,100,125,-4.023,-5.124,-2.963,349
-two failure modes,plane,125,1000000,-6.103,-6.745,-5.495,344
-two failure modes,plane,-1,-1,2.013,1.472,2.581,349
-two failure modes,vote,0,5,3.174,2.74,3.638,341
-two failure modes,vote,5,10,2.701,2.108,3.307,341
-two failure modes,vote,10,20,3.13,2.433,3.848,341
-two failure modes,vote,20,30,4.041,3.114,4.944,341
-two failure modes,vote,30,40,6.112,4.859,7.335,341
-two failure modes,vote,40,60,8.907,7.284,10.493,341
-two failure modes,vote,60,80,10.191,8.274,12.065,341
-two failure modes,vote,80,100,4.709,2.894,6.419,341
-two failure modes,vote,100,125,-8.461,-9.962,-7.027,341
-two failure modes,vote,125,1000000,-12.061,-13.226,-10.981,336
-two failure modes,vote,-1,-1,2.706,2.183,3.249,341
-two failure modes,trees,0,5,5.422,4.902,5.999,341
-two failure modes,trees,5,10,3.606,3.075,4.182,341
-two failure modes,trees,10,20,2.355,1.692,3.109,341
-two failure modes,trees,20,30,1.893,1.177,2.698,341
-two failure modes,trees,30,40,2.659,1.849,3.544,341
-two failure modes,trees,40,60,3.456,2.537,4.376,341
-two failure modes,trees,60,80,5.654,4.21,7.102,341
-two failure modes,trees,80,100,5.924,4.363,7.407,341
-two failure modes,trees,100,125,-2.314,-3.486,-1.158,341
-two failure modes,trees,125,1000000,-4.259,-4.792,-3.765,336
-two failure modes,trees,-1,-1,4.125,3.61,4.682,341
-two failure modes,vote learned,0,5,2.568,2.152,3.054,341
-two failure modes,vote learned,5,10,1.903,1.394,2.479,341
-two failure modes,vote learned,10,20,1.751,1.222,2.316,341
-two failure modes,vote learned,20,30,1.608,0.992,2.275,341
-two failure modes,vote learned,30,40,2.436,1.704,3.178,341
-two failure modes,vote learned,40,60,3.9,2.839,4.959,341
-two failure modes,vote learned,60,80,6.103,4.541,7.656,341
-two failure modes,vote learned,80,100,4.261,2.61,5.842,341
-two failure modes,vote learned,100,125,-5.457,-6.851,-4.097,341
-two failure modes,vote learned,125,1000000,-6.93,-7.747,-6.152,336
-two failure modes,vote learned,-1,-1,2.071,1.602,2.604,341
+one failure mode,mean,0,5,3.862,3.613,4.121,360
+one failure mode,mean,5,10,1.539,1.249,1.852,360
+one failure mode,mean,10,20,0.522,0.193,0.855,360
+one failure mode,mean,20,30,0.926,0.569,1.296,360
+one failure mode,mean,30,40,1.543,1.122,1.998,360
+one failure mode,mean,40,60,2.985,2.309,3.683,360
+one failure mode,mean,60,80,6.564,5.452,7.665,360
+one failure mode,mean,80,100,7.376,6.14,8.584,360
+one failure mode,mean,100,125,-0.867,-1.844,0.081,360
+one failure mode,mean,125,1000000,-4.768,-5.392,-4.206,348
+one failure mode,mean,-1,-1,2.534,2.28,2.8,360
+one failure mode,plane,0,5,0.753,0.564,0.946,360
+one failure mode,plane,5,10,0.4,0.196,0.607,360
+one failure mode,plane,10,20,0.169,-0.059,0.403,360
+one failure mode,plane,20,30,0.209,-0.062,0.505,360
+one failure mode,plane,30,40,0.609,0.224,1.022,360
+one failure mode,plane,40,60,2.246,1.54,2.984,360
+one failure mode,plane,60,80,5.728,4.588,6.895,360
+one failure mode,plane,80,100,6.265,5.007,7.495,360
+one failure mode,plane,100,125,-1.722,-2.696,-0.754,360
+one failure mode,plane,125,1000000,-4.916,-5.368,-4.49,348
+one failure mode,plane,-1,-1,0.494,0.305,0.686,360
+one failure mode,vote,0,5,2.029,1.819,2.239,360
+one failure mode,vote,5,10,1.427,1.096,1.763,360
+one failure mode,vote,10,20,1.997,1.51,2.499,360
+one failure mode,vote,20,30,3.313,2.59,4.077,360
+one failure mode,vote,30,40,5.191,4.146,6.301,360
+one failure mode,vote,40,60,8.211,6.768,9.696,360
+one failure mode,vote,60,80,9.301,7.598,11.005,360
+one failure mode,vote,80,100,3.372,1.86,4.87,360
+one failure mode,vote,100,125,-10.26,-11.541,-9.001,360
+one failure mode,vote,125,1000000,-16.08,-16.999,-15.147,348
+one failure mode,vote,-1,-1,1.536,1.248,1.826,360
+one failure mode,trees,0,5,3.263,3.041,3.495,360
+one failure mode,trees,5,10,1.485,1.257,1.716,360
+one failure mode,trees,10,20,0.209,-0.064,0.488,360
+one failure mode,trees,20,30,0.159,-0.195,0.532,360
+one failure mode,trees,30,40,0.838,0.39,1.31,360
+one failure mode,trees,40,60,2.234,1.613,2.908,360
+one failure mode,trees,60,80,4.875,3.819,5.97,360
+one failure mode,trees,80,100,6.056,4.78,7.322,360
+one failure mode,trees,100,125,-1.834,-2.873,-0.784,360
+one failure mode,trees,125,1000000,-4.709,-5.186,-4.248,348
+one failure mode,trees,-1,-1,2.204,2.001,2.414,360
+one failure mode,vote learned,0,5,1.972,1.72,2.242,360
+one failure mode,vote learned,5,10,0.7,0.413,1.006,360
+one failure mode,vote learned,10,20,0.313,0.013,0.629,360
+one failure mode,vote learned,20,30,0.542,0.209,0.881,360
+one failure mode,vote learned,30,40,0.855,0.455,1.283,360
+one failure mode,vote learned,40,60,2.008,1.322,2.717,360
+one failure mode,vote learned,60,80,4.889,3.779,6.008,360
+one failure mode,vote learned,80,100,5.177,3.917,6.42,360
+one failure mode,vote learned,100,125,-2.942,-3.981,-1.916,360
+one failure mode,vote learned,125,1000000,-5.721,-6.373,-5.085,348
+one failure mode,vote learned,-1,-1,1.202,0.938,1.475,360
+two failure modes,mean,0,5,6.429,6.121,6.753,349
+two failure modes,mean,5,10,4.199,3.824,4.608,349
+two failure modes,mean,10,20,3.207,2.753,3.692,349
+two failure modes,mean,20,30,3.361,2.813,3.924,349
+two failure modes,mean,30,40,4.353,3.679,5.053,349
+two failure modes,mean,40,60,6.379,5.367,7.373,349
+two failure modes,mean,60,80,9.252,7.793,10.634,349
+two failure modes,mean,80,100,7.505,6.033,8.919,349
+two failure modes,mean,100,125,-2.671,-3.838,-1.541,349
+two failure modes,mean,125,1000000,-5.691,-6.438,-4.992,344
+two failure modes,mean,-1,-1,4.846,4.509,5.214,349
+two failure modes,plane,0,5,2.024,1.55,2.509,349
+two failure modes,plane,5,10,2.008,1.445,2.589,349
+two failure modes,plane,10,20,2.691,2.094,3.328,349
+two failure modes,plane,20,30,3.319,2.671,4.013,349
+two failure modes,plane,30,40,4.551,3.843,5.294,349
+two failure modes,plane,40,60,6.469,5.586,7.356,349
+two failure modes,plane,60,80,8.278,6.994,9.436,349
+two failure modes,plane,80,100,6.149,4.81,7.378,349
+two failure modes,plane,100,125,-3.993,-5.087,-2.952,349
+two failure modes,plane,125,1000000,-6.232,-6.883,-5.606,344
+two failure modes,plane,-1,-1,1.978,1.453,2.51,349
+two failure modes,vote,0,5,3.355,2.95,3.774,349
+two failure modes,vote,5,10,2.855,2.309,3.416,349
+two failure modes,vote,10,20,3.277,2.608,3.93,349
+two failure modes,vote,20,30,4.329,3.458,5.221,349
+two failure modes,vote,30,40,6.221,5.041,7.447,349
+two failure modes,vote,40,60,9.116,7.526,10.689,349
+two failure modes,vote,60,80,10.406,8.529,12.263,349
+two failure modes,vote,80,100,5.209,3.456,6.871,349
+two failure modes,vote,100,125,-8.135,-9.581,-6.718,349
+two failure modes,vote,125,1000000,-11.941,-13.036,-10.877,344
+two failure modes,vote,-1,-1,2.882,2.396,3.376,349
+two failure modes,trees,0,5,5.338,4.835,5.854,349
+two failure modes,trees,5,10,3.592,3.054,4.151,349
+two failure modes,trees,10,20,2.355,1.715,3.05,349
+two failure modes,trees,20,30,1.894,1.212,2.632,349
+two failure modes,trees,30,40,2.481,1.804,3.228,349
+two failure modes,trees,40,60,3.111,2.289,3.92,349
+two failure modes,trees,60,80,5.282,3.873,6.594,349
+two failure modes,trees,80,100,5.807,4.381,7.177,349
+two failure modes,trees,100,125,-2.185,-3.322,-1.095,349
+two failure modes,trees,125,1000000,-4.105,-4.623,-3.643,344
+two failure modes,trees,-1,-1,4.066,3.557,4.591,349
+two failure modes,vote learned,0,5,2.618,2.192,3.058,349
+two failure modes,vote learned,5,10,1.934,1.435,2.463,349
+two failure modes,vote learned,10,20,1.821,1.322,2.344,349
+two failure modes,vote learned,20,30,1.649,1.095,2.235,349
+two failure modes,vote learned,30,40,2.325,1.654,3.012,349
+two failure modes,vote learned,40,60,3.912,2.885,4.944,349
+two failure modes,vote learned,60,80,6.304,4.795,7.751,349
+two failure modes,vote learned,80,100,4.497,2.923,6.042,349
+two failure modes,vote learned,100,125,-5.181,-6.494,-3.901,349
+two failure modes,vote learned,125,1000000,-6.877,-7.698,-6.114,344
+two failure modes,vote learned,-1,-1,2.11,1.652,2.595,349
 MATR,mean,0,10,11.158,10.154,12.215,68
 MATR,mean,10,20,9.499,8.205,10.949,68
 MATR,mean,20,50,12.361,10.474,14.355,68

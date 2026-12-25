@@ -1,55 +1,55 @@
 scenario,set,running,rule,fail,unused
-old age rule,FD001,54.7,all lives known,10.35,9.2
-old age rule,FD001,54.7,"running counted as failed, no age limit",0.0,154.4
-old age rule,FD001,54.7,"with age limit, 19 early entrants",12.12,22.4
-old age rule,FD001,54.7,after Raszka et al.,9.85,22.2
-old age rule,FD001,54.7,failed machines alone,9.09,10.4
-old age rule,FD002,57.7,all lives known,8.43,10.9
-old age rule,FD002,57.7,"running counted as failed, no age limit",0.0,150.9
-old age rule,FD002,57.7,"with age limit, 19 early entrants",11.11,20.8
-old age rule,FD002,57.7,after Raszka et al.,11.11,18.6
-old age rule,FD002,57.7,failed machines alone,10.44,10.5
-old age rule,FD003,61.7,all lives known,6.57,56.2
-old age rule,FD003,61.7,"running counted as failed, no age limit",0.0,194.1
-old age rule,FD003,61.7,"with age limit, 19 early entrants",6.82,62.5
-old age rule,FD003,61.7,after Raszka et al.,6.06,68.4
-old age rule,FD003,61.7,failed machines alone,4.29,58.3
-old age rule,FD004,58.9,all lives known,11.95,33.1
-old age rule,FD004,58.9,"running counted as failed, no age limit",0.0,190.4
-old age rule,FD004,58.9,"with age limit, 19 early entrants",7.23,46.2
-old age rule,FD004,58.9,after Raszka et al.,8.13,43.5
-old age rule,FD004,58.9,failed machines alone,9.44,37.1
-old age rule,MATR,62.1,all lives known,8.32,244.7
-old age rule,MATR,62.1,"running counted as failed, no age limit",0.0,629.0
-old age rule,MATR,62.1,"with age limit, 19 early entrants",1.55,483.8
-old age rule,MATR,62.1,failed machines alone,5.79,248.2
-old age rule,HUST,55.1,all lives known,5.88,437.4
-old age rule,HUST,55.1,"running counted as failed, no age limit",0.0,1460.1
-old age rule,HUST,55.1,failed machines alone,0.0,331.5
-older predictor,FD001,68.7,all lives known,9.85,8.6
-older predictor,FD001,68.7,"running counted as failed, no age limit",0.0,155.5
-older predictor,FD001,68.7,"with age limit, 19 early entrants",0.0,43.8
-older predictor,FD001,68.7,after Raszka et al.,0.51,47.1
-older predictor,FD001,68.7,failed machines alone,9.09,10.7
-older predictor,FD002,71.7,all lives known,8.91,10.3
-older predictor,FD002,71.7,"running counted as failed, no age limit",0.0,151.6
-older predictor,FD002,71.7,"with age limit, 19 early entrants",0.0,38.7
-older predictor,FD002,71.7,after Raszka et al.,0.0,49.8
-older predictor,FD002,71.7,failed machines alone,7.66,12.8
-older predictor,FD003,71.0,all lives known,6.82,51.3
-older predictor,FD003,71.0,"running counted as failed, no age limit",0.0,196.9
-older predictor,FD003,71.0,"with age limit, 19 early entrants",2.02,81.6
-older predictor,FD003,71.0,after Raszka et al.,2.78,82.0
-older predictor,FD003,71.0,failed machines alone,9.09,44.3
-older predictor,FD004,72.4,all lives known,11.24,18.7
-older predictor,FD004,72.4,"running counted as failed, no age limit",0.0,186.1
-older predictor,FD004,72.4,"with age limit, 19 early entrants",0.6,35.8
-older predictor,FD004,72.4,after Raszka et al.,1.2,40.0
-older predictor,FD004,72.4,failed machines alone,11.24,20.6
-older predictor,MATR,70.9,all lives known,4.45,278.4
-older predictor,MATR,70.9,"running counted as failed, no age limit",0.0,599.5
-older predictor,MATR,70.9,"with age limit, 19 early entrants",0.77,500.8
-older predictor,MATR,70.9,failed machines alone,4.5,267.7
-older predictor,HUST,39.5,all lives known,6.37,407.1
-older predictor,HUST,39.5,"running counted as failed, no age limit",0.0,1459.7
-older predictor,HUST,39.5,failed machines alone,11.76,404.6
+old age rule,FD001,54.4,all lives known,10.53,9.0
+old age rule,FD001,54.4,"running counted as failed, no age limit",0.0,151.8
+old age rule,FD001,54.4,"with age limit, 19 early entrants",11.06,25.2
+old age rule,FD001,54.4,after Raszka et al.,9.85,22.2
+old age rule,FD001,54.4,failed machines alone,9.62,9.1
+old age rule,FD002,57.0,all lives known,9.43,11.6
+old age rule,FD002,57.0,"running counted as failed, no age limit",0.0,154.1
+old age rule,FD002,57.0,"with age limit, 19 early entrants",10.89,21.4
+old age rule,FD002,57.0,after Raszka et al.,11.11,18.6
+old age rule,FD002,57.0,failed machines alone,11.64,10.6
+old age rule,FD003,60.3,all lives known,7.35,50.1
+old age rule,FD003,60.3,"running counted as failed, no age limit",0.0,196.3
+old age rule,FD003,60.3,"with age limit, 19 early entrants",9.39,65.3
+old age rule,FD003,60.3,after Raszka et al.,6.06,68.4
+old age rule,FD003,60.3,failed machines alone,4.9,54.1
+old age rule,FD004,59.5,all lives known,9.79,26.1
+old age rule,FD004,59.5,"running counted as failed, no age limit",0.0,185.3
+old age rule,FD004,59.5,"with age limit, 19 early entrants",7.95,41.0
+old age rule,FD004,59.5,after Raszka et al.,8.13,43.5
+old age rule,FD004,59.5,failed machines alone,7.23,29.3
+old age rule,MATR,60.1,all lives known,8.07,225.3
+old age rule,MATR,60.1,"running counted as failed, no age limit",0.0,617.6
+old age rule,MATR,60.1,"with age limit, 19 early entrants",3.08,466.3
+old age rule,MATR,60.1,failed machines alone,5.93,235.2
+old age rule,HUST,55.8,all lives known,4.02,404.1
+old age rule,HUST,55.8,"running counted as failed, no age limit",0.0,1477.7
+old age rule,HUST,55.8,failed machines alone,2.94,370.5
+older predictor,FD001,69.6,all lives known,10.08,8.2
+older predictor,FD001,69.6,"running counted as failed, no age limit",0.0,152.1
+older predictor,FD001,69.6,"with age limit, 19 early entrants",0.0,44.0
+older predictor,FD001,69.6,after Raszka et al.,0.51,47.1
+older predictor,FD001,69.6,failed machines alone,10.91,9.0
+older predictor,FD002,71.5,all lives known,8.85,11.1
+older predictor,FD002,71.5,"running counted as failed, no age limit",0.0,153.8
+older predictor,FD002,71.5,"with age limit, 19 early entrants",0.06,37.1
+older predictor,FD002,71.5,after Raszka et al.,0.0,49.8
+older predictor,FD002,71.5,failed machines alone,6.95,13.1
+older predictor,FD003,71.4,all lives known,6.6,50.4
+older predictor,FD003,71.4,"running counted as failed, no age limit",0.08,192.1
+older predictor,FD003,71.4,"with age limit, 19 early entrants",2.56,79.6
+older predictor,FD003,71.4,after Raszka et al.,2.78,82.0
+older predictor,FD003,71.4,failed machines alone,8.04,47.6
+older predictor,FD004,71.7,all lives known,10.21,19.5
+older predictor,FD004,71.7,"running counted as failed, no age limit",0.0,183.8
+older predictor,FD004,71.7,"with age limit, 19 early entrants",1.02,37.6
+older predictor,FD004,71.7,after Raszka et al.,1.2,40.0
+older predictor,FD004,71.7,failed machines alone,8.31,22.7
+older predictor,MATR,71.4,all lives known,8.07,263.6
+older predictor,MATR,71.4,"running counted as failed, no age limit",0.0,613.5
+older predictor,MATR,71.4,"with age limit, 19 early entrants",1.28,478.1
+older predictor,MATR,71.4,failed machines alone,7.51,258.5
+older predictor,HUST,39.9,all lives known,4.71,391.9
+older predictor,HUST,39.9,"running counted as failed, no age limit",0.0,1456.4
+older predictor,HUST,39.9,failed machines alone,6.42,382.6

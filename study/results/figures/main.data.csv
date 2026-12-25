@@ -1,22 +1,22 @@
 panel,series,lead,unused,low,high
-one failure mode,nearest states,10,4.04,3.807,4.275
-one failure mode,nearest states,20,4.308,4.055,4.546
-one failure mode,nearest states,30,5.415,5.064,5.767
-one failure mode,nearest states,40,7.362,6.885,7.828
-one failure mode,nearest states,50,11.177,10.546,11.815
-one failure mode,nearest states,60,17.01,15.896,18.189
-one failure mode,machine average,10,6.879,6.268,7.488
-one failure mode,machine average,20,11.071,10.139,12.023
-one failure mode,machine average,30,15.444,14.127,16.76
-one failure mode,machine average,40,23.047,21.199,24.994
-one failure mode,machine average,50,34.497,31.594,37.602
-one failure mode,machine average,60,50.059,45.51,54.75
-one failure mode,trees,10,5.458,5.167,5.76
-one failure mode,trees,20,6.154,5.796,6.522
-one failure mode,trees,30,7.711,7.209,8.201
-one failure mode,trees,40,9.447,8.855,10.045
-one failure mode,trees,50,11.631,10.769,12.601
-one failure mode,trees,60,16.185,14.383,18.688
+one failure mode,nearest states,10,4.09,3.86,4.323
+one failure mode,nearest states,20,4.382,4.135,4.614
+one failure mode,nearest states,30,5.47,5.106,5.846
+one failure mode,nearest states,40,7.39,6.907,7.865
+one failure mode,nearest states,50,11.071,10.452,11.688
+one failure mode,nearest states,60,16.935,15.882,18.028
+one failure mode,machine average,10,6.629,6.054,7.204
+one failure mode,machine average,20,10.573,9.709,11.463
+one failure mode,machine average,30,15.516,14.295,16.76
+one failure mode,machine average,40,22.936,21.172,24.827
+one failure mode,machine average,50,34.577,31.602,37.735
+one failure mode,machine average,60,49.731,45.222,54.464
+one failure mode,trees,10,5.638,5.354,5.928
+one failure mode,trees,20,6.049,5.726,6.368
+one failure mode,trees,30,7.687,7.226,8.14
+one failure mode,trees,40,9.544,8.984,10.092
+one failure mode,trees,50,11.913,11.018,12.905
+one failure mode,trees,60,16.687,15.204,18.479
 one failure mode,networks,10,4.048,3.787,4.302
 one failure mode,networks,20,4.883,4.583,5.174
 one failure mode,networks,30,6.186,5.83,6.534
@@ -29,24 +29,24 @@ one failure mode,chosen by the replay,30,4.83,4.505,5.149
 one failure mode,chosen by the replay,40,6.614,6.16,7.062
 one failure mode,chosen by the replay,50,10.372,9.756,11.031
 one failure mode,chosen by the replay,60,15.309,14.08,16.577
-two failure modes,nearest states,10,8.687,7.679,9.945
-two failure modes,nearest states,20,9.607,8.552,10.896
-two failure modes,nearest states,30,11.106,9.976,12.435
-two failure modes,nearest states,40,13.687,12.414,15.124
-two failure modes,nearest states,50,17.603,16.02,19.376
-two failure modes,nearest states,60,22.625,20.691,24.758
-two failure modes,machine average,10,10.058,8.792,11.562
-two failure modes,machine average,20,13.743,12.253,15.479
-two failure modes,machine average,30,18.641,16.782,20.598
-two failure modes,machine average,40,25.124,22.613,27.706
-two failure modes,machine average,50,37.647,34.155,41.306
-two failure modes,machine average,60,46.566,42.29,51.099
-two failure modes,trees,10,9.278,8.129,10.768
-two failure modes,trees,20,10.052,8.892,11.51
-two failure modes,trees,30,11.579,10.289,13.136
-two failure modes,trees,40,13.275,11.873,14.98
-two failure modes,trees,50,15.624,14.161,17.351
-two failure modes,trees,60,20.914,19.192,22.93
+two failure modes,nearest states,10,8.64,7.667,9.81
+two failure modes,nearest states,20,9.613,8.603,10.788
+two failure modes,nearest states,30,11.052,9.994,12.276
+two failure modes,nearest states,40,13.912,12.729,15.241
+two failure modes,nearest states,50,17.324,15.861,18.969
+two failure modes,nearest states,60,23.24,21.367,25.325
+two failure modes,machine average,10,10.042,8.66,11.713
+two failure modes,machine average,20,13.759,12.179,15.585
+two failure modes,machine average,30,18.546,16.632,20.601
+two failure modes,machine average,40,24.496,22.037,27.02
+two failure modes,machine average,50,35.927,32.618,39.341
+two failure modes,machine average,60,46.46,42.296,50.741
+two failure modes,trees,10,9.161,7.874,10.81
+two failure modes,trees,20,9.979,8.703,11.607
+two failure modes,trees,30,11.313,9.957,12.954
+two failure modes,trees,40,13.124,11.645,14.891
+two failure modes,trees,50,15.426,13.909,17.21
+two failure modes,trees,60,20.011,18.338,21.976
 two failure modes,networks,10,8.138,7.074,9.539
 two failure modes,networks,20,8.139,7.046,9.531
 two failure modes,networks,30,9.74,8.537,11.195
