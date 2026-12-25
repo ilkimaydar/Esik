@@ -22,6 +22,8 @@ It works in three steps:
 2. **A calibrated threshold** (conformal calibration). The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines. An error that shifts all predictions alike, or at least leaves them in the same order, costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much on average, before the rule is used. No model of the wear is assumed.
 3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. Threshold and monitor are calibrated together and count against the same share of failures.
 
+**Older work.** Choosing a predictor by the breakdowns and the lost life that it would have caused on past cycles is an older idea: G. A. Susto and others described it in 2015 ([doi 10.1109/TII.2014.2349359](https://doi.org/10.1109/TII.2014.2349359)). Esik adds the limit on failures, the lead time, and a check of how close the forecast comes.
+
 **What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee; in our tests it stayed at the level asked for (9.6 percent failed at 10).
 
 ## Installation and quick start

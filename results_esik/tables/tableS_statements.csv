@@ -1,9 +1,9 @@
 group,statement,outcome,held
 Rule and predictors,"Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells","4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20",yes
-Rule and predictors,Long lead times: more unused life with the average of similar machines than with the mean of the nearest states, five sets of six or more,on 5 sets,yes
+Rule and predictors,"Long lead times: more unused life with the average of similar machines than with the mean of the nearest states, five sets of six or more",on 5 sets,yes
 Rule and predictors,"At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states",on 5 and 5 sets,yes
 Rule and predictors,"With the learned distance, whole machines and nearest states leave the same unused life within 20 percent",3 percent less with whole machines,yes
-Rule and predictors,Cost: nearest states not above the average of similar machines, nor above age replacement,cheaper on both sets of cells: the average of similar machines,no
+Rule and predictors,"Cost: nearest states not above the average of similar machines, nor above age replacement",cheaper on both sets of cells: the average of similar machines,no
 Rule and predictors,The error scale of Raszka et al. changes the unused life by less than 15 percent on average,11 percent more unused life,yes
 Rule and predictors,"A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets",on 2 of 4 sets,no
 Rule and predictors,The closed form of Eq. (5) is within 30 percent or 2 cycles (cells 10) of the measured unused life in at least 85 percent of the settings,"in 398 of 480 settings, between this bound and that for a failure, 70 percent",undecided
@@ -11,7 +11,7 @@ Rule and predictors,"Averaged over the divisions, the replay is as close in at l
 Rule and predictors,"The predictor chosen by the replay leaves at most 10 percent or 1 cycle more than the best one in at least 19 of 24 engine cases (found on the cells, tested on the engines)",in 24 of 24,yes
 Rule and predictors,In a single division the replay is as close in at least 80 percent of the engine cases,"in 91 percent of 5,832",yes
 Rule and predictors,With the monitor in the joint calibration at most 12 percent fail at a promised 10,"9.5 percent of the engines and 8.1 percent of the cells, distance without scaling",yes
-Rule and predictors,"Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone",cycles on HUST: 147, the others 154 or more; on MATR: 363, average of similar machines 259, protocol 322,no
+Rule and predictors,"Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone","cycles on HUST: 147, the others 154 or more; on MATR: 363, average of similar machines 259, protocol 322",no
 Rule and predictors,"In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane",4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives),yes
 Rule and predictors,"The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets",the error is 0.46 times the predicted one,no
 Unrecorded and rare modes,Without a monitor at least a third of the engines with an unrecorded mode fail at a promised 10 percent,96.9 percent,yes

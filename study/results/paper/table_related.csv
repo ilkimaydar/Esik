@@ -5,5 +5,6 @@ laxhammar,surveillance,needless alarms,detected,--,none
 feldman,robots,missed alerts,"loss bounded, simulated",--,"alert, then backup plan"
 domingues,engines,coverage of an interval,failure measured,not used,none
 yeh,"engines, bearings, cells",coverage of an interval,learned from few failures,not used,lower bound as threshold
+susto,semiconductor tools,none,not treated,not used,lowest expected cost
 raszka,fleet maintenance,failures in service,not treated,"used, weighted",threshold
 ours,"engines, cells","failures, needless calls",detected,"used, any reason",threshold and monitor

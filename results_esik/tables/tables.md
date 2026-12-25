@@ -11,6 +11,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Feldman et al. | robots | missed alerts | loss bounded, simulated | -- | alert, then backup plan |
 | Domingues and Ather | engines | coverage of an interval | failure measured | not used | none |
 | Yeh and Yao | engines, bearings, cells | coverage of an interval | learned from few failures | not used | lower bound as threshold |
+| Susto et al. | semiconductor tools | none | not treated | not used | lowest expected cost |
 | Raszka et al. | fleet maintenance | failures in service | not treated | used, weighted | threshold |
 | **Esik** | engines, cells | failures, needless calls | detected | used, any reason | threshold and monitor |
 
@@ -402,25 +403,30 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | all, cautious score | – | 0.0 | 1,456 | – | 0.0 | 1,547 | – | 0.0 | 1,478 | – | 0.0 | 1,456 |
 |  | failed alone | – | 6.4 | 383 | – | 13.7 | 287 | – | 2.9 | 370 | – | 6.4 | 383 |
 
-**what we expected of the C-MAPSS engines and the battery cells, and what came** (`tableS_statements.csv`)
+**what we expected of rule and predictors on the C-MAPSS engines and the battery cells, and what came** (`tableS_statements.csv`)
+
+| Statement | Outcome | Held |
+|---|---|---|
+| Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells | 4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20 | yes |
+| Long lead times: more unused life with the average of similar machines than with the mean of the nearest states, five sets of six or more | on 5 sets | yes |
+| At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states | on 5 and 5 sets | yes |
+| With the learned distance, whole machines and nearest states leave the same unused life within 20 percent | 3 percent less with whole machines | yes |
+| Cost: nearest states not above the average of similar machines, nor above age replacement | cheaper on both sets of cells: the average of similar machines | no |
+| The error scale of Raszka et al. changes the unused life by less than 15 percent on average | 11 percent more unused life | yes |
+| A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets | on 2 of 4 sets | no |
+| The closed form of Eq. (5) is within 30 percent or 2 cycles (cells 10) of the measured unused life in at least 85 percent of the settings | in 398 of 480 settings, between this bound and that for a failure, 70 percent | undecided |
+| Averaged over the divisions, the replay is as close in at least 85 percent of the engine settings (found on the cells, tested on the engines) | in 648 of 648 | yes |
+| The predictor chosen by the replay leaves at most 10 percent or 1 cycle more than the best one in at least 19 of 24 engine cases (found on the cells, tested on the engines) | in 24 of 24 | yes |
+| In a single division the replay is as close in at least 80 percent of the engine cases | in 91 percent of 5,832 | yes |
+| With the monitor in the joint calibration at most 12 percent fail at a promised 10 | 9.5 percent of the engines and 8.1 percent of the cells, distance without scaling | yes |
+| Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone | cycles on HUST: 147, the others 154 or more; on MATR: 363, average of similar machines 259, protocol 322 | no |
+| In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives) | yes |
+| The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets | the error is 0.46 times the predicted one | no |
+
+**what we expected of monitors, of records without a failure and of the rest, and what came** (`tableS_statements.csv`)
 
 | Block | Statement | Outcome | Held |
 |---|---|---|---|
-| Rule and predictors | Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells | 4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20 | yes |
-|  | Long lead times: more unused life with the average of similar machines than with the mean of the nearest states |  five sets of six or more | on 5 sets |
-|  | At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states | on 5 and 5 sets | yes |
-|  | With the learned distance, whole machines and nearest states leave the same unused life within 20 percent | 3 percent less with whole machines | yes |
-|  | Cost: nearest states not above the average of similar machines |  nor above age replacement | cheaper on both sets of cells: the average of similar machines |
-|  | The error scale of Raszka et al. changes the unused life by less than 15 percent on average | 11 percent more unused life | yes |
-|  | A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets | on 2 of 4 sets | no |
-|  | The closed form of Eq. (5) is within 30 percent or 2 cycles (cells 10) of the measured unused life in at least 85 percent of the settings | in 398 of 480 settings, between this bound and that for a failure, 70 percent | undecided |
-|  | Averaged over the divisions, the replay is as close in at least 85 percent of the engine settings (found on the cells, tested on the engines) | in 648 of 648 | yes |
-|  | The predictor chosen by the replay leaves at most 10 percent or 1 cycle more than the best one in at least 19 of 24 engine cases (found on the cells, tested on the engines) | in 24 of 24 | yes |
-|  | In a single division the replay is as close in at least 80 percent of the engine cases | in 91 percent of 5,832 | yes |
-|  | With the monitor in the joint calibration at most 12 percent fail at a promised 10 | 9.5 percent of the engines and 8.1 percent of the cells, distance without scaling | yes |
-|  | Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone | cycles on HUST: 147 |  the others 154 or more; on MATR: 363 |
-|  | In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives) | yes |
-|  | The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets | the error is 0.46 times the predicted one | no |
 | Unrecorded and rare modes | Without a monitor at least a third of the engines with an unrecorded mode fail at a promised 10 percent | 96.9 percent | yes |
 |  | The distance without scaling halves the failures in at least five of six cases | in 6 cases | yes |
 |  | It misses no more of these engines than the Mahalanobis distance, the residual chart, and the isolation forest; we had expected it to be the best monitor | 6.3 percent against 2.4, 4.5, and 5.5 | no |

@@ -1,4 +1,4 @@
-"""The replacement rule of our experiments as a user runs it.
+"""The replacement rule as a user runs it.
 
 A history is an array with one row per cycle and one column per reading; a past machine failed right after its last row (or at `lives[i]`, if the recording stopped earlier). The rule replaces a
 machine when the predicted remaining life falls to a threshold for the first time. The threshold comes from the past machines. A monitor over all readings
@@ -89,7 +89,7 @@ class Replacement:
     monitor: level of the monitor (0.05), or None; a machine that it calls needs an inspection, its remaining life is unknown. slack: cycles added to the threshold, if new machines may differ
     a little from the past ones (a few cycles remove nearly all late calls). regimes: per history the operating regime of every cycle, if there are several. groups: machines with the same mark
     never answer for each other (the same batch, the same test protocol). cap: a prediction never exceeds it (engines: 125). windows, ages, sizes: settings to choose from by a replay on the
-    past machines; the defaults are those of the manuscript for engines with lives of some hundred cycles."""
+    past machines; the defaults are those of our experiments with engines that live some hundred cycles."""
 
     def __init__(self, histories: Sequence, *, lead: int, level: float = 0.1, lives: Sequence[int] | None = None, regimes: Sequence | None = None, groups: Sequence | None = None,
                  cap: float | None = 125, monitor: float | None = 0.05, slack: float = 0.0, first: int = 20, own_start: int = 30, neighbour: int = 50,

@@ -29,7 +29,7 @@
    }
   ],
   "rules_after": [
-   7
+   8
   ],
   "rename": {
    "fu": "K. Fu et al.",
@@ -38,6 +38,7 @@
    "feldman": "Feldman et al.",
    "domingues": "Domingues and Ather",
    "yeh": "Yeh and Yao",
+   "susto": "Susto et al.",
    "raszka": "Raszka et al.",
    "ours": "**Esik**"
   },
@@ -1319,6 +1320,29 @@
   "source": "tableS_statements.csv",
   "columns": [
    {
+    "field": "statement",
+    "head": "Statement"
+   },
+   {
+    "field": "outcome",
+    "head": "Outcome"
+   },
+   {
+    "field": "held",
+    "head": "Held"
+   }
+  ],
+  "where": {
+   "group": "Rule and predictors"
+  },
+  "rename": {},
+  "title": "what we expected of rule and predictors on the C-MAPSS engines and the battery cells, and what came"
+ },
+ {
+  "name": "tableS statements",
+  "source": "tableS_statements.csv",
+  "columns": [
+   {
     "field": "group",
     "head": "Block",
     "merge": true
@@ -1336,11 +1360,16 @@
     "head": "Held"
    }
   ],
+  "where": {
+   "group": {
+    "not": "Rule and predictors"
+   }
+  },
   "rules_after": {
    "field": "group"
   },
   "rename": {},
-  "title": "what we expected of the C-MAPSS engines and the battery cells, and what came"
+  "title": "what we expected of monitors, of records without a failure and of the rest, and what came"
  },
  {
   "name": "tableS statements 2",

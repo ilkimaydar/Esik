@@ -98,7 +98,7 @@ def accuracy():
 def related():
     """facts from the works themselves, places in a file of ours; -- means that the question does not arise there"""
     f = ("study", "domain", "bound", "mode", "open", "decision"); rs = [("fu", "engines", "none", "added after its failures", "not used", "none"), ("survival", "survival analysis", "lower limit of a life", "not treated", "used", "none"), ("laxhammar", "surveillance", "needless alarms", "detected", "--", "none"),
-        ("feldman", "robots", "missed alerts", "loss bounded, simulated", "--", "alert, then backup plan"), ("domingues", "engines", "coverage of an interval", "failure measured", "not used", "none"), ("yeh", "engines, bearings, cells", "coverage of an interval", "learned from few failures", "not used", "lower bound as threshold"), ("raszka", "fleet maintenance", "failures in service", "not treated", "used, weighted", "threshold"),
+        ("feldman", "robots", "missed alerts", "loss bounded, simulated", "--", "alert, then backup plan"), ("domingues", "engines", "coverage of an interval", "failure measured", "not used", "none"), ("yeh", "engines, bearings, cells", "coverage of an interval", "learned from few failures", "not used", "lower bound as threshold"), ("susto", "semiconductor tools", "none", "not treated", "not used", "lowest expected cost"), ("raszka", "fleet maintenance", "failures in service", "not treated", "used, weighted", "threshold"),
         ("ours", "engines, cells", "failures, needless calls", "detected", "used, any reason", "threshold and monitor")]
     write("table_related.csv", [dict(zip(f, r)) for r in rs])
 

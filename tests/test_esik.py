@@ -1,4 +1,4 @@
-"""python -m pytest tests: the rule against its definition in plain loops, for predictions of any quality that hypothesis draws."""
+"""python -m pytest tests: the rule against its definition in plain loops, for predictions of any quality that hypothesis draws, and two invented workshops against stored numbers."""
 import math
 
 import numpy as np
@@ -89,3 +89,41 @@ def test_what_cannot_be_promised_is_refused():
     for bad in (lambda: calibrate(paths, lives, LEAD, 0.1, first=FIRST), lambda: calibrate(paths, lives, LEAD, 10), lambda: calibrate(paths, lives, -1), lambda: Replacement(workshop(12), lead=20, level=0.05), lambda: workshop(3, mode="new")):
         with pytest.raises(ValueError):
             bad()
+
+
+@settings(max_examples=100, deadline=None)
+@given(fleets(least=11), st.data(), st.sampled_from([0.1, 0.25]))
+def test_a_recording_that_ended_early_counts_down(fleet, data, level):
+    """the last prediction less one for every cycle that the machine lived on without being recorded, never below zero"""
+    paths, lives = fleet
+    seen = [data.draw(st.integers(FIRST, int(t))) for t in lives]
+    whole = [np.array([*p[:k], *(max(0, p[k - 1] - i) for i in range(1, t - k + 1))]) for p, k, t in zip(paths, seen, lives)]
+    short = [p[:k] for p, k in zip(paths, seen)]
+    assert calibrate(short, lives, LEAD, level, first=FIRST) == calibrate(whole, lives, LEAD, level, first=FIRST)
+    assert replay(short, lives, LEAD, level, first=FIRST) == pytest.approx(replay(whole, lives, LEAD, level, first=FIRST), nan_ok=True)
+
+
+def test_two_small_workshops_give_the_stored_numbers():
+    """24 invented machines, once plain and once in three operating regimes. A changed constant or formula of the predictor or the monitor shows here"""
+    past, at = workshop(24, seed=1), [29, 79]
+    rule = Replacement(past, lead=30, level=0.1, sizes=(50, 300))
+    assert (rule.predictor, rule.setting) == ("plane", {"window": 60, "degree": 2, "weight of the age": 0.2, "neighbours": 300})
+    assert [rule.error, rule.threshold, rule.limit] == pytest.approx([15.2454, 50.1162, 4.2636], abs=2e-3)
+    assert rule.expected == pytest.approx({"fails": 2 / 24, "unused": 20.1818, "machines": 24}, abs=1e-3)
+    for mode, seed, cycle, reason, remaining, distance in (("known", 7, 140, "threshold", [123.1969, 107.2293], [0, 2.0961]), ("unknown", 5, 116, "monitor", [118.0948, 113.0349], [0, 2.3419])):
+        d = rule.follow(workshop(1, seed=seed, mode=mode)[0])
+        assert (d.cycle, d.reason) == (cycle, reason)
+        assert d.remaining[at] == pytest.approx(remaining, abs=5e-3) and d.distance[at] == pytest.approx(distance, abs=2e-3)
+    regime = lambda x: np.arange(len(x)) // 5 % 3
+    moved = lambda x: x + np.array([0, 5, -7])[regime(x)][:, None] * np.arange(1, 9)      # every regime has a level of its own for every reading
+    rule = Replacement([moved(x) for x in past], lead=30, level=0.2, regimes=[regime(x) for x in past], groups=np.arange(24) // 2, cap=None, monitor=None, slack=2, windows=(60,), ages=(0.4,), sizes=(50, 300))
+    assert (rule.predictor, rule.setting["degree"], rule.setting["neighbours"]) == ("plane", 1, 300)
+    assert [rule.error, rule.threshold, rule.expected["unused"]] == pytest.approx([34.1071, 41.0479, 12.2], abs=5e-3)
+    x = workshop(1, seed=7)[0]
+    d = rule.follow(moved(x), regime(x))
+    assert (d.cycle, d.reason) == (167, "threshold") and d.remaining[at] == pytest.approx([191.3792, 117.1471], abs=5e-3)
+
+
+def test_the_self_test_passes():
+    from esik import selftest
+    assert selftest.main() == 0
