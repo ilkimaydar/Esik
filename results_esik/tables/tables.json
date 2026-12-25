@@ -17,7 +17,7 @@
    },
    {
     "field": "mode",
-    "head": "Unknown failure mode"
+    "head": "Unrecorded failure mode"
    },
    {
     "field": "open",
@@ -189,7 +189,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "the rule at a promised level of ten percent with different predictions: unused life, failures, extra cost"
  },
@@ -289,6 +290,9 @@
     ]
    }
   ],
+  "rename": {
+   "level of 5 percent": "promised level 5 percent"
+  },
   "title": "a lower level, a slack, a monitor or an age limit beside the threshold: failures and unused cycles"
  },
  {
@@ -467,7 +471,7 @@
   ],
   "rename": {
    "after Raszka et al.": "after Raszka et al.",
-   "with age limit": "with age limit (ours)"
+   "with age limit": "with limit A (ours)"
   },
   "title": "when many records end before a failure: six ways to calibrate, failures in percent and unused cycles"
  },
@@ -607,6 +611,7 @@
   ],
   "rename": {
    "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean",
    "tddn": "Qin et al.",
    "rgpd": "Akbari Pour et al.",
    "zhang": "Zhang et al."
@@ -646,7 +651,8 @@
    5
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "the same error against the true lives"
  },
@@ -680,7 +686,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "score of the challenge of 2008 on the same engines, lower is better"
  },
@@ -786,7 +793,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "engines: unused cycles and failures at five lead times"
  },
@@ -868,7 +876,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "battery cells: unused cycles and failures at four lead times"
  },
@@ -932,6 +941,9 @@
     ]
    }
   ],
+  "rename": {
+   "mean of the nearest states": "state mean"
+  },
   "title": "trained networks and trees on the same halves of the engines: test error and unused cycles"
  },
  {
@@ -967,7 +979,8 @@
    "field": "case"
   },
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "a failure mode that the records lack: the threshold alone, case by case"
  },
@@ -1063,7 +1076,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "after the first records of a new mode: share of its engines that still fail, percent"
  },
@@ -1194,7 +1208,8 @@
    }
   ],
   "rename": {
-   "average of similar machines": "machine average"
+   "average of similar machines": "machine average",
+   "mean of the nearest states": "state mean"
   },
   "title": "fleets in which few engines have a second mode: unused cycles, failures of all, failures of the few"
  },
@@ -1313,6 +1328,9 @@
     ]
    }
   ],
+  "rename": {
+   "early entrants, age limit": "early entrants, observation limit"
+  },
   "title": "records that end before a failure: every set and every way to calibrate"
  },
  {
@@ -1335,7 +1353,6 @@
   "where": {
    "group": "Rule and predictors"
   },
-  "rename": {},
   "title": "what we expected of rule and predictors on the C-MAPSS engines and the battery cells, and what came"
  },
  {
@@ -1368,7 +1385,6 @@
   "rules_after": {
    "field": "group"
   },
-  "rename": {},
   "title": "what we expected of monitors, of records without a failure and of the rest, and what came"
  },
  {
@@ -1507,6 +1523,9 @@
     ]
    }
   ],
+  "rename": {
+   "mean of the nearest states": "state mean"
+  },
   "title": "N-CMAPSS: every rule at five and at ten flights of notice"
  },
  {
@@ -1588,6 +1607,10 @@
     ]
    }
   ],
+  "rename": {
+   "nearest states, early entrants, age limit": "nearest states, early entrants, observation limit",
+   "boosted trees, early entrants, age limit": "boosted trees, early entrants, observation limit"
+  },
   "title": "home batteries in the field: every rule at 28 and at 56 days of notice"
  },
  {
@@ -1612,6 +1635,15 @@
     "head": "Processor"
    }
   ],
+  "rename": {
+   "unknown failure modes, 10 to 12 divisions": "unrecorded failure modes, 10 to 12 divisions",
+   "unknown failure modes, first failures, rare modes": "unrecorded failure modes, first failures, rare modes",
+   "networks under unknown failure modes": "networks under unrecorded failure modes",
+   "unknown failure modes with uncut lives": "unrecorded failure modes with uncapped lives",
+   "rule on the cells with uncut lives, 30 divisions": "rule on the cells with uncapped lives, 30 divisions",
+   "cells with uncut lives; cells still running": "cells with uncapped lives; cells still running",
+   "test engines with three cuts; averages near the failure": "test engines with three caps; averages near the failure"
+  },
   "title": "our runs with their minutes and processors"
  }
 ]

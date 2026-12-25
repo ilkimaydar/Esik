@@ -2485,6 +2485,12 @@
 "wrong.ratio": {
 "value": 4
 },
+"sealed.b.missed": {
+"value": 26
+},
+"run.largest_fail20": {
+"value": 0.227
+},
 "stat.known_none": {
 "value": 0.1034
 },

@@ -4,7 +4,7 @@ import numpy as np
 from common import *
 CH = ("plane", "mean", "vote learned", "plane plain", "mean plain", "vote states", "vote", "units", "trees")      # the nine predictors of the text
 R = [r for r in rows("fig_price_a.csv", DEL) if r["predictor"] in CH and float(r["level"]) == 0.1 and num(r["past_machines"]) and num(r["measured"])]; data = []
-fig, ax = fs.new("column", 2.0, 1, 2, gridspec_kw=dict(width_ratios=[1.05, 1])); a, b = ax; BLUE, OCHRE = fs.look("ours")["color"], fs.look("vote")["color"]; out = {}
+fig, ax = fs.new("column", 1.92, 1, 2, gridspec_kw=dict(width_ratios=[1.05, 1])); a, b = ax; BLUE, OCHRE = fs.look("ours")["color"], fs.look("vote")["color"]; out = {}
 a.axhspan(-30, 30, color="#ececec", lw=0, zorder=0); a.axhline(0, color=fs.AXIS, lw=.8, zorder=1)
 for cells, nm, mk, col in ((False, "engines", "o", BLUE), (True, "cells", "s", OCHRE)):
     q = [r for r in R if (r["set"] in ("MATR", "HUST")) == cells]; x, y = (np.array([float(r[k]) for r in q]) for k in ("measured", "past_machines")); d = 100 * (y / x - 1); out[nm] = d

@@ -2909,6 +2909,18 @@
    "unit": "ratio",
    "how": "last_numbers.json: the wrong signal at other cost ratios / first ratio at which the age limit is the dearer mistake"
   },
+  "sealed.b.missed": {
+   "value": 26,
+   "round": "int",
+   "unit": "engines",
+   "how": "referee2_numbers.json: N-CMAPSS, unrecorded component / 5 flights / who is missed / by_threshold"
+  },
+  "run.largest_fail20": {
+   "value": 0.227,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "verdicts_short.json: M1, largest share of failures above the level, promised 20 percent (FD002|old age rule 2.5, lead 10)"
+  },
   "stat.known_none": {
    "value": 0.1034,
    "round": "pct1",
@@ -3072,5 +3084,5 @@
    "how": "machine block printed by every run (ram_GB 51.0)"
   }
  },
- "script": "da810f67f3c2d69f30ba41c426fd0d22a47faf9e6a4319e69481b54f84485fa8"
+ "script": "beefe4e12321f7933a42f9d81bb55081c0d24b9c3dc44521580654e57cdec455"
 }

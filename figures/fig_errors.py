@@ -10,7 +10,7 @@ Tp, T, known = z["life_past"], z["life"], z["known"].astype(bool); n = len(Tp); 
 errors = lambda key, lives: np.array([v[FIRST - 1:t - L].min() - L for v, t in zip(np.split(z[key], np.cumsum(lives)[:-1]), lives)])
 past = {m: errors(m + "_past", Tp) for m in ("plane", "vote")}; new = errors("plane_new", T)[~known]
 fs.register("vote"); BLUE, OCHRE = fs.look("ours")["color"], fs.look("vote")["color"]
-ROWS = [("Plane", past["plane"], BLUE), (f"Plane\n+ {SHIFT} cycles", past["plane"] + SHIFT, BLUE), ("Machine\naverage", past["vote"], OCHRE), ("Plane,\nunknown mode", new, RED)]
+ROWS = [("Plane", past["plane"], BLUE), (f"Plane\n+ {SHIFT} cycles", past["plane"] + SHIFT, BLUE), ("Machine\naverage", past["vote"], OCHRE), ("Plane,\nunrecorded mode", new, RED)]
 fig, ax = fs.new("column", 1.68); out = []; q_plane = np.sort(past["plane"])[k - 1]; BIN, HIGH = 2.0, 0.66      # width of a bar in cycles, height of the tallest bar in rows
 for i, (name, e, col) in enumerate(ROWS):
     q = np.sort(e)[k - 1] if i < 3 else q_plane                # bars begin at the threshold, so that no bar holds both sides
@@ -25,4 +25,4 @@ for i, (name, e, col) in enumerate(ROWS):
 out.append(dict(row="shift", engine="cycles", error=SHIFT, threshold_minus_lead_time=None))
 ax.annotate("threshold", (q_plane, 0.74), xytext=(12, 0.82), fontsize=8, va="center", ha="left", arrowprops=dict(arrowstyle="-", color=fs.SOFT, lw=0.7, shrinkB=1))
 ax.set_yticks([-i + 0.3 for i in range(4)], [r[0] for r in ROWS]); ax.tick_params(axis="y", length=0, labelcolor=fs.INK); ax.spines["left"].set_visible(False); ax.set_ylim(-3.12, 0.98); ax.set_xlim(-17, 100); ax.set_xticks([0, 20, 40, 60, 80, 100]); fs.grid(ax, "x"); ax.set_xlabel("Error of the smallest prediction (cycles)")
-fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "errors"), data=out, alt="Four small histograms of engines on one axis of the prediction error in cycles, each with its threshold. The errors of the plane lie close together. With every prediction 20 cycles higher the bars and the threshold move together. The errors of the machine average are spread more widely, so most engines lie far to the left of the threshold and lose more life. The engines with an unknown failure mode lie far to the right of it.")
+fs.save(fig, os.path.join(os.environ.get("FIGURE_FOLDER", HERE), "errors"), data=out, alt="Four small histograms of engines on one axis of the prediction error in cycles, each with its threshold. The errors of the plane lie close together. With every prediction 20 cycles higher the bars and the threshold move together. The errors of the machine average are spread more widely, so most engines lie far to the left of the threshold and lose more life. The engines with an unrecorded failure mode lie far to the right of it.")

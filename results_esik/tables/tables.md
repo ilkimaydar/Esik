@@ -3,17 +3,17 @@ Written by `export_esik_tables.py` from the files in this folder.
 
 **what the nearest studies bound, and what they assume** (`table_related.csv`)
 
-| Study | Field | Bounded quantity | Unknown failure mode | Records without failure | Decision |
+| Study | Field | Bounded quantity | Unrecorded failure mode | Records without failure | Decision |
 |---|---|---|---|---|---|
 | K. Fu et al. | engines | none | added after its failures | not used | none |
 | Candès et al., Davidov et al. | survival analysis | lower limit of a life | not treated | used | none |
 | Laxhammar and Falkman | surveillance | needless alarms | detected | -- | none |
-| Feldman et al. | robots | missed alerts | loss bounded, simulated | -- | alert, then backup plan |
-| Domingues and Ather | engines | coverage of an interval | failure measured | not used | none |
+| Feldman et al. | robots | missed alerts | loss of guarantee bounded | -- | alert, then backup plan |
+| Domingues and Ather | engines | coverage of an interval | loss of coverage measured | not used | none |
 | Yeh and Yao | engines, bearings, cells | coverage of an interval | learned from few failures | not used | lower bound as threshold |
 | Susto et al. | semiconductor tools | none | not treated | not used | lowest expected cost |
 | Raszka et al. | fleet maintenance | failures in service | not treated | used, weighted | threshold |
-| **Esik** | engines, cells | failures, needless calls | detected | used, any reason | threshold and monitor |
+| **Esik** | engines, cells | failures, needless calls | detected | used, whatever ended them | threshold and monitor |
 
 **the machines: number, length of life, failure modes** (`table_data.csv`)
 
@@ -34,7 +34,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|
 | nearest states | 8.3 | – | 9.6 | 21 | 61 | – | 8.3 | 50 |
 | local linear fit (plane) | 8.1 | -0.2 [-0.3, 0.0] | 9.1 | 21 | 119 | 58 [37, 79] | 8.9 | 45 |
-| mean of the nearest states | 8.3 | 0.1 [-0.2, 0.3] | 9.8 | 21 | 50 | -12 [-20, -4] | 8.2 | 40 |
+| state mean | 8.3 | 0.1 [-0.2, 0.3] | 9.8 | 21 | 50 | -12 [-20, -4] | 8.2 | 40 |
 | whole machines, learned distance | 8.1 | -0.2 [-0.5, 0.2] | 10.5 | 25 | 42 | -20 [-29, -11] | 8.8 | 28 |
 | nearest states, plain distance | 20.8 | 12.6 [11.4, 13.7] | 10.2 | 50 | 48 | -14 [-28, -3] | 7.8 | 30 |
 | whole machines, plain distance | 21.4 | 13.1 [12.0, 14.3] | 9.2 | 51 | 37 | -25 [-35, -16] | 7.2 | 28 |
@@ -50,7 +50,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Rule | Same set: Fail (%) | Same set: Never | Same set: Unused | Other set, recorded mode: Fail (%) | Other set, recorded mode: Never | Other set, recorded mode: Unused | Other set, unrecorded mode: Fail (%) | Other set, unrecorded mode: Never | Other set, unrecorded mode: Unused |
 |---|---|---|---|---|---|---|---|---|---|
 | threshold alone | 9.2 [6.1, 12.2] | 0 | 4.9 | 10.3 [7.2, 13.7] | 0 | 5.0 | 98.6 [97.2, 99.8] | 79 | 97 |
-| level of 5 percent | 5.3 [3.2, 7.8] | 0 | 6.2 | 3.4 [1.5, 5.6] | 0 | 6.3 | 98.6 [97.2, 99.8] | 78 | 97 |
+| promised level 5 percent | 5.3 [3.2, 7.8] | 0 | 6.2 | 3.4 [1.5, 5.6] | 0 | 6.3 | 98.6 [97.2, 99.8] | 78 | 97 |
 | slack of 5 cycles | 1.6 [0.5, 3.0] | 0 | 9.3 | 0.9 [0.0, 2.2] | 0 | 9.4 | 98.3 [96.4, 99.8] | 76 | 99 |
 | monitor | 8.6 [5.6, 11.7] | 0 | 7.1 | 10.1 [6.9, 13.5] | 0 | 6.2 | 0.0 [0.0, 2.5] | 0 | 145 |
 | slack and monitor | 1.6 [0.5, 3.0] | 0 | 11.1 | 0.4 [0.0, 1.1] | 0 | 10.3 | 0.0 [0.0, 2.5] | 0 | 145 |
@@ -80,7 +80,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | failed alone | – | 8.3 | 17 | – | 7.7 | 21 | – | 8.9 | 26 | – | 8.0 | 23 |
 | all, cautious score | – | 0.0 | 172 | – | 0.0 | 176 | – | 0.0 | 172 | – | 0.0 | 170 |
 | early entrants | – | 8.4 | 25 | – | 5.3 | 49 | – | 0.6 | 68 | – | 0.7 | 49 |
-| with age limit (ours) | – | 9.3 | 26 | – | 8.0 | 46 | – | 9.7 | 38 | – | 0.7 | 50 |
+| with limit A (ours) | – | 9.3 | 26 | – | 8.0 | 46 | – | 9.7 | 38 | – | 0.7 | 50 |
 | after Raszka et al. | – | 11.6 | 25 | – | 9.1 | 43 | – | 9.2 | 38 | – | 0.9 | 55 |
 
 **six forms of the calibration, with and without a proved bound** (`table_forms.csv`)
@@ -110,7 +110,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Method | FD001 | FD002 | FD003 | FD004 |
 |---|---|---|---|---|
 | local linear fit (plane) | 10.2 | 10.1 | 10.6 | 11.8 |
-| mean of the nearest states | 10.4 | 10.6 | 12.8 | 10.9 |
+| state mean | 10.4 | 10.6 | 12.8 | 10.9 |
 | machine average | 14.2 | 14.2 | 16.6 | 14.8 |
 | boosted trees | 10.3 | 10.1 | 9.1 | 11.2 |
 | networks | 10.2 | 9.8 | 10.5 | 11.1 |
@@ -123,7 +123,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Method | FD001 | FD002 | FD003 | FD004 |
 |---|---|---|---|---|
 | local linear fit (plane) | 11.5 | 22.7 | 12.2 | 24.5 |
-| mean of the nearest states | 11.6 | 22.8 | 14.3 | 23.6 |
+| state mean | 11.6 | 22.8 | 14.3 | 23.6 |
 | machine average | 15.6 | 27.5 | 17.9 | 27.3 |
 | boosted trees | 11.5 | 22.3 | 10.8 | 23.9 |
 | networks | 11.4 | 22.5 | 12.4 | 24.3 |
@@ -134,7 +134,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Method | FD001 | FD002 | FD003 | FD004 |
 |---|---|---|---|---|
 | local linear fit (plane) | 165 | 524 | 225 | 675 |
-| mean of the nearest states | 171 | 677 | 1,227 | 597 |
+| state mean | 171 | 677 | 1,227 | 597 |
 | machine average | 274 | 747 | 1,433 | 973 |
 | boosted trees | 150 | 602 | 193 | 635 |
 
@@ -144,7 +144,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FD001 | nearest states | 4.5 | 4.4 | 4.8 | 5.8 | 8.2 | 14.2 | 7.9 | 9.3 | 9.9 | 9.7 | 10.1 | 9.6 |
 |  | local linear fit (plane) | 2.6 | 3.6 | 4.0 | 5.4 | 8.6 | 15.5 | 9.6 | 9.3 | 8.7 | 9.6 | 9.8 | 9.1 |
-|  | mean of the nearest states | 5.0 | 4.8 | 5.1 | 5.9 | 8.4 | 14.2 | 7.9 | 9.5 | 10.8 | 10.1 | 9.9 | 9.9 |
+|  | state mean | 5.0 | 4.8 | 5.1 | 5.9 | 8.4 | 14.2 | 7.9 | 9.5 | 10.8 | 10.1 | 9.9 | 9.9 |
 |  | whole machines, learned distance | 4.2 | 4.7 | 5.1 | 5.8 | 8.4 | 15.6 | 8.3 | 8.1 | 9.9 | 8.9 | 10.3 | 11.5 |
 |  | nearest states, plain distance | 12.0 | 16.8 | 21.7 | 29.0 | 38.9 | 47.5 | 10.8 | 8.4 | 10.3 | 10.1 | 8.7 | 9.6 |
 |  | whole machines, plain distance | 10.9 | 16.6 | 21.9 | 31.1 | 38.8 | 47.7 | 8.5 | 10.4 | 9.3 | 10.0 | 8.9 | 8.8 |
@@ -156,7 +156,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | lower bound after Yeh and Yao | 3.6 | 3.9 | 4.5 | 6.5 | 11.6 | 18.0 | 12.3 | 12.3 | 10.8 | 8.1 | 8.0 | 8.7 |
 | FD002 | nearest states | 3.7 | 4.3 | 6.1 | 9.0 | 13.9 | 19.6 | 8.4 | 9.9 | 9.6 | 9.4 | 9.8 | 9.7 |
 |  | local linear fit (plane) | 3.3 | 4.1 | 5.8 | 8.9 | 14.0 | 20.2 | 8.7 | 10.3 | 9.6 | 9.5 | 9.8 | 9.5 |
-|  | mean of the nearest states | 5.1 | 5.3 | 7.1 | 8.7 | 12.9 | 18.1 | 9.2 | 8.7 | 9.5 | 10.5 | 9.9 | 9.3 |
+|  | state mean | 5.1 | 5.3 | 7.1 | 8.7 | 12.9 | 18.1 | 9.2 | 8.7 | 9.5 | 10.5 | 9.9 | 9.3 |
 |  | whole machines, learned distance | 4.6 | 4.9 | 6.8 | 8.8 | 13.9 | 19.3 | 9.6 | 9.9 | 9.3 | 10.7 | 10.0 | 8.6 |
 |  | nearest states, plain distance | 8.9 | 11.7 | 18.2 | 26.3 | 38.8 | 47.5 | 10.8 | 10.2 | 9.2 | 9.2 | 8.5 | 9.1 |
 |  | whole machines, plain distance | 8.8 | 12.5 | 19.2 | 27.4 | 39.9 | 47.8 | 10.1 | 9.4 | 9.2 | 9.5 | 8.5 | 9.3 |
@@ -168,7 +168,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | lower bound after Yeh and Yao | 3.3 | 4.4 | 6.3 | 8.9 | 13.6 | 17.1 | 10.8 | 9.7 | 8.2 | 8.2 | 9.9 | 10.6 |
 | FD003 | nearest states | 5.8 | 7.7 | 9.3 | 12.2 | 16.5 | 22.5 | 8.1 | 7.9 | 9.4 | 10.4 | 10.8 | 11.8 |
 |  | local linear fit (plane) | 6.1 | 8.1 | 9.4 | 11.7 | 15.4 | 21.2 | 8.3 | 7.3 | 9.6 | 9.9 | 10.2 | 11.0 |
-|  | mean of the nearest states | 5.0 | 6.8 | 9.6 | 14.1 | 18.6 | 24.9 | 8.2 | 9.9 | 9.7 | 10.3 | 11.5 | 12.6 |
+|  | state mean | 5.0 | 6.8 | 9.6 | 14.1 | 18.6 | 24.9 | 8.2 | 9.9 | 9.7 | 10.3 | 11.5 | 12.6 |
 |  | whole machines, learned distance | 4.6 | 6.6 | 8.7 | 13.9 | 19.4 | 25.3 | 9.1 | 10.7 | 12.3 | 12.1 | 12.5 | 13.6 |
 |  | nearest states, plain distance | 12.3 | 16.9 | 20.8 | 26.5 | 34.6 | 44.8 | 9.6 | 8.9 | 12.0 | 11.7 | 12.4 | 11.6 |
 |  | whole machines, plain distance | 11.2 | 15.8 | 21.2 | 26.7 | 33.4 | 44.6 | 9.2 | 10.0 | 9.6 | 10.0 | 10.9 | 11.6 |
@@ -180,7 +180,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | lower bound after Yeh and Yao | 6.6 | 7.9 | 9.4 | 11.4 | 14.2 | 17.3 | 5.8 | 8.1 | 10.5 | 15.1 | 18.2 | 22.3 |
 | FD004 | nearest states | 11.4 | 11.5 | 12.8 | 15.6 | 18.2 | 24.0 | 9.4 | 9.7 | 9.5 | 10.1 | 10.4 | 9.9 |
 |  | local linear fit (plane) | 11.9 | 11.9 | 13.2 | 15.9 | 18.5 | 24.3 | 9.1 | 9.4 | 8.6 | 9.9 | 9.8 | 9.5 |
-|  | mean of the nearest states | 9.4 | 9.7 | 11.4 | 14.6 | 17.9 | 23.9 | 9.4 | 9.9 | 9.6 | 10.6 | 11.6 | 11.6 |
+|  | state mean | 9.4 | 9.7 | 11.4 | 14.6 | 17.9 | 23.9 | 9.4 | 9.9 | 9.6 | 10.6 | 11.6 | 11.6 |
 |  | whole machines, learned distance | 9.9 | 9.8 | 11.8 | 14.7 | 19.4 | 26.6 | 10.8 | 12.6 | 11.2 | 11.7 | 11.2 | 10.2 |
 |  | nearest states, plain distance | 13.4 | 17.1 | 22.6 | 29.2 | 35.9 | 44.8 | 11.6 | 11.0 | 10.1 | 9.1 | 9.5 | 9.4 |
 |  | whole machines, plain distance | 14.2 | 17.4 | 23.3 | 29.2 | 36.4 | 46.7 | 11.4 | 10.5 | 9.0 | 9.2 | 10.1 | 8.7 |
@@ -197,7 +197,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|---|
 | MATR | nearest states | 56 | 77 | 92 | 154 | 5.0 | 7.4 | 8.9 | 6.0 |
 |  | local linear fit (plane) | 59 | 73 | 91 | 166 | 7.3 | 11.3 | 12.6 | 9.6 |
-|  | mean of the nearest states | 38 | 53 | 67 | 153 | 3.8 | 7.0 | 6.4 | 6.6 |
+|  | state mean | 38 | 53 | 67 | 153 | 3.8 | 7.0 | 6.4 | 6.6 |
 |  | whole machines, learned distance | 26 | 44 | 60 | 147 | 5.3 | 8.6 | 8.5 | 9.5 |
 |  | nearest states, plain distance | 42 | 54 | 78 | 152 | 3.7 | 9.3 | 10.1 | 6.8 |
 |  | whole machines, plain distance | 25 | 44 | 68 | 138 | 5.3 | 10.8 | 9.4 | 9.4 |
@@ -209,7 +209,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | lower bound after Yeh and Yao | 87 | 95 | 107 | 144 | 6.3 | 2.9 | 4.4 | 11.4 |
 | HUST | nearest states | 51 | 46 | 51 | 89 | 8.0 | 9.3 | 6.4 | 5.5 |
 |  | local linear fit (plane) | 134 | 166 | 191 | 247 | 8.3 | 6.4 | 9.6 | 7.7 |
-|  | mean of the nearest states | 51 | 46 | 51 | 89 | 8.0 | 9.3 | 6.4 | 5.5 |
+|  | state mean | 51 | 46 | 51 | 89 | 8.0 | 9.3 | 6.4 | 5.5 |
 |  | whole machines, learned distance | 37 | 40 | 48 | 74 | 6.1 | 9.0 | 9.0 | 6.4 |
 |  | nearest states, plain distance | 47 | 41 | 59 | 111 | 5.8 | 6.4 | 5.1 | 6.4 |
 |  | whole machines, plain distance | 19 | 30 | 53 | 101 | 2.2 | 3.5 | 3.9 | 5.5 |
@@ -225,7 +225,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Predictor | Test error | Lead time 10 cycles: Unused | Lead time 10 cycles: Difference | Lead time 30 cycles: Unused | Lead time 30 cycles: Difference |
 |---|---|---|---|---|---|
 | local linear fit (plane) | 10.7 | 6.1 | -0.3 [-0.4, -0.1] | 8.5 | 0.1 [-0.1, 0.2] |
-| mean of the nearest states | 11.2 | 5.9 | -0.6 [-0.8, -0.3] | **8.3** | -0.1 [-0.3, 0.2] |
+| state mean | 11.2 | 5.9 | -0.6 [-0.8, -0.3] | **8.3** | -0.1 [-0.3, 0.2] |
 | nearest states | 11.3 | 6.4 | – | 8.4 | – |
 | multilayer perceptron | 11.4 | 7.3 | 0.8 [0.6, 1.1] | 8.9 | 0.5 [0.1, 0.8] |
 | convolutional network | 11.4 | 7.9 | 1.5 [1.2, 1.8] | 10.7 | 2.3 [1.8, 2.7] |
@@ -244,7 +244,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|
 | FD001 to FD003 | nearest states | 100.0 | 100.0 | – |
 |  | local linear fit (plane) | 100.0 | 100.0 | – |
-|  | mean of the nearest states | 100.0 | 100.0 | – |
+|  | state mean | 100.0 | 100.0 | – |
 |  | machine average | 100.0 | 100.0 | – |
 |  | whole machines, learned distance | 100.0 | 100.0 | – |
 |  | local linear fit, whole machines | 70.9 | 67.7 | 106.8 |
@@ -252,7 +252,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | age replacement | 0.0 | 0.0 | 149.8 |
 | FD002 to FD004 | nearest states | 98.0 | 70.2 | 96.7 |
 |  | local linear fit (plane) | 98.0 | 70.2 | 96.7 |
-|  | mean of the nearest states | 100.0 | 100.0 | – |
+|  | state mean | 100.0 | 100.0 | – |
 |  | machine average | 100.0 | 100.0 | – |
 |  | whole machines, learned distance | 100.0 | 100.0 | – |
 |  | local linear fit, whole machines | 79.2 | 69.1 | 47.1 |
@@ -260,7 +260,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | age replacement | 0.0 | 0.0 | 141.9 |
 | FD003: first mode recorded, second new | nearest states | 100.0 | 100.0 | – |
 |  | local linear fit (plane) | 100.0 | 100.0 | – |
-|  | mean of the nearest states | 100.0 | 100.0 | – |
+|  | state mean | 100.0 | 100.0 | – |
 |  | machine average | 100.0 | 100.0 | – |
 |  | whole machines, learned distance | 100.0 | 100.0 | – |
 |  | local linear fit, whole machines | 64.8 | 57.2 | 95.2 |
@@ -268,7 +268,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | age replacement | 0.0 | 0.0 | 148.2 |
 | FD003: second mode recorded, first new | nearest states | 100.0 | 99.7 | – |
 |  | local linear fit (plane) | 100.0 | 99.4 | – |
-|  | mean of the nearest states | 100.0 | 99.7 | – |
+|  | state mean | 100.0 | 99.7 | – |
 |  | machine average | 100.0 | 79.8 | – |
 |  | whole machines, learned distance | 100.0 | 98.8 | – |
 |  | local linear fit, whole machines | 100.0 | 96.1 | – |
@@ -276,7 +276,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | age replacement | 61.9 | 23.4 | 44.0 |
 | FD004: first mode recorded, second new | nearest states | 99.7 | 96.7 | 88.7 |
 |  | local linear fit (plane) | 99.4 | 93.3 | 116.5 |
-|  | mean of the nearest states | 100.0 | 100.0 | – |
+|  | state mean | 100.0 | 100.0 | – |
 |  | machine average | 100.0 | 100.0 | – |
 |  | whole machines, learned distance | 100.0 | 100.0 | – |
 |  | local linear fit, whole machines | 86.5 | 75.5 | 57.8 |
@@ -284,7 +284,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | age replacement | 0.0 | 0.0 | 141.0 |
 | FD004: second mode recorded, first new | nearest states | 93.0 | 71.6 | 6.3 |
 |  | local linear fit (plane) | 92.0 | 71.0 | 10.7 |
-|  | mean of the nearest states | 93.7 | 72.4 | 5.8 |
+|  | state mean | 93.7 | 72.4 | 5.8 |
 |  | machine average | 77.6 | 54.5 | 12.4 |
 |  | whole machines, learned distance | 93.5 | 71.5 | 5.3 |
 |  | local linear fit, whole machines | 86.3 | 64.5 | 13.8 |
@@ -350,7 +350,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|
 | nearest states | 98.2 | 49.5 | 67.3 | 45.5 | 29.8 | 22.4 |
 | local linear fit (plane) | 97.9 | 48.1 | 50.7 | 40.0 | 31.6 | 20.9 |
-| mean of the nearest states | 98.4 | 68.8 | 76.6 | 55.1 | 39.0 | 23.8 |
+| state mean | 98.4 | 68.8 | 76.6 | 55.1 | 39.0 | 23.8 |
 | machine average | 94.4 | 74.6 | 52.5 | 26.7 | 19.1 | 15.1 |
 | whole machines, learned distance | 98.4 | 96.5 | 66.6 | 45.2 | 29.2 | 19.1 |
 | local linear fit, whole machines | 84.4 | 10.3 | 29.1 | 10.8 | 12.2 | 13.6 |
@@ -366,7 +366,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | nearest states | 4.4 | 11.3 | 53.3 | 5.8 | 8.4 | 44.4 | 6.0 | 8.8 | 23.6 | 6.5 | 10.1 | 43.6 | 7.5 | 10.0 | 45.1 |
 | local linear fit (plane) | 4.4 | 11.3 | 56.7 | 5.7 | 7.9 | 37.8 | 6.2 | 9.6 | 32.3 | 6.5 | 9.7 | 40.9 | 7.4 | 9.6 | 46.4 |
-| mean of the nearest states | 5.5 | 7.3 | 53.3 | 6.7 | 8.7 | 44.4 | 6.3 | 9.8 | 22.1 | 7.5 | 10.1 | 65.5 | 7.8 | 10.3 | 39.2 |
+| state mean | 5.5 | 7.3 | 53.3 | 6.7 | 8.7 | 44.4 | 6.3 | 9.8 | 22.1 | 7.5 | 10.1 | 65.5 | 7.8 | 10.3 | 39.2 |
 | machine average | 14.4 | 8.9 | 33.3 | 14.8 | 6.5 | 4.5 | 12.4 | 11.2 | 5.4 | 14.7 | 7.9 | 16.1 | 15.4 | 9.1 | 29.7 |
 | whole machines, learned distance | 6.2 | 6.5 | 55.6 | 6.7 | 8.1 | 9.1 | 5.8 | 11.2 | 10.7 | 7.8 | 9.8 | 35.5 | 7.8 | 9.1 | 36.5 |
 | boosted trees | 7.0 | 4.5 | 0.0 | 7.8 | 6.1 | 4.5 | 8.2 | 7.1 | 16.1 | 7.8 | 8.8 | 19.4 | 8.7 | 7.3 | 29.7 |
@@ -377,27 +377,27 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | FD001 | all lives known | 41 | 9.1 | 7 | 59 | 9.1 | 9 | 54 | 10.5 | 9 | 70 | 10.1 | 8 |
 |  | all, cautious score | – | 0.0 | 152 | – | 0.0 | 154 | – | 0.0 | 152 | – | 0.0 | 152 |
-|  | early entrants, age limit | – | 10.0 | 22 | – | 5.4 | 57 | – | 11.1 | 25 | – | 0.0 | 44 |
+|  | early entrants, observation limit | – | 10.0 | 22 | – | 5.4 | 57 | – | 11.1 | 25 | – | 0.0 | 44 |
 |  | after Raszka et al. | – | 7.8 | 19 | – | 9.3 | 55 | – | 9.8 | 22 | – | 0.5 | 47 |
 |  | failed alone | – | 8.6 | 7 | – | 7.9 | 11 | – | 9.6 | 9 | – | 10.9 | 9 |
 | FD002 | all lives known | 41 | 9.2 | 9 | 59 | 9.4 | 11 | 57 | 9.4 | 12 | 72 | 8.8 | 11 |
 |  | all, cautious score | – | 0.0 | 154 | – | 0.0 | 157 | – | 0.0 | 154 | – | 0.0 | 154 |
-|  | early entrants, age limit | – | 9.2 | 10 | – | 9.2 | 13 | – | 10.9 | 21 | – | 0.1 | 37 |
+|  | early entrants, observation limit | – | 9.2 | 10 | – | 9.2 | 13 | – | 10.9 | 21 | – | 0.1 | 37 |
 |  | after Raszka et al. | – | 14.0 | 7 | – | 9.8 | 12 | – | 11.1 | 19 | – | 0.0 | 50 |
 |  | failed alone | – | 8.3 | 10 | – | 9.0 | 12 | – | 11.6 | 11 | – | 7.0 | 13 |
 | FD003 | all lives known | 45 | 7.3 | 28 | 62 | 7.9 | 36 | 60 | 7.3 | 50 | 71 | 6.6 | 50 |
 |  | all, cautious score | – | 0.0 | 194 | – | 0.0 | 198 | – | 0.0 | 196 | – | 0.1 | 192 |
-|  | early entrants, age limit | – | 8.7 | 54 | – | 5.4 | 87 | – | 9.4 | 65 | – | 2.6 | 80 |
+|  | early entrants, observation limit | – | 8.7 | 54 | – | 5.4 | 87 | – | 9.4 | 65 | – | 2.6 | 80 |
 |  | after Raszka et al. | – | 6.3 | 57 | – | 4.0 | 82 | – | 6.1 | 68 | – | 2.8 | 82 |
 |  | failed alone | – | 6.1 | 31 | – | 5.9 | 39 | – | 4.9 | 54 | – | 8.0 | 48 |
 | FD004 | all lives known | 43 | 10.3 | 18 | 60 | 9.8 | 21 | 60 | 9.8 | 26 | 72 | 10.2 | 20 |
 |  | all, cautious score | – | 0.0 | 186 | – | 0.0 | 196 | – | 0.0 | 185 | – | 0.0 | 184 |
-|  | early entrants, age limit | – | 9.5 | 19 | – | 8.8 | 27 | – | 8.0 | 41 | – | 1.0 | 38 |
+|  | early entrants, observation limit | – | 9.5 | 19 | – | 8.8 | 27 | – | 8.0 | 41 | – | 1.0 | 38 |
 |  | after Raszka et al. | – | 12.7 | 18 | – | 10.3 | 24 | – | 8.1 | 44 | – | 1.2 | 40 |
 |  | failed alone | – | 8.9 | 20 | – | 7.0 | 23 | – | 7.2 | 29 | – | 8.3 | 23 |
 | MATR | all lives known | 42 | 8.4 | 204 | 58 | 9.5 | 228 | 60 | 8.1 | 225 | 71 | 8.1 | 264 |
 |  | all, cautious score | – | 0.0 | 596 | – | 0.0 | 669 | – | 0.0 | 618 | – | 0.0 | 614 |
-|  | early entrants, age limit | – | 3.0 | 467 | – | 1.2 | 556 | – | 3.1 | 466 | – | 1.3 | 478 |
+|  | early entrants, observation limit | – | 3.0 | 467 | – | 1.2 | 556 | – | 3.1 | 466 | – | 1.3 | 478 |
 |  | failed alone | – | 6.8 | 222 | – | 9.4 | 245 | – | 5.9 | 235 | – | 7.5 | 258 |
 | HUST | all lives known | 40 | 4.7 | 392 | 58 | 4.5 | 486 | 56 | 4.0 | 404 | 40 | 4.7 | 392 |
 |  | all, cautious score | – | 0.0 | 1,456 | – | 0.0 | 1,547 | – | 0.0 | 1,478 | – | 0.0 | 1,456 |
@@ -408,10 +408,10 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Statement | Outcome | Held |
 |---|---|---|
 | Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells | 4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20 | yes |
-| Long lead times: more unused life with the average of similar machines than with the mean of the nearest states, five sets of six or more | on 5 sets | yes |
+| At long lead times the machine average leaves more unused life than the state mean on at least five of the six sets | on 5 sets | yes |
 | At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states | on 5 and 5 sets | yes |
 | With the learned distance, whole machines and nearest states leave the same unused life within 20 percent | 3 percent less with whole machines | yes |
-| Cost: nearest states not above the average of similar machines, nor above age replacement | cheaper on both sets of cells: the average of similar machines | no |
+| The nearest states cost no more than the machine average and age replacement | the machine average costs less on both sets of cells | no |
 | The error scale of Raszka et al. changes the unused life by less than 15 percent on average | 11 percent more unused life | yes |
 | A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets | on 2 of 4 sets | no |
 | The closed form of Eq. (5) is within 30 percent or 2 cycles (cells 10) of the measured unused life in at least 85 percent of the settings | in 398 of 480 settings, between this bound and that for a failure, 70 percent | undecided |
@@ -419,8 +419,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 | The predictor chosen by the replay leaves at most 10 percent or 1 cycle more than the best one in at least 19 of 24 engine cases (found on the cells, tested on the engines) | in 24 of 24 | yes |
 | In a single division the replay is as close in at least 80 percent of the engine cases | in 91 percent of 5,832 | yes |
 | With the monitor in the joint calibration at most 12 percent fail at a promised 10 | 9.5 percent of the engines and 8.1 percent of the cells, distance without scaling | yes |
-| Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone | cycles on HUST: 147, the others 154 or more; on MATR: 363, average of similar machines 259, protocol 322 | no |
-| In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives) | yes |
+| On both sets of cells with uncapped lives the plane or the state mean has a lower error over life than the machine average, a line through the loss of capacity, the age, and the charging protocol alone | on HUST 147 cycles against 154 or more; on MATR 363 against 259 with the machine average and 322 with the protocol | no |
+| In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncapped lives) | yes |
 | The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets | the error is 0.46 times the predicted one | no |
 
 **what we expected of monitors, of records without a failure and of the rest, and what came** (`tableS_statements.csv`)
@@ -433,10 +433,10 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | In another set with the recorded mode the predictor with the smaller reserve loses more engines, and at least 80 percent of them are late calls | all of them are late calls; the order holds in 2 of 2 transfers | yes |
 |  | A slack of five cycles halves these late calls and changes nothing for the unrecorded mode, and the monitor does the reverse | in 2 of 2 transfers | yes |
 |  | Five records of the new mode halve its failures | from 98 to 46 percent with the nearest states | yes |
-|  | With 5 or 10 percent of a rare second mode the plane leaves at least 20 percent less unused life than the mean | 20, 15, 14, and 4 percent less in four fleets, in the first of them with more failures | in one |
-|  | With uncut lives at least 80 percent of the engines with an unrecorded mode still fail, and more life stays unused where the mode is recorded (written down after all other runs) | 95.8 percent; 10.7 instead of 8.1 cycles | yes |
-| Records without a failure | Cautious score and age limit keep the share of failures within two points of the promised level in every set and scenario | up to 22.7 percent at a promised 20 | no |
-|  | With half of the machines still running the age limit leaves less unused life than the cautious score | in 42 of 78 settings | no |
+|  | With 5 or 10 percent of a rare second mode the plane leaves at least 20 percent less unused life than the state mean | 20, 15, 14, and 4 percent less in four fleets, in the first of them with more failures | in one |
+|  | With uncapped lives at least 80 percent of the engines with an unrecorded mode still fail, and more life stays unused where the mode is recorded (written down after all other runs) | 95.8 percent; 10.7 instead of 8.1 cycles | yes |
+| Records without a failure | Cautious score and observation limit keep the share of failures within two points of the promised level in every set and scenario | up to 22.7 percent at a promised 20 | no |
+|  | With half of the machines still running the observation limit leaves less unused life than the cautious score | in 42 of 78 settings | no |
 |  | A threshold from the failed machines alone lets at least three points more fail than promised in one scenario | 26 percent at a promised 5 | yes |
 |  | The threshold after Raszka et al. lets at most 12 percent fail after the old age rule and leaves 0.8 to 1.25 times our unused life | 9.2 percent, 1.01 times | yes |
 | Separate halves with the monitor | Calibrated together, they let at most 12 percent fail at a promised 10 | 8.2 percent | yes |
@@ -453,7 +453,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | Threshold and scaled monitor, calibrated together: at most three points more fail than promised | 8.9 and 17.9 percent at promised 10 and 20 | yes |
 |  | The replay is within 30 percent or 2 flights in at least 10 of 12 settings | in 12 of 12 | yes |
 |  | The predictor chosen by the replay leaves at most 10 percent or 1 flight more than the best one in at least 3 of 4 settings | in 4 of 4 | yes |
-| BBOXX | The rule with the age limit lets at most three points more fail than promised | 8.9 and 7.4 percent at a promised 10, 25.7 and 23.6 at 20 | no |
+| BBOXX | The rule with the observation limit lets at most three points more fail than promised | 8.9 and 7.4 percent at a promised 10, 25.7 and 23.6 at 20 | no |
 |  | It leaves fewer days unused than the best fixed age with the same share of failures | in 4 of 4 settings | yes |
 |  | A threshold from the repaired batteries alone calls at least 10 points more of the running batteries | 8.2 points in the first setting | no |
 
@@ -477,7 +477,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|---|---|---|---|---|---|
 | nearest states | 10.0 | 6.5 | 9.7 | 7.0 | 35.1 | 20.0 | 33.8 | 21.3 |
 | local linear fit (plane) | 10.8 | 8.3 | 10.2 | 9.0 | 36.5 | 23.7 | 28.4 | 31.5 |
-| mean of the nearest states | 9.9 | 6.4 | 9.6 | 6.9 | 36.5 | 13.3 | 39.2 | 16.9 |
+| state mean | 9.9 | 6.4 | 9.6 | 6.9 | 36.5 | 13.3 | 39.2 | 16.9 |
 | boosted trees | 9.9 | 7.2 | 5.9 | 7.8 | 36.5 | 10.1 | 40.5 | 12.5 |
 | age replacement | 9.3 | 21.1 | 9.3 | 21.1 | 10.8 | 16.5 | 10.8 | 16.5 |
 | nearest states, slack of 1 flight | 8.2 | 7.4 | 7.2 | 7.8 | 35.1 | 21.2 | 32.4 | 23.0 |
@@ -495,12 +495,12 @@ Written by `export_esik_tables.py` from the files in this folder.
 
 | Rule | 28 days, 10 percent: Fail | 28 days, 10 percent: Unused | 28 days, 20 percent: Fail | 28 days, 20 percent: Unused | 56 days, 10 percent: Fail | 56 days, 10 percent: Unused | 56 days, 20 percent: Fail | 56 days, 20 percent: Unused |
 |---|---|---|---|---|---|---|---|---|
-| nearest states, early entrants, age limit | 8.9 | 74.7 | 25.7 | 58.6 | 7.4 | 77.2 | 23.6 | 63.8 |
+| nearest states, early entrants, observation limit | 8.9 | 74.7 | 25.7 | 58.6 | 7.4 | 77.2 | 23.6 | 63.8 |
 | the same, library of repaired batteries alone | 12.3 | 69.1 | 22.0 | 57.9 | 9.5 | 74.2 | 18.5 | 65.7 |
 | the same, with separate halves | 12.5 | 71.8 | 20.7 | 65.4 | 10.2 | 75.2 | 17.6 | 70.2 |
 | nearest states, all batteries, cautious score | 0.6 | 98.6 | 2.2 | 88.9 | 0.0 | 96.2 | 1.0 | 89.3 |
 | nearest states, threshold from repaired batteries alone | 5.3 | 80.1 | 11.9 | 70.1 | 5.4 | 78.9 | 11.7 | 70.9 |
-| boosted trees, early entrants, age limit | 15.4 | 63.2 | 23.1 | 54.2 | 10.0 | 71.4 | 19.4 | 61.3 |
+| boosted trees, early entrants, observation limit | 15.4 | 63.2 | 23.1 | 54.2 | 10.0 | 71.4 | 19.4 | 61.3 |
 | age replacement | 9.7 | 95.0 | 19.8 | 79.8 | 10.0 | 81.3 | 19.4 | 72.7 |
 
 **our runs with their minutes and processors** (`tableS_runs.csv`)
@@ -508,23 +508,23 @@ Written by `export_esik_tables.py` from the files in this folder.
 | Run | Content | Minutes | Processor |
 |---|---|---|---|
 | 23c | rule on the engine sets, all predictors, 30 divisions | 17 | AMD EPYC 7B12 |
-| 25c | unknown failure modes, 10 to 12 divisions | 12 | AMD EPYC 7B12 |
+| 25c | unrecorded failure modes, 10 to 12 divisions | 12 | AMD EPYC 7B12 |
 | 25d | first failures and rare modes, 10 divisions | 31 | AMD EPYC 7B12 |
 | 24b | machines still running, 40 divisions | 24 | AMD EPYC 7B12 |
-| 23d | rule on the cells with uncut lives, 30 divisions | 13 | AMD EPYC 7B12 |
-| 22d | test engines with three cuts; averages near the failure | 5 | AMD EPYC 7B12 |
+| 23d | rule on the cells with uncapped lives, 30 divisions | 13 | AMD EPYC 7B12 |
+| 22d | test engines with three caps; averages near the failure | 5 | AMD EPYC 7B12 |
 | 22c | accuracy over the life of the cells | 12 | AMD EPYC 7B12 |
 | S1 | rule on the engine sets, choice by the replay; test engines | 16 | AMD EPYC 7B12 |
-| S2 | unknown failure modes, first failures, rare modes | 25 | AMD EPYC 7B12 |
-| S3a | cells with uncut lives; cells still running | 12 | AMD EPYC 7B12 |
+| S2 | unrecorded failure modes, first failures, rare modes | 25 | AMD EPYC 7B12 |
+| S3a | cells with uncapped lives; cells still running | 12 | AMD EPYC 7B12 |
 | S3b | engines still running | 4 | AMD EPYC 7B12 |
 | S3c | rule on the cells, all predictors | 10 | AMD EPYC 7B12 |
 | S5a | networks on the engine sets | 9 | AMD EPYC 7B12 |
-| S5b | networks under unknown failure modes | 20 | AMD EPYC 7B12 |
+| S5b | networks under unrecorded failure modes | 20 | AMD EPYC 7B12 |
 | S4a | N-CMAPSS, opened last | 8 | AMD EPYC 7B12 |
 | S4c | BBOXX, opened last | 28 | AMD EPYC 7B12 |
 | S9a | replay in every single division, engines | 7 | AMD EPYC 7B12 |
 | S9b | replay in every single division, cells | 8 | AMD EPYC 7B12 |
 | S10 | separate halves with the monitor; threshold after Raszka et al. | 9 | AMD EPYC 7B12 |
-| S11 | unknown failure modes with uncut lives | 4 | AMD EPYC 7B12 |
+| S11 | unrecorded failure modes with uncapped lives | 4 | AMD EPYC 7B12 |
 | S12 | predictors of the article on the halves of the trained models | 4 | Intel Xeon, 2.20 GHz |

@@ -2,11 +2,12 @@
 
 A history is an array with one row per cycle and one column per reading; a past machine failed right after its last row (or at `lives[i]`, if the recording stopped earlier). The rule replaces a
 machine when the predicted remaining life falls to a threshold for the first time. The threshold comes from the past machines. A monitor over all readings
-calls machines that move away from everything that the past machines have shown; threshold and monitor are calibrated together and count against the same share of failures.
+calls machines that move away from everything that the past machines have shown. The two limits are calibrated together ("joint", the setting of our experiments): then a machine that the monitor
+calls has to come out of service, because the threshold no longer protects it. Or each for itself ("separate"): then an inspection is enough, and a machine that passed it may run on.
 
 What is guaranteed: with predictions of a predictor that has not seen the past machines, `calibrate` keeps the share of further machines of the same kind that fail less than `lead` cycles after
 the call, or without a call, at or below the level, on average. `Replacement` predicts every past machine from the others and takes the threshold from the same machines, because halving few records
-costs life; this form has no formal guarantee, and in our tests it stayed at the level asked for."""
+costs life; this form has no formal guarantee. In our tests it stayed at the level asked for with engines and battery cells, but not always with solar batteries."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -81,22 +82,29 @@ class Decision:
     reason: str                # "threshold", "monitor" or "" (keep it running)
     remaining: np.ndarray      # predicted remaining life at every cycle
     distance: np.ndarray       # distance of the monitor at every cycle (empty without a monitor)
+    by_threshold: int | None = None      # the call of the threshold alone: what counts for a machine that was inspected and sent back (limits="separate")
+    by_monitor: int | None = None        # the call of the monitor alone
 
 
 class Replacement:
     """Replacement(histories, lead=30, level=0.1): past machines of the same kind, the cycles that the workshop needs before a failure, the share of machines that may fail in service.
 
-    monitor: level of the monitor (0.05), or None; a machine that it calls needs an inspection, its remaining life is unknown. slack: cycles added to the threshold, if new machines may differ
-    a little from the past ones (a few cycles remove nearly all late calls). regimes: per history the operating regime of every cycle, if there are several. groups: machines with the same mark
+    monitor: level of the monitor (0.05), or None; a machine that it calls is unlike the records, and its remaining life is unknown.
+    limits: what has to follow such a call. "joint", the setting of our experiments: the machine comes out of service. A past machine that the monitor would have called counts as saved, so the
+    threshold may lie a little lower and does not protect it. "separate": an inspection is enough. The threshold is that of a rule without a monitor and holds for every machine; where the
+    inspection finds nothing, go on with `Decision.by_threshold`.
+    slack: cycles added to the threshold, if new machines may differ a little from the past ones (a few cycles remove nearly all late calls). regimes: per history the operating regime of every cycle, if there are several. groups: machines with the same mark
     never answer for each other (the same batch, the same test protocol). cap: a prediction never exceeds it (engines: 125). windows, ages, sizes: settings to choose from by a replay on the
     past machines; the defaults are those of our experiments with engines that live some hundred cycles."""
 
     def __init__(self, histories: Sequence, *, lead: int, level: float = 0.1, lives: Sequence[int] | None = None, regimes: Sequence | None = None, groups: Sequence | None = None,
-                 cap: float | None = 125, monitor: float | None = 0.05, slack: float = 0.0, first: int = 20, own_start: int = 30, neighbour: int = 50,
+                 cap: float | None = 125, monitor: float | None = 0.05, limits: str = "joint", slack: float = 0.0, first: int = 20, own_start: int = 30, neighbour: int = 50,
                  windows: Sequence[int] = (60, 80), ages: Sequence[float] = (0.2, 0.4), sizes: Sequence[int] = (50, 200, 300, 1000)):
         _asked(level, lead)
         if monitor is not None:
             _asked(monitor, lead)
+        if limits not in ("joint", "separate"):
+            raise ValueError(f'limits = {limits!r}: "joint" (a machine that the monitor calls comes out of service) or "separate" (an inspection is enough)')
         X = [_table(h, f"history {i}") for i, h in enumerate(histories)]
         n = len(X)
         for i, x in enumerate(X):
@@ -124,7 +132,8 @@ class Replacement:
             D = np.split(self._ground.replay(), cut)
             far = np.array([self._highest(D[i], T[i])[T[i] - self.lead - self.first] for i in np.flatnonzero(ok)])
             self.limit = _rank(far, float(monitor))
-            s = np.where(far > self.limit, -np.inf, s)                                          # a machine that the monitor calls in time needs no protection by the threshold
+            if limits == "joint":
+                s = np.where(far > self.limit, -np.inf, s)                                      # a machine that the monitor calls in time needs no protection by the threshold
         self.threshold = _rank(s, self.level) + self.slack
         self.expected = replay(self.paths, self.T, self.lead, self.level, groups=g, first=self.first)
 
@@ -145,7 +154,8 @@ class Replacement:
             up = self._highest(d) if len(x) >= self.first else np.empty(0)
             b = self.first + int(np.searchsorted(up, self.limit, side="right")) if len(up) and up[-1] > self.limit else NEVER
         c = min(a, b)
-        return Decision(None if c >= NEVER else c, "" if c >= NEVER else "monitor" if b < a else "threshold", p, d)
+        a, b, c = (None if x >= NEVER else x for x in (a, b, c))
+        return Decision(c, "" if c is None else "threshold" if c == a else "monitor", p, d, a, b)
 
     def __del__(self):
         for x in (getattr(self, "_past", None), getattr(self, "_ground", None)):

@@ -1,9 +1,9 @@
 group,statement,outcome,held
 Rule and predictors,"Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells","4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20",yes
-Rule and predictors,At long lead times the average of similar machines leaves more unused life than the mean of the nearest states on at least five of the six sets,on 5 sets,yes
+Rule and predictors,At long lead times the machine average leaves more unused life than the state mean on at least five of the six sets,on 5 sets,yes
 Rule and predictors,"At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states",on 5 and 5 sets,yes
 Rule and predictors,"With the learned distance, whole machines and nearest states leave the same unused life within 20 percent",3 percent less with whole machines,yes
-Rule and predictors,The nearest states cost no more than the average of similar machines and age replacement,the average of similar machines costs less on both sets of cells,no
+Rule and predictors,The nearest states cost no more than the machine average and age replacement,the machine average costs less on both sets of cells,no
 Rule and predictors,The error scale of Raszka et al. changes the unused life by less than 15 percent on average,11 percent more unused life,yes
 Rule and predictors,"A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets",on 2 of 4 sets,no
 Rule and predictors,The closed form of Eq. (5) is within 30 percent or 2 cycles (cells 10) of the measured unused life in at least 85 percent of the settings,"in 398 of 480 settings, between this bound and that for a failure, 70 percent",undecided
@@ -11,8 +11,8 @@ Rule and predictors,"Averaged over the divisions, the replay is as close in at l
 Rule and predictors,"The predictor chosen by the replay leaves at most 10 percent or 1 cycle more than the best one in at least 19 of 24 engine cases (found on the cells, tested on the engines)",in 24 of 24,yes
 Rule and predictors,In a single division the replay is as close in at least 80 percent of the engine cases,"in 91 percent of 5,832",yes
 Rule and predictors,With the monitor in the joint calibration at most 12 percent fail at a promised 10,"9.5 percent of the engines and 8.1 percent of the cells, distance without scaling",yes
-Rule and predictors,"On both sets of cells with uncut lives the plane or the mean has a lower error over life than the average of similar machines, a line through the loss of capacity, the age, and the charging protocol alone",on HUST 147 cycles against 154 or more; on MATR 363 against 259 with the average of similar machines and 322 with the protocol,no
-Rule and predictors,"In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane",4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives),yes
+Rule and predictors,"On both sets of cells with uncapped lives the plane or the state mean has a lower error over life than the machine average, a line through the loss of capacity, the age, and the charging protocol alone",on HUST 147 cycles against 154 or more; on MATR 363 against 259 with the machine average and 322 with the protocol,no
+Rule and predictors,"In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane",4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncapped lives),yes
 Rule and predictors,"The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets",the error is 0.46 times the predicted one,no
 Unrecorded and rare modes,Without a monitor at least a third of the engines with an unrecorded mode fail at a promised 10 percent,96.9 percent,yes
 Unrecorded and rare modes,The distance without scaling halves the failures in at least five of six cases,in 6 cases,yes
@@ -20,10 +20,10 @@ Unrecorded and rare modes,"It misses no more of these engines than the Mahalanob
 Unrecorded and rare modes,"In another set with the recorded mode the predictor with the smaller reserve loses more engines, and at least 80 percent of them are late calls",all of them are late calls; the order holds in 2 of 2 transfers,yes
 Unrecorded and rare modes,"A slack of five cycles halves these late calls and changes nothing for the unrecorded mode, and the monitor does the reverse",in 2 of 2 transfers,yes
 Unrecorded and rare modes,Five records of the new mode halve its failures,from 98 to 46 percent with the nearest states,yes
-Unrecorded and rare modes,With 5 or 10 percent of a rare second mode the plane leaves at least 20 percent less unused life than the mean,"20, 15, 14, and 4 percent less in four fleets, in the first of them with more failures",in one
-Unrecorded and rare modes,"With uncut lives at least 80 percent of the engines with an unrecorded mode still fail, and more life stays unused where the mode is recorded (written down after all other runs)",95.8 percent; 10.7 instead of 8.1 cycles,yes
-Records without a failure,Cautious score and age limit keep the share of failures within two points of the promised level in every set and scenario,up to 22.7 percent at a promised 20,no
-Records without a failure,With half of the machines still running the age limit leaves less unused life than the cautious score,in 42 of 78 settings,no
+Unrecorded and rare modes,With 5 or 10 percent of a rare second mode the plane leaves at least 20 percent less unused life than the state mean,"20, 15, 14, and 4 percent less in four fleets, in the first of them with more failures",in one
+Unrecorded and rare modes,"With uncapped lives at least 80 percent of the engines with an unrecorded mode still fail, and more life stays unused where the mode is recorded (written down after all other runs)",95.8 percent; 10.7 instead of 8.1 cycles,yes
+Records without a failure,Cautious score and observation limit keep the share of failures within two points of the promised level in every set and scenario,up to 22.7 percent at a promised 20,no
+Records without a failure,With half of the machines still running the observation limit leaves less unused life than the cautious score,in 42 of 78 settings,no
 Records without a failure,A threshold from the failed machines alone lets at least three points more fail than promised in one scenario,26 percent at a promised 5,yes
 Records without a failure,The threshold after Raszka et al. lets at most 12 percent fail after the old age rule and leaves 0.8 to 1.25 times our unused life,"9.2 percent, 1.01 times",yes
 Separate halves with the monitor,"Calibrated together, they let at most 12 percent fail at a promised 10",8.2 percent,yes

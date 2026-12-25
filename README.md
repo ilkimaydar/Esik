@@ -20,11 +20,11 @@ It works in three steps:
 
 1. **A prediction of the remaining life** from the most similar recorded states of the past machines. Any predictor of your own does as well.
 2. **A calibrated threshold** (conformal calibration). The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines. An error that shifts all predictions alike, or at least leaves them in the same order, costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much on average, before the rule is used. No model of the wear is assumed.
-3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. Threshold and monitor are calibrated together and count against the same share of failures.
+3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. What has to follow its call is for you to choose. With `limits="joint"`, the setting of our experiments, both limits come from one calibration, and a machine that the monitor calls has to be taken out: the threshold no longer protects it. With `limits="separate"` an inspection is enough. The threshold then holds for every machine, also for one that was looked at and sent back (`by_threshold` of the decision).
 
 **Older work.** Choosing a predictor by the breakdowns and the lost life that it would have caused on past cycles is an older idea: G. A. Susto and others described it in 2015 ([doi 10.1109/TII.2014.2349359](https://doi.org/10.1109/TII.2014.2349359)). Esik adds the limit on failures, the lead time, and a check of how close the forecast comes.
 
-**What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee; in our tests it stayed at the level asked for (9.6 percent failed at 10).
+**What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee. In our tests it stayed at the level asked for with engines and battery cells (9.6 percent of the engines failed at 10), but not with the solar batteries (26 percent at 20).
 
 ## Installation and quick start
 
@@ -120,15 +120,15 @@ All stay near the ten percent that were asked for; what a predictor buys is less
 | threshold with the Mahalanobis distance | 2.4 % (1.3 to 3.6) |
 | **threshold with our monitor** | 0 % (0 to 1.1) |
 
-Known monitors come close; the step that matters is to have one at all. All tables: [`results_esik/tables/tables.md`](results_esik/tables/tables.md).
+Known monitors come close; the step that matters is to have one at all. Longer notice is harder: with 60 cycles in place of 30, ours missed 4 percent of these engines. All tables: [`results_esik/tables/tables.md`](results_esik/tables/tables.md).
 
 ## Where it does not help
 
-* **The monitor does not say how long a machine will last.** It asks for an inspection. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
+* **The monitor does not say how long a machine will last.** It only says that the machine is unlike the records. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
 * **An age limit beside the threshold is a simpler second signal.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more. Which of the two signals fits cannot be read from the records. If a failure costs 4 replacements or more, the monitor is the smaller risk: at ten, taking it wrongly cost about a quarter of what the age limit cost where that was the wrong one.
 * **The guarantee is an average, and it ends at the border of the fleet.** For another type or another way of use nothing is promised.
 * **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20. Keeping half of the machines for the threshold alone cost 2 to 3 cycles of life on three of our engine sets, and 14 on the one with 25 engines per half and two failure modes.
-* **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an age limit repairs a part of this.
+* **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an observation limit repairs a part of this: no machine then stays in service beyond the age to which past machines were followed.
 * **Other predictors can be better.** On battery cells boosted trees leave 29 cycles unused and this package's prediction 61. `replay` shows such a difference beforehand.
 * Four of the six main sets are simulated engines, and the cells were measured in a laboratory.
 

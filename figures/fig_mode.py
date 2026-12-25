@@ -8,7 +8,7 @@ F = json.load(open(os.path.join(DEL, "final.json")))["pooled_unknown_mode"]; F["
 G = (("Threshold alone", (("states", "nearest states"), ("vote learned", "whole machines"), ("trees", "trees"), ("network", "networks"), ("vote", "machine average"), ("units", "local fit"))),
      ("Without a prediction", (("age", "age replacement"),)),
      ("Nearest states and", (("states + scaled own start, then age", "age limit"), ("states with scaled own start", "monitor"))))      # age limit: threshold or age limit, whichever comes first; the stored row "then age" misses the same engines, because the monitor calls all of them in time (referee2_numbers.py)
-fig, ax = fs.new("column", 2.18, 1, 2, gridspec_kw=dict(width_ratios=[.72, 1.0])); fig.get_layout_engine().set(w_pad=0.02, wspace=0.03); a, b = ax
+fig, ax = fs.new("column", 2.12, 1, 2, gridspec_kw=dict(width_ratios=[.72, 1.0])); fig.get_layout_engine().set(w_pad=0.02, wspace=0.03); a, b = ax
 y, pos, names, first = 0., [], [], True
 for head, bars in G:
     a.text(-.045, y, head, transform=a.get_yaxis_transform(), ha="right", va="center", fontsize=8, fontweight="bold", color=fs.INK); y += 1
@@ -18,7 +18,7 @@ for head, bars in G:
         a.plot([lo, hi], [y, y], color=fs.INK, lw=.9, zorder=5); a.text(max(f, hi) + 3, y, f"{f:.0f}", va="center", ha="left", fontsize=8, color=fs.INK)
         data.append(dict(panel="a", group=head, rule=n, never=v, late=f - v, fail=f, low=lo, high=hi)); pos.append(y); names.append(n); y += 1
     y += .35
-a.set_yticks(pos, names); a.set_ylim(y - .6, -.7); a.set_xlim(0, 122); a.set_xticks([0, 50, 100]); a.set_xlabel("Fails in service (%)"); a.tick_params(axis="y", length=0); fs.panel(a, "a", "Mode not recorded")
+a.set_yticks(pos, names); a.set_ylim(y - .6, -.7); a.set_xlim(0, 122); a.set_xticks([0, 50, 100]); a.set_xlabel("Fails in service (%)"); a.tick_params(axis="y", length=0); fs.panel(a, "a", "Unrecorded mode")
 B = [r for r in rows("fig_mode_b.csv", DEL) if r["kind"] == "unknown_mode" and r["cases"] == "4"]
 for k, nm, col, st, mk, fc, lab in (("states", "nearest states", fs.look("ours")["color"], "-", "o", None, "nearest states"), ("trees", "trees", fs.look("trees")["color"], fs.look("trees")["ls"], fs.look("trees")["marker"], None, "trees"), ("states with scaled own start", "monitor, new library", RED, (0, (3, 1.6)), "D", "white", "monitor, new library")):
     q = sorted(((int(r["records"]), 100 * float(r["fail"])) for r in B if r["rule"] == k)); x, z = zip(*q); ln, = b.plot(x, z, color=col, ls=st, lw=1.4, marker=mk, ms=3.8, mfc=fc or col, mec=col, zorder=4, label=lab); fs._reg(b)["lines"].append((lab, ln)); data += [dict(panel="b", rule=nm, records=u, fail=v) for u, v in q]

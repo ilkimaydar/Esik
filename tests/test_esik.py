@@ -84,9 +84,25 @@ def test_a_decision_needs_no_later_reading(rule, mode, seed):
         np.testing.assert_allclose(so_far.remaining, whole.remaining[:c], rtol=1e-6)
 
 
+def test_separate_limits_protect_every_machine_and_joint_ones_only_those_that_the_monitor_leaves():
+    """33 past machines, three of them with a failure mode of their own. At one in ten 31 have to be called in time: by the threshold alone, or by the threshold and the monitor together"""
+    past, lead, first = [*workshop(30, seed=11), *workshop(3, seed=12, mode="unknown")], 20, 20
+    joint, apart, alone = Replacement(past, lead=lead, monitor=0.1), Replacement(past, lead=lead, monitor=0.1, limits="separate"), Replacement(past, lead=lead, monitor=None)
+    assert apart.threshold == alone.threshold and apart.limit == joint.limit and joint.threshold < apart.threshold
+    far = [np.r_[0, d] for d in np.split(joint._ground.replay(), np.cumsum([len(x) for x in past])[:-1])]      # far[i][c]: distance of past machine i at cycle c
+    by_monitor = [any(d[c] > joint.limit for c in range(first, len(d) - lead)) for d in far]
+    saved = lambda r: [(called(p, r.threshold, first) or np.inf) <= len(x) - lead for p, x in zip(r.paths, past)]      # noqa: E731
+    assert sum(saved(apart)) >= 31 > sum(saved(joint)) and sum(a or b for a, b in zip(saved(joint), by_monitor)) >= 31 and 1 <= sum(by_monitor) <= 34 * 0.1
+    for seed, mode in ((5, "known"), (7, "unknown"), (9, "unknown")):    # both calls are reported, each by its own definition
+        d = apart.follow(workshop(1, seed=seed, mode=mode)[0])
+        assert d.by_threshold == called(d.remaining, apart.threshold, first) and d.by_monitor == next((c for c, x in enumerate(d.distance, 1) if c >= first and x > apart.limit), None)
+        calls = [c for c in (d.by_threshold, d.by_monitor) if c is not None]
+        assert d.cycle == min(calls, default=None) and d.reason == ("threshold" if d.cycle == d.by_threshold else "monitor")
+
+
 def test_what_cannot_be_promised_is_refused():
     paths, lives = [np.arange(40.0)[::-1]] * 8, [40] * 8
-    for bad in (lambda: calibrate(paths, lives, LEAD, 0.1, first=FIRST), lambda: calibrate(paths, lives, LEAD, 10), lambda: calibrate(paths, lives, -1), lambda: Replacement(workshop(12), lead=20, level=0.05), lambda: workshop(3, mode="new")):
+    for bad in (lambda: calibrate(paths, lives, LEAD, 0.1, first=FIRST), lambda: calibrate(paths, lives, LEAD, 10), lambda: calibrate(paths, lives, -1), lambda: Replacement(workshop(12), lead=20, level=0.05), lambda: Replacement(workshop(12), lead=20, limits="both"), lambda: workshop(3, mode="new")):
         with pytest.raises(ValueError):
             bad()
 
