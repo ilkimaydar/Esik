@@ -2455,6 +2455,36 @@
 "nets.hours": {
 "value": 40.5
 },
+"form.price.fd003": {
+"value": 13.906
+},
+"form.price.least": {
+"value": 2.041
+},
+"form.price.most": {
+"value": 3.211
+},
+"wrong.age": {
+"value": 348.62
+},
+"wrong.age.low": {
+"value": 299.064
+},
+"wrong.age.high": {
+"value": 394.805
+},
+"wrong.monitor": {
+"value": 87.496
+},
+"wrong.monitor.low": {
+"value": 41.559
+},
+"wrong.monitor.high": {
+"value": 149.393
+},
+"wrong.ratio": {
+"value": 4
+},
 "stat.known_none": {
 "value": 0.1034
 },

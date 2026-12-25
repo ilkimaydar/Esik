@@ -12,7 +12,7 @@ Rule and predictors,"The predictor chosen by the replay leaves at most 10 percen
 Rule and predictors,In a single division the replay is as close in at least 80 percent of the engine cases,"in 91 percent of 5,832",yes
 Rule and predictors,With the monitor in the joint calibration at most 12 percent fail at a promised 10,"9.5 percent of the engines and 8.1 percent of the cells, distance without scaling",yes
 Rule and predictors,"On both sets of cells with uncut lives the plane or the mean has a lower error over life than the average of similar machines, a line through the loss of capacity, the age, and the charging protocol alone",on HUST 147 cycles against 154 or more; on MATR 363 against 259 with the average of similar machines and 322 with the protocol,no
-Rule and predictors,"In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane",4 to 29 cycles too high; the plane from 4 too low to 3 too high,yes
+Rule and predictors,"In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane",4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives),yes
 Rule and predictors,"The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets",the error is 0.46 times the predicted one,no
 Unrecorded and rare modes,Without a monitor at least a third of the engines with an unrecorded mode fail at a promised 10 percent,96.9 percent,yes
 Unrecorded and rare modes,The distance without scaling halves the failures in at least five of six cases,in 6 cases,yes

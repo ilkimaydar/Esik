@@ -1,9 +1,12 @@
 """The replacement rule of our experiments as a user runs it.
 
 A history is an array with one row per cycle and one column per reading; a past machine failed right after its last row (or at `lives[i]`, if the recording stopped earlier). The rule replaces a
-machine when the predicted remaining life falls to a threshold for the first time. The threshold comes from the past machines: among machines of the same kind at most the promised share fails
-less than `lead` cycles after the call or without a call. A monitor over all readings calls machines that move away from everything that the past machines have shown. Threshold and monitor are
-calibrated together, so one promise covers both."""
+machine when the predicted remaining life falls to a threshold for the first time. The threshold comes from the past machines. A monitor over all readings
+calls machines that move away from everything that the past machines have shown; threshold and monitor are calibrated together and count against the same share of failures.
+
+What is guaranteed: with predictions of a predictor that has not seen the past machines, `calibrate` keeps the share of further machines of the same kind that fail less than `lead` cycles after
+the call, or without a call, at or below the level, on average. `Replacement` predicts every past machine from the others and takes the threshold from the same machines, because halving few records
+costs life; this form has no formal guarantee, and in our tests it stayed at the level asked for."""
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -52,7 +55,8 @@ def _scores(paths, lives, lead, first):
 
 
 def calibrate(paths: Sequence, lives: Sequence[int], lead: int, level: float = 0.1, *, first: int = 20) -> float:
-    """Threshold for any predictor. paths[i]: its prediction of the remaining life at every cycle of past machine i, made without that machine; lives[i]: its life in cycles.
+    """Threshold for any predictor. paths[i]: its prediction of the remaining life at every cycle of past machine i; lives[i]: its life in cycles. The level is kept on average if the predictor
+    has seen none of the past machines; at the very least it must not have seen machine i when it predicts it.
     Replace a new machine at the first cycle (from cycle `first` on) at which the prediction is at most the threshold."""
     _asked(level, lead)
     x = _scores(paths, lives, lead, first)[3]

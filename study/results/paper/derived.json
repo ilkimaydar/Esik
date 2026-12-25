@@ -101,6 +101,7 @@
   "nets/rmse_last_true_life_not_capped_exploratory.csv": "75ea8bc27126ef157a9688253f52bd40e199cbdbe63b38d9d9c72f56bdc1370d",
   "nets/same_halves.csv": "d480b349cc45a5a6bfda5d5ba54835b4d637f1907ec9f3be2b4fdd9898ff3fa5",
   "nets/same_halves.json": "cf6d4b9d3f92f7c9b3f47f7c21062be9b501b2ddbf5d525abc284e1aa97944a4",
+  "last_numbers.json": "bcbc8cf4ffb84ab4b59ce67fe592cb6380b745e58c760c5d4b0d86edf8ade609",
   "RUL-22c_cells/RUN_LOG.md": "4bcc75dc711cf297cd9a39c50ce3cedb711b4cc7b1346b942eacad4e7ae95631",
   "RUL-22d_edge_caps/RUN_LOG.md": "7f1b517cf62b298ecd7bf82443c70509715407158199b2d281abf58f01fc31f5",
   "RUL-23c_rule_engines/RUN_LOG.md": "0376f0dc8920cc006e05c703febad7b4853e2e7777fed42ec212409ebab4ffd0",
@@ -2848,6 +2849,66 @@
    "unit": "h",
    "how": "nets/results/NETS_REPORT.md, section 6: processor hours of the trained models on two cores"
   },
+  "form.price.fd003": {
+   "value": 13.906,
+   "round": "int",
+   "unit": "cycles",
+   "how": "last_numbers.json: unused cycles, separate halves against leave-one-out, by set / FD003 / difference / 0"
+  },
+  "form.price.least": {
+   "value": 2.041,
+   "round": "word",
+   "unit": "cycles",
+   "how": "last_numbers.json: unused cycles, separate halves against leave-one-out, by set / FD002 / difference / 0: least of the sets without FD003"
+  },
+  "form.price.most": {
+   "value": 3.211,
+   "round": "word",
+   "unit": "cycles",
+   "how": "last_numbers.json: unused cycles, separate halves against leave-one-out, by set / FD001 / difference / 0: most of the sets without FD003"
+  },
+  "wrong.age": {
+   "value": 348.62,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: C-MAPSS, one mode left out, engines with the unrecorded mode / age_limit_minus_monitor / 0"
+  },
+  "wrong.age.low": {
+   "value": 299.064,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: C-MAPSS, one mode left out, engines with the unrecorded mode / age_limit_minus_monitor / 1"
+  },
+  "wrong.age.high": {
+   "value": 394.805,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: C-MAPSS, one mode left out, engines with the unrecorded mode / age_limit_minus_monitor / 2"
+  },
+  "wrong.monitor": {
+   "value": 87.496,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: N-CMAPSS, engines with the unrecorded component / monitor_minus_age_limit / 0"
+  },
+  "wrong.monitor.low": {
+   "value": 41.559,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: N-CMAPSS, engines with the unrecorded component / monitor_minus_age_limit / 1"
+  },
+  "wrong.monitor.high": {
+   "value": 149.393,
+   "round": ".1f",
+   "unit": "points",
+   "how": "last_numbers.json: N-CMAPSS, engines with the unrecorded component / monitor_minus_age_limit / 2"
+  },
+  "wrong.ratio": {
+   "value": 4,
+   "round": "word",
+   "unit": "ratio",
+   "how": "last_numbers.json: the wrong signal at other cost ratios / first ratio at which the age limit is the dearer mistake"
+  },
   "stat.known_none": {
    "value": 0.1034,
    "round": "pct1",
@@ -3011,5 +3072,5 @@
    "how": "machine block printed by every run (ram_GB 51.0)"
   }
  },
- "script": "38be115ed15d71479589d5247f291d57797c69d244120899532d3c7874149fc8"
+ "script": "da810f67f3c2d69f30ba41c426fd0d22a47faf9e6a4319e69481b54f84485fa8"
 }

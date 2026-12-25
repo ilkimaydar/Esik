@@ -1,6 +1,6 @@
 # Esik
 
-**Tells you from sensor readings when to replace a machine, so that on average no more than the share you choose fails in service, and warns when a machine wears out in a way that your records do not know.**
+**Tells you from sensor readings when to replace a machine, holds the share that fails in service near the one you choose, and warns when a machine wears out in a way that your records do not know.**
 
 Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript that describes the method is in preparation.
 
@@ -12,36 +12,46 @@ Maintained by Ilkim Aydar, University of the District of Columbia. A manuscript 
 [![Demo](https://img.shields.io/badge/Hugging_Face-Demo-FFD21E)](https://huggingface.co/spaces/ilkimaydar/Esik-demo)
 <!-- end -->
 
-**Esik** (from Turkish *eşik*, threshold) decides when to replace a machine that reports readings while it runs, for example an engine or a battery. It learns from past machines of the same kind that were followed until they failed, and it keeps a limit such as "at most one machine in ten fails in service".
+**Esik** (from Turkish *eşik*, threshold) decides when to replace a machine that reports readings while it runs, for example an engine or a battery. It learns from past machines of the same kind that were followed until they failed, and it aims at a limit that you choose, such as "at most one machine in ten fails in service".
 
 <p align="center"><img src="results_esik/figures/case.png" width="560" alt="Left: an engine with a known failure mode, the predicted remaining life falls to the threshold and the engine is called in time. Right: an engine with an unknown failure mode, the prediction never falls to the threshold, and only the monitor calls it, long before it fails."></p>
 
 It works in three steps:
 
 1. **A prediction of the remaining life** from the most similar recorded states of the past machines. Any predictor of your own does as well.
-2. **A threshold with a guarantee** (conformal calibration). The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines, so an error that all machines share costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much, before the rule is used. The guarantee holds on average over machines that could as well have been among the past ones; no model of the wear is assumed.
-3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. Threshold and monitor are calibrated together, so one guarantee covers both.
+2. **A calibrated threshold** (conformal calibration). The machine is replaced when the prediction falls to the threshold for the first time. The threshold comes from the past machines. An error that shifts all predictions alike, or at least leaves them in the same order, costs nothing. An error that differs from machine to machine costs unused life, and `replay` tells from the past machines how much on average, before the rule is used. No model of the wear is assumed.
+3. **A monitor for failure modes that nobody has recorded.** Such an engine looks young, so its prediction may never fall to the threshold. The monitor calls machines that move away from everything that the past ones have shown. Threshold and monitor are calibrated together and count against the same share of failures.
+
+**What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee; in our tests it stayed at the level asked for (9.6 percent failed at 10).
 
 ## Installation and quick start
 
 ```bash
-pip install git+https://github.com/ilkimaydar/Esik      # Python 3.10 or newer, needs numpy; the search for similar states is compiled at the first use (g++)
+# Python 3.10 or newer, numpy, and g++: the search is compiled at the first use
+pip install git+https://github.com/ilkimaydar/Esik
 python -m esik.selftest  # about ten seconds of processor time
 ```
 
 ```python
 from esik import Replacement, workshop
 
-past = workshop(60, seed=1)                                 # 60 invented machines that failed: one row per cycle, one column per reading
-rule = Replacement(past, lead=30, level=0.10)               # the workshop needs 30 cycles; at most one machine in ten may fail in service
-print(f"threshold {rule.threshold:.1f} cycles; on the past machines {rule.expected['fails']:.0%} fail and {rule.expected['unused']:.1f} cycles stay unused")
+# 60 invented machines that failed: one row per cycle, one column per reading
+past = workshop(60, seed=1)
+# the workshop needs 30 cycles; at most one machine in ten may fail in service
+rule = Replacement(past, lead=30, level=0.10)
+seen = rule.expected
+print(f"threshold {rule.threshold:.1f} cycles; on the past machines {seen['fails']:.0%} fail "
+      f"and {seen['unused']:.1f} cycles stay unused")
 
-new = workshop(1, seed=7)[0]                                # a machine in service
+# a machine in service
+new = workshop(1, seed=7)[0]
 print("after 100 cycles:", rule.follow(new[:100]).reason or "keep it running")
-d = rule.follow(new)                                        # its whole life, to see how the rule does
+# its whole life, to see how the rule does
+d = rule.follow(new)
 print(f"replaced at cycle {d.cycle} by the {d.reason}; it fails at cycle {len(new)}")
 
-odd = workshop(1, seed=8, mode="unknown")[0]                # a failure mode that no past machine had
+# a failure mode that no past machine had
+odd = workshop(1, seed=8, mode="unknown")[0]
 d = rule.follow(odd)
 print(f"called at cycle {d.cycle} by the {d.reason}; it fails at cycle {len(odd)}")
 ```
@@ -66,11 +76,15 @@ from esik import calibrate, replay
 rng, lead = np.random.default_rng(0), 30
 lives = rng.integers(130, 360, 200)
 true = [np.minimum(125, t - np.arange(1, t + 1)) for t in lives]
-shared = [p + 20 for p in true]                                      # every prediction 20 cycles too high
-apart = [p + rng.normal(0, 10) for p in true]                        # an error of its own for every machine
-for name, paths in (("shared error of 20 cycles", shared), ("error that differs, 10 cycles", apart)):
+# every prediction 20 cycles too high
+shared = [p + 20 for p in true]
+# an error of its own for every machine
+apart = [p + rng.normal(0, 10) for p in true]
+for name, paths in (("shared error of 20 cycles", shared),
+                    ("error that differs, 10 cycles", apart)):
     r = replay(paths, lives, lead, 0.10)
-    print(f"{name}: threshold {calibrate(paths, lives, lead, 0.10):.0f}, unused life {r['unused']:.1f} cycles")
+    threshold = calibrate(paths, lives, lead, 0.10)
+    print(f"{name}: threshold {threshold:.0f}, unused life {r['unused']:.1f} cycles")
 ```
 
 prints
@@ -92,7 +106,7 @@ error that differs, 10 cycles: threshold 42, unused life 14.7 cycles
 | average of similar machines | 10.5 % | 17.0 |
 | none: replacement at a fixed age | 9.4 % | 75.7 |
 
-All stay near the ten percent that were asked for, as the calibration promises; what a predictor buys is less unused life, and ours is about as good as the best.
+All stay near the ten percent that were asked for; what a predictor buys is less unused life, and ours is about as good as the best.
 
 **349 engines whose failure mode the records lack:**
 
@@ -109,9 +123,9 @@ Known monitors come close; the step that matters is to have one at all. All tabl
 ## Where it does not help
 
 * **The monitor does not say how long a machine will last.** It asks for an inspection. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
-* **An age limit beside the threshold is a simpler second signal.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more.
+* **An age limit beside the threshold is a simpler second signal.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more. Which of the two signals fits cannot be read from the records. If a failure costs 4 replacements or more, the monitor is the smaller risk: at ten, taking it wrongly cost about a quarter of what the age limit cost where that was the wrong one.
 * **The guarantee is an average, and it ends at the border of the fleet.** For another type or another way of use nothing is promised.
-* **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20.
+* **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20. Keeping half of the machines for the threshold alone cost 2 to 3 cycles of life on three of our engine sets, and 14 on the one with 25 engines per half and two failure modes.
 * **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an age limit repairs a part of this.
 * **Other predictors can be better.** On battery cells boosted trees leave 29 cycles unused and this package's prediction 61. `replay` shows such a difference beforehand.
 * Four of the six main sets are simulated engines, and the cells were measured in a laboratory.
@@ -137,8 +151,10 @@ No graphics processor was used.
 ```bash
 git clone https://github.com/ilkimaydar/Esik && cd Esik
 pip install ".[dev]"                 # most of the clone is raw results
-python verify_esik_theory.py       # the statements behind the method on random and hostile tables
-python verify_esik_harness.py      # modules, unit tests, recount of the printed numbers, tables, figures
+# the statements behind the method on random and hostile tables
+python verify_esik_theory.py
+# modules, unit tests, recount of the printed numbers, tables, figures
+python verify_esik_harness.py
 ```
 
 ### 2. The runs

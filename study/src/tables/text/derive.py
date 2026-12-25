@@ -239,7 +239,8 @@ if PD:
 # ---- values that a review of the draft asked for (tools/derive_more.py)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import derive_more; derive_more.add(globals())
 import derive_more_2; derive_more_2.add(globals())      # and those of a second review
-import derive_more_3; derive_more_3.add(globals())      # and those of the last reading, with the trained models of the supplement
+import derive_more_3; derive_more_3.add(globals())      # and those of the second reading, with the trained models of the supplement
+import derive_more_4; derive_more_4.add(globals())      # and those of the last reading
 # ---- rows for audit A10: one line per engine (its mean over the divisions in which it was new); the audit computes the intervals again with its own bootstrap
 sr = []; G2 = {"FD001_to_FD003": "a", "FD002_to_FD004": "b"}
 for q in G2:

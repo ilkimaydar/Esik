@@ -1,4 +1,4 @@
-"""Esik: when to replace a machine, with a promise about failures that is calibrated on past machines and a monitor for failure modes that they never had."""
+"""Esik: when to replace a machine, with a limit on failures that is calibrated on past machines and a monitor for failure modes that they never had."""
 from .replacement import Decision, Replacement, calibrate, replay, workshop
 from .rul import crossing, low, order
 

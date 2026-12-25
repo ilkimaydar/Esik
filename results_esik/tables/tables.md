@@ -419,7 +419,7 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | In a single division the replay is as close in at least 80 percent of the engine cases | in 91 percent of 5,832 | yes |
 |  | With the monitor in the joint calibration at most 12 percent fail at a promised 10 | 9.5 percent of the engines and 8.1 percent of the cells, distance without scaling | yes |
 |  | Cells with uncut lives, both sets: lower error over life with the plane or the mean than with the average of similar machines, with a line through the loss of capacity, with the age, and with the charging protocol alone | cycles on HUST: 147 |  the others 154 or more; on MATR: 363 |
-|  | In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high | yes |
+|  | In the last 5 percent of life the mean of 1,000 states is too high on all six sets, and higher than the plane | 4 to 29 cycles too high; the plane from 4 too low to 3 too high (cells with uncut lives) | yes |
 |  | The size in the proposition on averages at the failure is right within a factor of 0.5 to 1.5, mean of the sets | the error is 0.46 times the predicted one | no |
 | Unrecorded and rare modes | Without a monitor at least a third of the engines with an unrecorded mode fail at a promised 10 percent | 96.9 percent | yes |
 |  | The distance without scaling halves the failures in at least five of six cases | in 6 cases | yes |
