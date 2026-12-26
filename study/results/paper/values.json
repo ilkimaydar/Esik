@@ -2491,6 +2491,33 @@
 "run.largest_fail20": {
 "value": 0.227
 },
+"either.unknown5": {
+"value": 0.21318
+},
+"either.unknown5.low": {
+"value": 0.17206
+},
+"either.unknown5.high": {
+"value": 0.25545
+},
+"either5.second.fd003": {
+"value": 0.46429000000000004
+},
+"either5.second.fd004": {
+"value": 0.32703000000000004
+},
+"age.strictest": {
+"value": 0.12836999999999998
+},
+"wrong.age5": {
+"value": 255.282
+},
+"wrong.age5.low": {
+"value": 206.964
+},
+"wrong.age5.high": {
+"value": 301.62
+},
 "stat.known_none": {
 "value": 0.1034
 },

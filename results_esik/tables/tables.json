@@ -190,7 +190,8 @@
   ],
   "rename": {
    "average of similar machines": "machine average",
-   "mean of the nearest states": "state mean"
+   "mean of the nearest states": "state mean",
+   "whole machines, plain distance": "whole machines, Euclidean distance"
   },
   "title": "the rule at a promised level of ten percent with different predictions: unused life, failures, extra cost"
  },
@@ -794,7 +795,8 @@
   ],
   "rename": {
    "average of similar machines": "machine average",
-   "mean of the nearest states": "state mean"
+   "mean of the nearest states": "state mean",
+   "whole machines, plain distance": "whole machines, Euclidean distance"
   },
   "title": "engines: unused cycles and failures at five lead times"
  },
@@ -877,7 +879,8 @@
   ],
   "rename": {
    "average of similar machines": "machine average",
-   "mean of the nearest states": "state mean"
+   "mean of the nearest states": "state mean",
+   "whole machines, plain distance": "whole machines, Euclidean distance"
   },
   "title": "battery cells: unused cycles and failures at four lead times"
  },

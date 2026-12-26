@@ -1,0 +1,27 @@
+ok    FD003mode1_to_mode2: age limit alone at 10 percent                                          0.000 0.0
+ok    FD003mode1_to_mode2: age limit alone at 5 percent                                           0.000 0.0
+ok    FD003mode1_to_mode2: threshold or age limit at 5 percent, at least                          0.000 0.0
+ok    FD003mode1_to_mode2: threshold or age limit at 5 percent, at most                           0.000 0.0
+ok    FD003mode2_to_mode1: age limit alone at 10 percent                                         61.905 61.905
+ok    FD003mode2_to_mode1: age limit alone at 5 percent                                          46.429 46.429
+ok    FD003mode2_to_mode1: threshold or age limit at 5 percent, at least                         46.429 46.429
+ok    FD003mode2_to_mode1: threshold or age limit at 5 percent, at most                          46.429 46.429
+ok    FD004mode1_to_mode2: age limit alone at 10 percent                                          0.000 0.0
+ok    FD004mode1_to_mode2: age limit alone at 5 percent                                           0.000 0.0
+ok    FD004mode1_to_mode2: threshold or age limit at 5 percent, at least                          0.000 0.0
+ok    FD004mode1_to_mode2: threshold or age limit at 5 percent, at most                           0.000 0.0
+ok    FD004mode2_to_mode1: age limit alone at 10 percent                                         50.946 50.946
+ok    FD004mode2_to_mode1: age limit alone at 5 percent                                          33.514 33.514
+ok    FD004mode2_to_mode1: threshold or age limit at 5 percent, at least                         32.703 32.703
+ok    FD004mode2_to_mode1: threshold or age limit at 5 percent, at most                          32.770 32.77
+ok    engines                                                                                   349.000 349
+ok    349 engines: age limit alone at 10 percent                                                 31.538 31.538
+ok       extra cost                                                                             444.413 444.413
+ok    349 engines: age limit alone at 5 percent                                                  21.662 21.662
+ok       extra cost                                                                             351.071 351.071
+ok    349 engines: threshold or age limit at 5 percent, at least                                 21.318 21.318
+ok    349 engines: threshold or age limit at 5 percent, at most                                  21.347 21.347
+ok    349 engines: strictest age limit alone                                                     12.837 12.837
+ok    engines whose new mode shortens life: threshold or age limit at 5 percent, at least        36.471 36.471
+ok       their number                                                                           204.000 204
+differences: 0

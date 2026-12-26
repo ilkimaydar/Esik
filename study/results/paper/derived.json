@@ -102,6 +102,7 @@
   "nets/same_halves.csv": "d480b349cc45a5a6bfda5d5ba54835b4d637f1907ec9f3be2b4fdd9898ff3fa5",
   "nets/same_halves.json": "cf6d4b9d3f92f7c9b3f47f7c21062be9b501b2ddbf5d525abc284e1aa97944a4",
   "last_numbers.json": "bcbc8cf4ffb84ab4b59ce67fe592cb6380b745e58c760c5d4b0d86edf8ade609",
+  "last8_numbers.json": "b3b8a2abaea45b8b1b5ca9b0af74242265ddc9c123ab25b0c1b7f472d855b749",
   "RUL-22c_cells/RUN_LOG.md": "4bcc75dc711cf297cd9a39c50ce3cedb711b4cc7b1346b942eacad4e7ae95631",
   "RUL-22d_edge_caps/RUN_LOG.md": "7f1b517cf62b298ecd7bf82443c70509715407158199b2d281abf58f01fc31f5",
   "RUL-23c_rule_engines/RUN_LOG.md": "0376f0dc8920cc006e05c703febad7b4853e2e7777fed42ec212409ebab4ffd0",
@@ -2921,6 +2922,60 @@
    "unit": "fraction",
    "how": "verdicts_short.json: M1, largest share of failures above the level, promised 20 percent (FD002|old age rule 2.5, lead 10)"
   },
+  "either.unknown5": {
+   "value": 0.21318,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: 349 engines / low 5 / fail / 0 (at most the same number after rounding)"
+  },
+  "either.unknown5.low": {
+   "value": 0.17206,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: 349 engines / low 5 / fail / 1"
+  },
+  "either.unknown5.high": {
+   "value": 0.25545,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: 349 engines / high 5 / fail / 2"
+  },
+  "either5.second.fd003": {
+   "value": 0.46429000000000004,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: by case / FD003mode2_to_mode1 / threshold or age limit 5, percent lost / 0"
+  },
+  "either5.second.fd004": {
+   "value": 0.32703000000000004,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: by case / FD004mode2_to_mode1 / threshold or age limit 5, percent lost / 0"
+  },
+  "age.strictest": {
+   "value": 0.12836999999999998,
+   "round": "pct0",
+   "unit": "fraction",
+   "how": "last8_numbers.json: 349 engines / age strictest / fail / 0"
+  },
+  "wrong.age5": {
+   "value": 255.282,
+   "round": "int",
+   "unit": "points",
+   "how": "last8_numbers.json: the same with both signals at 5 percent, at least / low 5 / 0"
+  },
+  "wrong.age5.low": {
+   "value": 206.964,
+   "round": "int",
+   "unit": "points",
+   "how": "last8_numbers.json: the same with both signals at 5 percent, at least / low 5 / 1"
+  },
+  "wrong.age5.high": {
+   "value": 301.62,
+   "round": "int",
+   "unit": "points",
+   "how": "last8_numbers.json: the same with both signals at 5 percent, at least / low 5 / 2"
+  },
   "stat.known_none": {
    "value": 0.1034,
    "round": "pct1",
@@ -3084,5 +3139,5 @@
    "how": "machine block printed by every run (ram_GB 51.0)"
   }
  },
- "script": "beefe4e12321f7933a42f9d81bb55081c0d24b9c3dc44521580654e57cdec455"
+ "script": "a3607e8a7d0dfa3a77ac97a449a282d13005822055ef5560d25e349dae0b08cb"
 }

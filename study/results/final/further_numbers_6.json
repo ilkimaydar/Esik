@@ -1,0 +1,482 @@
+{
+ "by case": {
+  "FD003mode1_to_mode2": {
+   "engines": 44,
+   "divisions": 12,
+   "age limits 10": [
+    123,
+    131
+   ],
+   "age limit alone 10, percent lost": 0.0,
+   "threshold or age limit 10, percent lost": [
+    0.0,
+    0.0
+   ],
+   "threshold alone 10, percent lost": 100.0,
+   "age limits 5": [
+    117,
+    123
+   ],
+   "age limit alone 5, percent lost": 0.0,
+   "threshold or age limit 5, percent lost": [
+    0.0,
+    0.0
+   ],
+   "threshold alone 5, percent lost": 100.0,
+   "age limits strictest": [
+    115,
+    122
+   ],
+   "age limit alone strictest, percent lost": 0.0
+  },
+  "FD003mode2_to_mode1": {
+   "engines": 56,
+   "divisions": 12,
+   "age limits 10": [
+    167,
+    175
+   ],
+   "age limit alone 10, percent lost": 61.905,
+   "threshold or age limit 10, percent lost": [
+    61.905,
+    61.905
+   ],
+   "threshold alone 10, percent lost": 100.0,
+   "age limits 5": [
+    160,
+    167
+   ],
+   "age limit alone 5, percent lost": 46.429,
+   "threshold or age limit 5, percent lost": [
+    46.429,
+    46.429
+   ],
+   "threshold alone 5, percent lost": 100.0,
+   "age limits strictest": [
+    160,
+    167
+   ],
+   "age limit alone strictest, percent lost": 46.429
+  },
+  "FD004mode1_to_mode2": {
+   "engines": 101,
+   "divisions": 10,
+   "age limits 10": [
+    119,
+    126
+   ],
+   "age limit alone 10, percent lost": 0.0,
+   "threshold or age limit 10, percent lost": [
+    0.0,
+    0.0
+   ],
+   "threshold alone 10, percent lost": 99.703,
+   "age limits 5": [
+    113,
+    119
+   ],
+   "age limit alone 5, percent lost": 0.0,
+   "threshold or age limit 5, percent lost": [
+    0.0,
+    0.0
+   ],
+   "threshold alone 5, percent lost": 99.703,
+   "age limits strictest": [
+    98,
+    104
+   ],
+   "age limit alone strictest, percent lost": 0.0
+  },
+  "FD004mode2_to_mode1": {
+   "engines": 148,
+   "divisions": 10,
+   "age limits 10": [
+    167,
+    175
+   ],
+   "age limit alone 10, percent lost": 50.946,
+   "threshold or age limit 10, percent lost": [
+    49.932,
+    49.932
+   ],
+   "threshold alone 10, percent lost": 92.973,
+   "age limits 5": [
+    145,
+    163
+   ],
+   "age limit alone 5, percent lost": 33.514,
+   "threshold or age limit 5, percent lost": [
+    32.703,
+    32.77
+   ],
+   "threshold alone 5, percent lost": 91.284,
+   "age limits strictest": [
+    131,
+    134
+   ],
+   "age limit alone strictest, percent lost": 12.703
+  }
+ },
+ "349 engines": {
+  "age 10": {
+   "engines": 349,
+   "fail": [
+    31.538,
+    26.895,
+    36.433
+   ],
+   "unused": [
+    107.018,
+    97.068,
+    117.839
+   ],
+   "excess_cost": [
+    444.413,
+    398.218,
+    491.122
+   ]
+  },
+  "age 5": {
+   "engines": 349,
+   "fail": [
+    21.662,
+    17.65,
+    25.879
+   ],
+   "unused": [
+    103.869,
+    94.221,
+    113.842
+   ],
+   "excess_cost": [
+    351.071,
+    305.717,
+    397.428
+   ]
+  },
+  "age strictest": {
+   "engines": 349,
+   "fail": [
+    12.837,
+    9.47,
+    16.399
+   ],
+   "unused": [
+    107.283,
+    97.979,
+    116.946
+   ],
+   "excess_cost": [
+    268.09,
+    222.233,
+    313.356
+   ]
+  },
+  "low 10": {
+   "engines": 349,
+   "fail": [
+    31.108,
+    26.485,
+    35.984
+   ],
+   "unused": [
+    106.382,
+    96.385,
+    117.251
+   ],
+   "excess_cost": [
+    439.46,
+    393.715,
+    486.204
+   ]
+  },
+  "high 10": {
+   "engines": 349,
+   "fail": [
+    31.108,
+    26.485,
+    35.984
+   ],
+   "unused": [
+    106.533,
+    96.508,
+    117.413
+   ],
+   "excess_cost": [
+    439.826,
+    393.94,
+    486.474
+   ]
+  },
+  "low 5": {
+   "engines": 349,
+   "fail": [
+    21.318,
+    17.206,
+    25.521
+   ],
+   "unused": [
+    103.424,
+    93.727,
+    113.4
+   ],
+   "excess_cost": [
+    346.685,
+    300.352,
+    392.663
+   ]
+  },
+  "high 5": {
+   "engines": 349,
+   "fail": [
+    21.347,
+    17.235,
+    25.545
+   ],
+   "unused": [
+    103.651,
+    93.909,
+    113.607
+   ],
+   "excess_cost": [
+    347.524,
+    301.164,
+    393.61
+   ]
+  },
+  "monitor": {
+   "engines": 349,
+   "fail": [
+    0.0,
+    0.0,
+    1.051
+   ],
+   "unused": [
+    102.973,
+    95.91,
+    110.053
+   ],
+   "excess_cost": [
+    90.84,
+    84.368,
+    97.52
+   ]
+  },
+  "monitor 5, at most": {
+   "engines": 349,
+   "fail": [
+    0.0,
+    0.0,
+    1.051
+   ],
+   "unused": [
+    103.307,
+    96.235,
+    110.36
+   ],
+   "excess_cost": [
+    91.403,
+    84.848,
+    98.143
+   ]
+  }
+ },
+ "engines whose unrecorded mode shortens life": {
+  "age 10": {
+   "engines": 204,
+   "fail": [
+    53.954,
+    47.23,
+    60.605
+   ],
+   "unused": [
+    51.211,
+    43.862,
+    59.137
+   ],
+   "excess_cost": [
+    510.636,
+    463.128,
+    554.671
+   ]
+  },
+  "age 5": {
+   "engines": 204,
+   "fail": [
+    37.059,
+    30.636,
+    43.481
+   ],
+   "unused": [
+    50.881,
+    43.944,
+    58.35
+   ],
+   "excess_cost": [
+    390.408,
+    338.311,
+    440.796
+   ]
+  },
+  "age strictest": {
+   "engines": 204,
+   "fail": [
+    21.961,
+    16.748,
+    27.761
+   ],
+   "unused": [
+    56.866,
+    49.896,
+    64.532
+   ],
+   "excess_cost": [
+    276.594,
+    224.976,
+    329.429
+   ]
+  },
+  "low 10": {
+   "engines": 204,
+   "fail": [
+    53.219,
+    46.511,
+    59.91
+   ],
+   "unused": [
+    50.486,
+    43.285,
+    58.374
+   ],
+   "excess_cost": [
+    504.637,
+    457.192,
+    549.519
+   ]
+  },
+  "high 10": {
+   "engines": 204,
+   "fail": [
+    53.219,
+    46.511,
+    59.91
+   ],
+   "unused": [
+    50.784,
+    43.544,
+    58.659
+   ],
+   "excess_cost": [
+    505.127,
+    457.829,
+    549.962
+   ]
+  },
+  "low 5": {
+   "engines": 204,
+   "fail": [
+    36.471,
+    30.081,
+    42.99
+   ],
+   "unused": [
+    50.428,
+    43.367,
+    58.02
+   ],
+   "excess_cost": [
+    384.991,
+    332.348,
+    435.92
+   ]
+  },
+  "high 5": {
+   "engines": 204,
+   "fail": [
+    36.52,
+    30.114,
+    43.031
+   ],
+   "unused": [
+    50.815,
+    43.722,
+    58.406
+   ],
+   "excess_cost": [
+    386.12,
+    333.309,
+    436.814
+   ]
+  },
+  "monitor": {
+   "engines": 204,
+   "fail": [
+    0.0,
+    0.0,
+    1.792
+   ],
+   "unused": [
+    71.481,
+    66.451,
+    76.708
+   ],
+   "excess_cost": [
+    65.709,
+    61.219,
+    70.277
+   ]
+  },
+  "monitor 5, at most": {
+   "engines": 204,
+   "fail": [
+    0.0,
+    0.0,
+    1.792
+   ],
+   "unused": [
+    71.92,
+    66.809,
+    77.19
+   ],
+   "excess_cost": [
+    66.381,
+    61.814,
+    71.083
+   ]
+  }
+ },
+ "extra cost at ratio 10 minus that of the monitor at 10 percent, points, 349 engines": {
+  "low 10": [
+   348.62,
+   299.064,
+   394.805
+  ],
+  "high 10": [
+   348.986,
+   299.503,
+   395.062
+  ],
+  "low 5": [
+   255.845,
+   207.42,
+   302.063
+  ],
+  "high 5": [
+   256.684,
+   208.073,
+   302.818
+  ],
+  "age strictest": [
+   177.25,
+   128.712,
+   222.642
+  ]
+ },
+ "the same with both signals at 5 percent, at least": {
+  "low 5": [
+   255.282,
+   206.964,
+   301.62
+  ]
+ }
+}

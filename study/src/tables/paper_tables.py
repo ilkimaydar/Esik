@@ -41,7 +41,7 @@ def lay_out(base):
         if os.path.isdir(os.path.join(RES, "runs", "short", short)):
             os.makedirs(os.path.join(stored, "short", name))
             os.symlink(os.path.join(RES, "runs", "short", short), os.path.join(stored, "short", name, "out"))
-    old = {"further_numbers.json": "referee_numbers.json", "further_numbers_2.json": "referee2_numbers.json", "uncut_lives.json": "read_r2.json", "further_numbers_3.json": "delta_numbers.json", "further_numbers_4.json": "extra_numbers.json", "further_numbers_5.json": "last_numbers.json"}
+    old = {"further_numbers.json": "referee_numbers.json", "further_numbers_2.json": "referee2_numbers.json", "uncut_lives.json": "read_r2.json", "further_numbers_3.json": "delta_numbers.json", "further_numbers_4.json": "extra_numbers.json", "further_numbers_5.json": "last_numbers.json", "further_numbers_6.json": "last8_numbers.json"}
     for f in os.listdir(os.path.join(RES, "final")):
         os.symlink(os.path.join(RES, "final", f), os.path.join(stored, old.get(f, f)))
     os.symlink(os.path.join(RES, "final"), os.path.join(stored, "deliver"))

@@ -24,7 +24,7 @@ It works in three steps:
 
 **Older work.** Choosing a predictor by the breakdowns and the lost life that it would have caused on past cycles is an older idea: G. A. Susto and others described it in 2015 ([doi 10.1109/TII.2014.2349359](https://doi.org/10.1109/TII.2014.2349359)). Esik adds the limit on failures, the lead time, and a check of how close the forecast comes.
 
-**What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee. In our tests it stayed at the level asked for with engines and battery cells (9.6 percent of the engines failed at 10), but not with the solar batteries (26 percent at 20).
+**What is guaranteed.** The share of failures stays at or below the level, on average over machines that could as well have been among the past ones, if the predictor has not seen the past machines: give such predictions to `calibrate`. `Replacement` uses every past machine twice, to predict and to calibrate, because halving few records costs life. That form has no guarantee, and our main tests ran in it. There it stayed at the level asked for with engines and battery cells (9.6 percent of the engines failed at 10), but not with the solar batteries (26 percent at 20).
 
 ## Installation and quick start
 
@@ -116,16 +116,17 @@ All stay near the ten percent that were asked for; what a predictor buys is less
 |---|---|
 | threshold alone | 97 % (95 to 99) |
 | threshold or an age limit | 31 % (26 to 36) |
+| the same with each of the two at a promised 5 percent | 21 % (17 to 26) |
 | threshold with a residual chart | 4.5 % (3.1 to 6.0) |
 | threshold with the Mahalanobis distance | 2.4 % (1.3 to 3.6) |
 | **threshold with our monitor** | 0 % (0 to 1.1) |
 
-Known monitors come close; the step that matters is to have one at all. Longer notice is harder: with 60 cycles in place of 30, ours missed 4 percent of these engines. All tables: [`results_esik/tables/tables.md`](results_esik/tables/tables.md).
+Known monitors come close; the step that matters is to have one at all. All engines that the age limit loses have the same failure mode, one of the two in these data, which shortens their life. Longer notice is harder: with 60 cycles in place of 30, ours missed 4 percent of these engines. All tables: [`results_esik/tables/tables.md`](results_esik/tables/tables.md).
 
 ## Where it does not help
 
 * **The monitor does not say how long a machine will last.** It only says that the machine is unlike the records. The simulated engines with an unrecorded failure mode are called after about 48 percent of their life, so replacing all of them at once would waste the other half.
-* **An age limit beside the threshold is a simpler second signal.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more. Which of the two signals fits cannot be read from the records. If a failure costs 4 replacements or more, the monitor is the smaller risk: at ten, taking it wrongly cost about a quarter of what the age limit cost where that was the wrong one.
+* **An age limit beside the threshold is a simpler second signal, and it can come too late.** On a second set of simulated engines (N-CMAPSS) this rule loses 0 percent of the engines whose failing component the records lack and the monitor 3, so the age limit is the better choice there. On the older simulator (C-MAPSS) it came too late for about half of the engines with a new failure mode that shortens life. That is one failure mode of one simulator, so the evidence is thin, and whether new modes shorten the life of real machines is open. Its price is higher: where the failure mode is a recorded one, its unused life is three times that of the monitor, or more. Which of the two signals fits cannot be read from the records. If a failure costs 4 replacements or more, the monitor is the smaller risk: at ten, taking it wrongly cost about a quarter of what the age limit cost where that was the wrong one.
 * **The guarantee is an average, and it ends at the border of the fleet.** For another type or another way of use nothing is promised.
 * **Few past machines.** One in ten needs at least 9 past machines, one in a hundred 99. The smallest number that a level allows is too small in practice: with ten solar batteries to calibrate, 26 percent failed at a promised 20. Keeping half of the machines for the threshold alone cost 2 to 3 cycles of life on three of our engine sets, and 14 on the one with 25 engines per half and two failure modes.
 * **Fleets that are still young.** While most machines are still running, the safe form of the rule replaces nearly everything too early. The form with an observation limit repairs a part of this: no machine then stays in service beyond the age to which past machines were followed.

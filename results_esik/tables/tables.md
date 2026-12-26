@@ -36,8 +36,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 | local linear fit (plane) | 8.1 | -0.2 [-0.3, 0.0] | 9.1 | 21 | 119 | 58 [37, 79] | 8.9 | 45 |
 | state mean | 8.3 | 0.1 [-0.2, 0.3] | 9.8 | 21 | 50 | -12 [-20, -4] | 8.2 | 40 |
 | whole machines, learned distance | 8.1 | -0.2 [-0.5, 0.2] | 10.5 | 25 | 42 | -20 [-29, -11] | 8.8 | 28 |
-| nearest states, plain distance | 20.8 | 12.6 [11.4, 13.7] | 10.2 | 50 | 48 | -14 [-28, -3] | 7.8 | 30 |
-| whole machines, plain distance | 21.4 | 13.1 [12.0, 14.3] | 9.2 | 51 | 37 | -25 [-35, -16] | 7.2 | 28 |
+| state mean, Euclidean distance | 20.8 | 12.6 [11.4, 13.7] | 10.2 | 50 | 48 | -14 [-28, -3] | 7.8 | 30 |
+| whole machines, Euclidean distance | 21.4 | 13.1 [12.0, 14.3] | 9.2 | 51 | 37 | -25 [-35, -16] | 7.2 | 28 |
 | machine average | 17.0 | 8.8 [7.9, 9.6] | 10.5 | 37 | 63 | 2 [-17, 17] | 5.5 | 33 |
 | local linear fit, whole machines | 18.8 | 10.6 [8.4, 13.2] | 9.1 | 31 | 134 | 73 [59, 89] | 1.7 | 40 |
 | boosted trees | 9.5 | 1.2 [0.8, 1.6] | 8.0 | 19 | **29** | -32 [-58, -14] | 5.2 | **25** |
@@ -146,8 +146,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 2.6 | 3.6 | 4.0 | 5.4 | 8.6 | 15.5 | 9.6 | 9.3 | 8.7 | 9.6 | 9.8 | 9.1 |
 |  | state mean | 5.0 | 4.8 | 5.1 | 5.9 | 8.4 | 14.2 | 7.9 | 9.5 | 10.8 | 10.1 | 9.9 | 9.9 |
 |  | whole machines, learned distance | 4.2 | 4.7 | 5.1 | 5.8 | 8.4 | 15.6 | 8.3 | 8.1 | 9.9 | 8.9 | 10.3 | 11.5 |
-|  | nearest states, plain distance | 12.0 | 16.8 | 21.7 | 29.0 | 38.9 | 47.5 | 10.8 | 8.4 | 10.3 | 10.1 | 8.7 | 9.6 |
-|  | whole machines, plain distance | 10.9 | 16.6 | 21.9 | 31.1 | 38.8 | 47.7 | 8.5 | 10.4 | 9.3 | 10.0 | 8.9 | 8.8 |
+|  | state mean, Euclidean distance | 12.0 | 16.8 | 21.7 | 29.0 | 38.9 | 47.5 | 10.8 | 8.4 | 10.3 | 10.1 | 8.7 | 9.6 |
+|  | whole machines, Euclidean distance | 10.9 | 16.6 | 21.9 | 31.1 | 38.8 | 47.7 | 8.5 | 10.4 | 9.3 | 10.0 | 8.9 | 8.8 |
 |  | machine average | 6.7 | 10.9 | 14.9 | 20.1 | 30.6 | 48.6 | 8.5 | 10.4 | 11.2 | 9.2 | 9.7 | 9.6 |
 |  | local linear fit, whole machines | 10.0 | 11.7 | 13.6 | 14.5 | 16.7 | 23.4 | 12.8 | 9.9 | 10.9 | 11.2 | 11.2 | 9.7 |
 |  | boosted trees | 6.4 | 6.9 | 8.2 | 10.0 | 11.3 | 17.6 | 8.9 | 8.9 | 8.9 | 6.3 | 9.2 | 8.5 |
@@ -158,8 +158,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 3.3 | 4.1 | 5.8 | 8.9 | 14.0 | 20.2 | 8.7 | 10.3 | 9.6 | 9.5 | 9.8 | 9.5 |
 |  | state mean | 5.1 | 5.3 | 7.1 | 8.7 | 12.9 | 18.1 | 9.2 | 8.7 | 9.5 | 10.5 | 9.9 | 9.3 |
 |  | whole machines, learned distance | 4.6 | 4.9 | 6.8 | 8.8 | 13.9 | 19.3 | 9.6 | 9.9 | 9.3 | 10.7 | 10.0 | 8.6 |
-|  | nearest states, plain distance | 8.9 | 11.7 | 18.2 | 26.3 | 38.8 | 47.5 | 10.8 | 10.2 | 9.2 | 9.2 | 8.5 | 9.1 |
-|  | whole machines, plain distance | 8.8 | 12.5 | 19.2 | 27.4 | 39.9 | 47.8 | 10.1 | 9.4 | 9.2 | 9.5 | 8.5 | 9.3 |
+|  | state mean, Euclidean distance | 8.9 | 11.7 | 18.2 | 26.3 | 38.8 | 47.5 | 10.8 | 10.2 | 9.2 | 9.2 | 8.5 | 9.1 |
+|  | whole machines, Euclidean distance | 8.8 | 12.5 | 19.2 | 27.4 | 39.9 | 47.8 | 10.1 | 9.4 | 9.2 | 9.5 | 8.5 | 9.3 |
 |  | machine average | 6.5 | 10.2 | 16.2 | 25.7 | 38.6 | 50.8 | 10.8 | 10.8 | 9.5 | 8.1 | 9.0 | 9.5 |
 |  | local linear fit, whole machines | 6.8 | 8.2 | 11.6 | 13.1 | 17.0 | 21.4 | 8.5 | 9.1 | 8.8 | 9.3 | 9.8 | 10.2 |
 |  | boosted trees | 4.9 | 5.2 | 7.2 | 9.1 | 12.5 | 15.8 | 8.9 | 10.2 | 8.8 | 9.3 | 9.8 | 9.6 |
@@ -170,8 +170,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 6.1 | 8.1 | 9.4 | 11.7 | 15.4 | 21.2 | 8.3 | 7.3 | 9.6 | 9.9 | 10.2 | 11.0 |
 |  | state mean | 5.0 | 6.8 | 9.6 | 14.1 | 18.6 | 24.9 | 8.2 | 9.9 | 9.7 | 10.3 | 11.5 | 12.6 |
 |  | whole machines, learned distance | 4.6 | 6.6 | 8.7 | 13.9 | 19.4 | 25.3 | 9.1 | 10.7 | 12.3 | 12.1 | 12.5 | 13.6 |
-|  | nearest states, plain distance | 12.3 | 16.9 | 20.8 | 26.5 | 34.6 | 44.8 | 9.6 | 8.9 | 12.0 | 11.7 | 12.4 | 11.6 |
-|  | whole machines, plain distance | 11.2 | 15.8 | 21.2 | 26.7 | 33.4 | 44.6 | 9.2 | 10.0 | 9.6 | 10.0 | 10.9 | 11.6 |
+|  | state mean, Euclidean distance | 12.3 | 16.9 | 20.8 | 26.5 | 34.6 | 44.8 | 9.6 | 8.9 | 12.0 | 11.7 | 12.4 | 11.6 |
+|  | whole machines, Euclidean distance | 11.2 | 15.8 | 21.2 | 26.7 | 33.4 | 44.6 | 9.2 | 10.0 | 9.6 | 10.0 | 10.9 | 11.6 |
 |  | machine average | 8.0 | 12.0 | 17.1 | 22.5 | 34.4 | 45.7 | 8.3 | 9.5 | 10.4 | 9.2 | 8.9 | 10.7 |
 |  | local linear fit, whole machines | 22.6 | 24.4 | 30.5 | 34.4 | 38.8 | 45.7 | 6.8 | 6.7 | 8.1 | 8.8 | 8.5 | 8.1 |
 |  | boosted trees | 7.5 | 8.7 | 10.5 | 12.0 | 14.2 | 18.5 | 9.9 | 7.1 | 5.5 | 6.1 | 9.9 | 10.1 |
@@ -182,8 +182,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 11.9 | 11.9 | 13.2 | 15.9 | 18.5 | 24.3 | 9.1 | 9.4 | 8.6 | 9.9 | 9.8 | 9.5 |
 |  | state mean | 9.4 | 9.7 | 11.4 | 14.6 | 17.9 | 23.9 | 9.4 | 9.9 | 9.6 | 10.6 | 11.6 | 11.6 |
 |  | whole machines, learned distance | 9.9 | 9.8 | 11.8 | 14.7 | 19.4 | 26.6 | 10.8 | 12.6 | 11.2 | 11.7 | 11.2 | 10.2 |
-|  | nearest states, plain distance | 13.4 | 17.1 | 22.6 | 29.2 | 35.9 | 44.8 | 11.6 | 11.0 | 10.1 | 9.1 | 9.5 | 9.4 |
-|  | whole machines, plain distance | 14.2 | 17.4 | 23.3 | 29.2 | 36.4 | 46.7 | 11.4 | 10.5 | 9.0 | 9.2 | 10.1 | 8.7 |
+|  | state mean, Euclidean distance | 13.4 | 17.1 | 22.6 | 29.2 | 35.9 | 44.8 | 11.6 | 11.0 | 10.1 | 9.1 | 9.5 | 9.4 |
+|  | whole machines, Euclidean distance | 14.2 | 17.4 | 23.3 | 29.2 | 36.4 | 46.7 | 11.4 | 10.5 | 9.0 | 9.2 | 10.1 | 8.7 |
 |  | machine average | 12.1 | 15.6 | 19.9 | 26.5 | 37.5 | 47.2 | 11.6 | 11.6 | 11.1 | 11.4 | 9.8 | 9.5 |
 |  | local linear fit, whole machines | 16.8 | 17.6 | 19.7 | 22.9 | 28.1 | 34.3 | 8.8 | 7.9 | 9.0 | 7.8 | 8.7 | 8.4 |
 |  | boosted trees | 10.8 | 11.3 | 12.1 | 14.3 | 16.7 | 21.5 | 9.6 | 8.9 | 7.9 | 10.2 | 9.8 | 9.7 |
@@ -199,8 +199,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 59 | 73 | 91 | 166 | 7.3 | 11.3 | 12.6 | 9.6 |
 |  | state mean | 38 | 53 | 67 | 153 | 3.8 | 7.0 | 6.4 | 6.6 |
 |  | whole machines, learned distance | 26 | 44 | 60 | 147 | 5.3 | 8.6 | 8.5 | 9.5 |
-|  | nearest states, plain distance | 42 | 54 | 78 | 152 | 3.7 | 9.3 | 10.1 | 6.8 |
-|  | whole machines, plain distance | 25 | 44 | 68 | 138 | 5.3 | 10.8 | 9.4 | 9.4 |
+|  | state mean, Euclidean distance | 42 | 54 | 78 | 152 | 3.7 | 9.3 | 10.1 | 6.8 |
+|  | whole machines, Euclidean distance | 25 | 44 | 68 | 138 | 5.3 | 10.8 | 9.4 | 9.4 |
 |  | machine average | 30 | 45 | 64 | 142 | 4.5 | 6.1 | 8.1 | 9.2 |
 |  | local linear fit, whole machines | 141 | 138 | 122 | 179 | 1.7 | 1.8 | 3.2 | 3.9 |
 |  | boosted trees | 12 | 21 | 31 | 64 | 5.5 | 6.8 | 8.5 | 5.7 |
@@ -211,8 +211,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |  | local linear fit (plane) | 134 | 166 | 191 | 247 | 8.3 | 6.4 | 9.6 | 7.7 |
 |  | state mean | 51 | 46 | 51 | 89 | 8.0 | 9.3 | 6.4 | 5.5 |
 |  | whole machines, learned distance | 37 | 40 | 48 | 74 | 6.1 | 9.0 | 9.0 | 6.4 |
-|  | nearest states, plain distance | 47 | 41 | 59 | 111 | 5.8 | 6.4 | 5.1 | 6.4 |
-|  | whole machines, plain distance | 19 | 30 | 53 | 101 | 2.2 | 3.5 | 3.9 | 5.5 |
+|  | state mean, Euclidean distance | 47 | 41 | 59 | 111 | 5.8 | 6.4 | 5.1 | 6.4 |
+|  | whole machines, Euclidean distance | 19 | 30 | 53 | 101 | 2.2 | 3.5 | 3.9 | 5.5 |
 |  | machine average | 63 | 82 | 95 | 130 | 6.1 | 4.8 | 5.1 | 4.8 |
 |  | local linear fit, whole machines | 166 | 131 | 113 | 107 | 1.9 | 1.6 | 3.9 | 3.9 |
 |  | boosted trees | 47 | 38 | 47 | 61 | 9.6 | 3.5 | 2.9 | 5.8 |
@@ -409,8 +409,8 @@ Written by `export_esik_tables.py` from the files in this folder.
 |---|---|---|
 | Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells | 4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20 | yes |
 | At long lead times the machine average leaves more unused life than the state mean on at least five of the six sets | on 5 sets | yes |
-| At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states | on 5 and 5 sets | yes |
-| With the learned distance, whole machines and nearest states leave the same unused life within 20 percent | 3 percent less with whole machines | yes |
+| At long lead times the learned distance leaves less unused life than the Euclidean one on at least five of the six sets, for whole machines and for the state mean | on 5 and 5 sets | yes |
+| With the learned distance, whole machines and the state mean leave the same unused life within 20 percent | 3 percent less with whole machines | yes |
 | The nearest states cost no more than the machine average and age replacement | the machine average costs less on both sets of cells | no |
 | The error scale of Raszka et al. changes the unused life by less than 15 percent on average | 11 percent more unused life | yes |
 | A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets | on 2 of 4 sets | no |

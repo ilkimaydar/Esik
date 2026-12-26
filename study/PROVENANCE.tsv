@@ -64,6 +64,7 @@ results/final/further_numbers_2.json	result	9ef752faf4df4d6d8e4086b13546a5da8737
 results/final/further_numbers_3.json	result	9ec80fe35d28328195381da85ef879555856a785b5f81096f3717d014bafd908	unchanged
 results/final/further_numbers_4.json	result	4acc9ad72cec4da825ae9867bde932ee3fa52db9770822c1933dbda616076bfc	unchanged
 results/final/further_numbers_5.json	result	bcbc8cf4ffb84ab4b59ce67fe592cb6380b745e58c760c5d4b0d86edf8ade609	unchanged
+results/final/further_numbers_6.json	result	b3b8a2abaea45b8b1b5ca9b0af74242265ddc9c123ab25b0c1b7f472d855b749	unchanged
 results/final/keys.json	result	4a1c5d118925bddcbbbcf387cfb8a7ddce104eec93db587bd37aaeb3de152638	names and paths of our machine replaced, numbers unchanged
 results/final/plan_statements_22.json	result	7c02b0125b733a6a94ebe21ec1b440c21c003dc4d524f858ce594b7908a8e1c1	names and paths of our machine replaced, numbers unchanged
 results/final/replay_by_division.json	result	93b9c2e4b5a204cf71c00dace1047627e78f78b1b52db5a9f0dbcbae2995277d	unchanged
@@ -72,6 +73,7 @@ results/final/sealed_bboxx.txt	result	67fbc629a7344f58c52138dd079a491a995e89b618
 results/final/sealed_ncmapss.json	result	19bb3aa1833b9055a453ce083bc95079c37d722924ed855dbf28ee267705f960	unchanged
 results/final/sealed_ncmapss.txt	result	b912b034d0755e04025754b7f4b460e65d3d900f8769d57259faedaf5dfa56a0	names and paths of our machine replaced, numbers unchanged
 results/final/second_count.txt	result	076653863c79802e8efd4109e51bd90a4c06cd8b114a69efe40636a545a5d313	unchanged
+results/final/second_count_2.txt	result	fca271adbd0f6fa6ddfb77a318bec46f29cda735b0e1ca23c10f66c25840e70c	unchanged
 results/final/table_accuracy.csv	result	b000456f8321c925956a2acc22b34ac5b870d656bf99a3150acb194c95ed18ac	unchanged
 results/final/table_accuracy_new_halves.csv	result	478c0ad00e58ef5908bb31291fdd6d3f913a72f11264dee517d77bc9f4369393	unchanged
 results/final/table_check.csv	result	3f706fe59d9af4510d2950d6662ea0055c1950b624589c4e2eca6db3e61274b8	unchanged
@@ -114,7 +116,7 @@ results/nets/same_halves_by_set.csv	result	56d284d7bb098131e714d7f64e521ff48b92a
 results/paper/accuracy_all.csv	result	332c143d452d57763c9a6a7c11a857f53ba7bf5a553043dea0c4db1f8a016885	unchanged
 results/paper/challenge_score.csv	result	dac5cceb6237c741de32cf437085208a2c2816d76e4184012b521be7b75a6dcc	unchanged
 results/paper/choice_cases.csv	result	fc38f16e57e7d86105b753f1d6f9dba6825ec140485c8675c294c41f5518b4fd	unchanged
-results/paper/derived.json	result	cad3456864ce99fa0fda54be9dead301218adbb74633ef0a1cef604e68693dd2	names and paths of our machine replaced, numbers unchanged
+results/paper/derived.json	result	07c91348a127c40e76c4a0a39a929781996a03a773c70e8b37ada4994f41ac8b	names and paths of our machine replaced, numbers unchanged
 results/paper/either_rows.csv	result	025fd362e16e00b3e857eb7a4e98f6989922ed51604a7cc0c8140c09159f5527	unchanged
 results/paper/fig_late.csv	result	b794f1d143178ce2f10f1a3df5f6800e3aeee378701db29c1e9e6fbae05d357c	unchanged
 results/paper/fig_main.csv	result	71142046ade57151fef12c7b575afaf202201e00745ea1006bb2f130339291bf	unchanged
@@ -141,7 +143,7 @@ results/paper/tableS_running_2.csv	result	1d4b0202dcc87db4cb83bc54a59d544a0bc76e
 results/paper/tableS_running_wide.csv	result	27378ca01d72de773b24fb6f2356fe67c38ce834ea1c8b1d07a8fd0841eaf25e	unchanged
 results/paper/tableS_runs.csv	result	9f5bb921391e8da2f6b21f2d62747d7b8ada24cd20852df58170b96884306e0c	unchanged
 results/paper/tableS_sealed.csv	result	bfccaf00051dc04b0f57f2cc407cc185123ebe509f634800dc65c25b84ccf3dd	unchanged
-results/paper/tableS_statements.csv	result	02dc3deea333e8adf4bd19da4cbc9103631450543e1931fba5f7c08c3eadb576	unchanged
+results/paper/tableS_statements.csv	result	c51688fad0ea9fa1aa04df5bc8a388ced1fa5cbfb4e476ed6404bdc6fefcace9	unchanged
 results/paper/tableS_statements_2.csv	result	b5800d27dcaf96a9e386312e9b846eb15fd9dc47a9deeb565d44f6b6862f7b26	unchanged
 results/paper/tableS_trained.csv	result	75191f75d645625e602cf5a898ff1eebd7677e2c65a508afc4bfe44dcfb496e5	unchanged
 results/paper/tableS_two_by_two.csv	result	1583a5253506d1cf0927fd0bd35c383345507c7ffe8556de76ba7bb4bf3343e6	unchanged
@@ -578,19 +580,23 @@ src/tables/further_numbers_2.py	program	3a6939663cb623d517b56651952a5818620e0a3f
 src/tables/further_numbers_3.py	program	650925310a68e2b74adcfd34a9247f49327e5b05cbbfa47f7cbab86ea0d30f20	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
 src/tables/further_numbers_4.py	program	53dcab0b50e5b85eb0291af9c92507f1d6469a2af946d8f7f98ae992b66d4d72	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
 src/tables/further_numbers_5.py	program	ffd0eb1fcdf229f9383c012bbcfea040f0630d318d41822534b17df1fb8aba01	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
+src/tables/further_numbers_6.py	program	c6697fc649125fe2b965d634b19b4cbe847cc80c66ff5c0db49cb0254a2cb15f	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
 src/tables/judge.py	program	59ef019f87f9c9603e2b7e64ca251937d38407cfc7f6ca5aa0b3374d87303937	same program (syntax tree), comments cleaned
 src/tables/sealed_read.py	program	d188fd8e4fb9735a8252ab1b16fdd2f753418d9f62c766bd3ad3bd9792970d50	unchanged
 src/tables/second_count.py	program	b2a52728cd22330d786fde1b81a8aca6d30ca7dbf23d7b0d72b069bc8102087e	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
-src/tables/text/derive.py	program	beefe4e12321f7933a42f9d81bb55081c0d24b9c3dc44521580654e57cdec455	changed: name of the module; the same; the same; the same; the same; the same; folder of the run times, comments cleaned
+src/tables/second_count_2.py	program	02ff23ecf47793070b9eb3b1ea73a027ba6210492b886c2e1fa176b24301bd71	changed: folders of this package; folders of this package, comments cleaned
+src/tables/text/derive.py	program	a3607e8a7d0dfa3a77ac97a449a282d13005822055ef5560d25e349dae0b08cb	changed: name of the module; the same; the same; the same; the same; the same; the same; folder of the run times, comments cleaned
 src/tables/text/derive_more.py	program	e2f412a370d38eea3be5fec490f2fca1209cfb085bff12fb11caee3e49e99d85	changed: words of a message, comments cleaned
 src/tables/text/derive_more_2.py	program	6cb42d4782f9cedf0af582a533b9ea23c5e707e961d0fdb37e8634e5d655c5cb	same program (syntax tree), comments cleaned
 src/tables/text/derive_more_3.py	program	4884996b8d5dbbf68858a1d8deade3d7567fcabd604e32834939b3c15a025fa7	same program (syntax tree), comments cleaned
 src/tables/text/derive_more_4.py	program	435c7247a95852aff7327f9eea79f57b5b837e711350f8056d705b6abfdd1879	same program (syntax tree), comments cleaned
 src/tables/text/derive_more_5.py	program	cd8208042fa7d79290f899e29ac0ce24bcd5ca15b3f47a568a80692e60a65bfe	changed: words of a message; words of a message; words of a message; words of a message; words of a message; words of a message; words of a message; words of a message, comments cleaned
+src/tables/text/derive_more_6.py	program	6cf8742d4aca8540e9c70872ba3247ea197f7506466fd750e36e925b9c1381a2	same program (syntax tree), comments cleaned
 src/tables/text/make_supplement_tables.py	program	1408f2b3fde681620e5e31aca896259bc8ecf61ca36ada782717d8aace8b71c4	changed: folder of the run times, comments cleaned
 src/tables/text/make_tables.py	program	bfd47a372e6fa1763972a727d6332defbf48d1a3ca7cc37d4221a6f34ba45f3f	same program (syntax tree), comments cleaned
 src/tables/two_checks.py	program	9382ae02714fbf8e4e1003c091a5ccc374594e45d8f9feff130a11b8acae4925	changed: folders of this package; folders of this package; folders of this package
 src/tables/uncut_lives.py	program	1cc2c5dc03cf36160cf64f72482becbc930d6f604a6b746638db50b0be71ff1f	changed: folders of this package; folders of this package; folders of this package; folders of this package; folders of this package, comments cleaned
+tests/check_extension.py	program	6d86586cb73c020b27b309259761569b3317d95e6a00fb57fc1d38a24ebe3679	same program (syntax tree), comments cleaned
 tests/check_joint.py	program	d57e6869734fefd7b0aec230b086e2542116c9a2e60ec9cfe6ad9d067b6518e2	unchanged
 tests/check_plane.py	program	00b5f39db40b797b3de7dd7e73e1b236909fb80c70d9911fa4aacfc30662969c	changed: folder of the engine; one build of the engine instead of two
 tests/check_small_radii.py	program	c5f1f7aa2936f3857331d272cdac7347653f008d0474c5bf54bdc0d15bc81d74	changed: folder of the engine; one build of the engine instead of two; name of the program that it uses, comments cleaned

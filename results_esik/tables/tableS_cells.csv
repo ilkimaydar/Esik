@@ -3,7 +3,7 @@ MATR,nearest states,55.79,76.97,91.5,153.7,4.99,7.4,8.89,5.96
 MATR,local linear fit (plane),58.99,72.75,91.34,165.69,7.29,11.3,12.62,9.64
 MATR,mean of the nearest states,38.32,53.48,66.84,153.38,3.8,7.02,6.44,6.6
 MATR,"whole machines, learned distance",26.35,44.07,59.89,146.79,5.29,8.58,8.48,9.53
-MATR,"nearest states, plain distance",42.18,54.11,78.06,152.15,3.66,9.26,10.07,6.76
+MATR,"state mean, Euclidean distance",42.18,54.11,78.06,152.15,3.66,9.26,10.07,6.76
 MATR,"whole machines, plain distance",25.37,43.91,68.41,138.42,5.27,10.79,9.41,9.39
 MATR,average of similar machines,29.6,44.87,64.5,141.78,4.49,6.12,8.07,9.16
 MATR,"local linear fit, whole machines",141.37,137.91,122.08,178.58,1.73,1.84,3.18,3.94
@@ -15,7 +15,7 @@ HUST,nearest states,51.2,45.72,50.8,88.71,8.01,9.29,6.41,5.45
 HUST,local linear fit (plane),134.2,165.5,191.24,246.8,8.33,6.41,9.62,7.69
 HUST,mean of the nearest states,51.2,45.72,50.8,88.71,8.01,9.29,6.41,5.45
 HUST,"whole machines, learned distance",37.44,39.51,47.84,74.05,6.09,8.97,8.97,6.41
-HUST,"nearest states, plain distance",46.89,41.39,59.23,110.95,5.77,6.41,5.13,6.41
+HUST,"state mean, Euclidean distance",46.89,41.39,59.23,110.95,5.77,6.41,5.13,6.41
 HUST,"whole machines, plain distance",19.47,29.52,52.56,100.88,2.24,3.53,3.85,5.45
 HUST,average of similar machines,62.73,81.84,95.13,130.23,6.09,4.81,5.13,4.81
 HUST,"local linear fit, whole machines",166.19,130.9,112.78,107.32,1.92,1.6,3.85,3.85

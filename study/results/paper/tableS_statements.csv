@@ -1,8 +1,8 @@
 group,statement,outcome,held
 Rule and predictors,"Leave-one-out calibration lets at most two points more fail than promised, pooled over the engines and over the cells","4.4, 9.6, and 19.4 percent of the engines and 4.4, 8.7, and 18.9 percent of the cells at promised 5, 10, and 20",yes
 Rule and predictors,At long lead times the machine average leaves more unused life than the state mean on at least five of the six sets,on 5 sets,yes
-Rule and predictors,"At long lead times the learned distance leaves less unused life than the plain one on at least five of the six sets, for whole machines and for nearest states",on 5 and 5 sets,yes
-Rule and predictors,"With the learned distance, whole machines and nearest states leave the same unused life within 20 percent",3 percent less with whole machines,yes
+Rule and predictors,"At long lead times the learned distance leaves less unused life than the Euclidean one on at least five of the six sets, for whole machines and for the state mean",on 5 and 5 sets,yes
+Rule and predictors,"With the learned distance, whole machines and the state mean leave the same unused life within 20 percent",3 percent less with whole machines,yes
 Rule and predictors,The nearest states cost no more than the machine average and age replacement,the machine average costs less on both sets of cells,no
 Rule and predictors,The error scale of Raszka et al. changes the unused life by less than 15 percent on average,11 percent more unused life,yes
 Rule and predictors,"A lower bound calibrated over all cycles, after Yeh and Yao, lets the share of failures differ by five points or more between lead times on at least three of the four engine sets",on 2 of 4 sets,no

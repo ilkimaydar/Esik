@@ -17,7 +17,7 @@ The notebook `Esik_Benchmarks.ipynb` at the top of the repository repeats the ma
 | `src/second_program/` | the running case counted once more by a program that shares no code with the first |
 | `src/public_predictions/` | `yy_late.py`: late and never in the public predictions of another group |
 | `src/case/` | the running example: one engine with a known and one with an unknown failure mode |
-| `src/tables/` | `final.py` and `deliver.py` turn the rows of the runs into tables and figure series with intervals, `judge.py` gives the verdict on every hypothesis of the plans, `two_checks.py`, `further_numbers.py`, `further_numbers_2.py`, `further_numbers_3.py`, `further_numbers_4.py`, `further_numbers_5.py` and `uncut_lives.py` compute further values: separate halves, records that ended early, lives that are not cut (`second_count.py` counts the newest of them once more), `paper_tables.py` runs the programs of `text/`, which wrote every table and every derived number in `results/paper/`, and compares, `recount.py` counts the main numbers again with code of its own |
+| `src/tables/` | `final.py` and `deliver.py` turn the rows of the runs into tables and figure series with intervals, `judge.py` gives the verdict on every hypothesis of the plans, `two_checks.py`, `further_numbers.py`, `further_numbers_2.py`, `further_numbers_3.py`, `further_numbers_4.py`, `further_numbers_5.py`, `further_numbers_6.py` and `uncut_lives.py` compute further values: separate halves, records that ended early, lives that are not cut (`second_count.py` and `second_count_2.py` count the newest of them once more), `paper_tables.py` runs the programs of `text/`, which wrote every table and every derived number in `results/paper/`, and compares, `recount.py` counts the main numbers again with code of its own |
 | `src/fetch_public.py` | fetches the C-MAPSS engines and compares the checksums |
 | `results/` | `runs/`: what every run wrote (rows per machine, summaries); `runs_short/`: the few rows of them that the notebook needs; `final/`: numbers with intervals and figure series; `case/`: the running example; `paper/`: the numbers behind every table, `printed_numbers.csv` lists every number of the text with its file; `figures/`; `nets/`: accuracy, decisions and stored predictions of the nine trained models; `published/`: errors that others published, with their source |
 | `plans/` | hypotheses, limits and programs that were fixed before the runs, with all additions |
@@ -116,7 +116,7 @@ python3 $T/judge.py - S1 S1,S3c 24b,S10 S2 --b 4000 --save verdicts.json
 python3 $T/final.py S1 S1 S1,S3c 24b,S10 S2 final.json --b 4000 && python3 $T/deliver.py final.json tables --monitor "scaled own start"
 python3 $T/by_division.py S9a S9b ../final/first_runs/final.json replay_by_division.json
 python3 $T/two_checks.py short/S10 two_checks.json
-for f in further_numbers further_numbers_2 further_numbers_3 further_numbers_4 further_numbers_5 uncut_lives; do python3 $T/$f.py FOLDER; done; python3 $T/second_count.py
+for f in further_numbers further_numbers_2 further_numbers_3 further_numbers_4 further_numbers_5 further_numbers_6 uncut_lives; do python3 $T/$f.py FOLDER; done; python3 $T/second_count.py; python3 $T/second_count_2.py
 ```
 
 ## Limits
